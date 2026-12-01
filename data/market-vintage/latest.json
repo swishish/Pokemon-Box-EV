@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-30T02:47:18.575570+00:00",
-  "sourceStamp": "2026-11-29T20:06:01+0000",
-  "asOfDate": "2026-11-29",
+  "generated": "2026-12-01T09:59:51.698069+00:00",
+  "sourceStamp": "2026-11-30T20:06:14+0000",
+  "asOfDate": "2026-11-30",
   "priceSource": "TCGplayer Market Price (TickerMint history + TCGCSV daily snap)",
   "universe": "English Base raw / ungraded singles — 1st Edition / Shadowless / Unlimited / Base Set 2",
   "anchorNote": "1000 on each index's first retained TickerMint day (2024-02-08 when that day is kept). Not the PriceCharting chain (2023-01-01 = 1000).",
@@ -65,20 +65,20 @@
       "printing": "1st Edition",
       "groupId": "1663",
       "groupName": "Base Set (Shadowless)",
-      "asOfDate": "2026-11-29",
+      "asOfDate": "2026-11-30",
       "universe": "English Base Set 1st Edition raw / ungraded (TCGPlayer Market, NM)",
       "staleDays": 70,
-      "index": 1172.13,
-      "prevIndex": 1171.89,
-      "change": 0.24,
-      "changePct": 0.02,
+      "index": 1172.11,
+      "prevIndex": 1172.13,
+      "change": -0.02,
+      "changePct": -0.0,
       "changeLabel": "vs previous snapshot",
       "divisor": 8.508111073797586,
       "baseValue": 1000.0,
       "baseDate": "2024-02-08",
       "listedCount": 31,
       "constituentCount": 31,
-      "totalValue": 9972.64,
+      "totalValue": 9972.46,
       "pricedToday": 27,
       "listedUnpriced": [
         {
@@ -109,22 +109,33 @@
       "breadth": {
         "available": true,
         "advancing": 1,
-        "declining": 0,
-        "unchanged": 26
+        "declining": 1,
+        "unchanged": 25
       },
       "gainers": [
+        {
+          "id": "107074",
+          "name": "Pokemon Breeder",
+          "number": "076/102",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/107074_200w.jpg",
+          "setName": "Base Set (Shadowless)",
+          "price": 78.13,
+          "prevPrice": 76.26,
+          "changePct": 2.45
+        }
+      ],
+      "losers": [
         {
           "id": "107014",
           "name": "Dugtrio",
           "number": "019/102",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/107014_200w.jpg",
           "setName": "Base Set (Shadowless)",
-          "price": 122.41,
-          "prevPrice": 120.36,
-          "changePct": 1.7
+          "price": 120.36,
+          "prevPrice": 122.41,
+          "changePct": -1.67
         }
       ],
-      "losers": [],
       "top": [
         {
           "rank": 1,
@@ -404,7 +415,7 @@
           "number": "019/102",
           "rarity": "Rare",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/107014_200w.jpg",
-          "price": 122.41,
+          "price": 120.36,
           "printing": "1st Edition",
           "carried": false
         },
@@ -504,7 +515,7 @@
           "number": "076/102",
           "rarity": "Rare",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/107074_200w.jpg",
-          "price": 76.26,
+          "price": 78.13,
           "printing": "1st Edition",
           "carried": false
         },
@@ -585,7 +596,7 @@
           "prevPrice": 899.0,
           "changePct": 0.0,
           "printing": "1st Edition Holofoil",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -601,7 +612,7 @@
           "prevPrice": 750.0,
           "changePct": 0.0,
           "printing": "1st Edition Holofoil",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -617,7 +628,7 @@
           "prevPrice": 749.0,
           "changePct": 0.0,
           "printing": "1st Edition Holofoil",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -633,7 +644,7 @@
           "prevPrice": 550.0,
           "changePct": 0.0,
           "printing": "1st Edition Holofoil",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -649,7 +660,7 @@
           "prevPrice": 367.5,
           "changePct": 0.0,
           "printing": "1st Edition Holofoil",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -665,7 +676,7 @@
           "prevPrice": 361.71,
           "changePct": 0.0,
           "printing": "1st Edition Holofoil",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -697,7 +708,7 @@
           "prevPrice": 350.5,
           "changePct": 0.0,
           "printing": "1st Edition Holofoil",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -713,7 +724,7 @@
           "prevPrice": 349.0,
           "changePct": 0.0,
           "printing": "1st Edition Holofoil",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -729,7 +740,7 @@
           "prevPrice": 347.95,
           "changePct": 0.0,
           "printing": "1st Edition Holofoil",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -745,7 +756,7 @@
           "prevPrice": 300.0,
           "changePct": 0.0,
           "printing": "1st Edition Holofoil",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -761,7 +772,7 @@
           "prevPrice": 299.99,
           "changePct": 0.0,
           "printing": "1st Edition Holofoil",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -777,7 +788,7 @@
           "prevPrice": 251.5,
           "changePct": 0.0,
           "printing": "1st Edition",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -809,7 +820,7 @@
           "prevPrice": 161.14,
           "changePct": 0.0,
           "printing": "1st Edition",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -825,7 +836,7 @@
           "prevPrice": 158.23,
           "changePct": 0.0,
           "printing": "1st Edition",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -841,7 +852,7 @@
           "prevPrice": 148.99,
           "changePct": 0.0,
           "printing": "1st Edition",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -857,7 +868,7 @@
           "prevPrice": 135.6,
           "changePct": 0.0,
           "printing": "1st Edition",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -873,7 +884,7 @@
           "prevPrice": 122.75,
           "changePct": 0.0,
           "printing": "1st Edition",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -885,11 +896,11 @@
           "setName": "Base Set (Shadowless)",
           "setId": "1663",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/107014_200w.jpg",
-          "price": 122.41,
-          "prevPrice": 120.36,
-          "changePct": 1.7,
+          "price": 120.36,
+          "prevPrice": 122.41,
+          "changePct": -1.67,
           "printing": "1st Edition",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -905,7 +916,7 @@
           "prevPrice": 107.87,
           "changePct": 0.0,
           "printing": "1st Edition",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -921,7 +932,7 @@
           "prevPrice": 87.26,
           "changePct": 0.0,
           "printing": "1st Edition",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -937,7 +948,7 @@
           "prevPrice": 80.3,
           "changePct": 0.0,
           "printing": "1st Edition",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -949,11 +960,11 @@
           "setName": "Base Set (Shadowless)",
           "setId": "1663",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/107074_200w.jpg",
-          "price": 76.26,
+          "price": 78.13,
           "prevPrice": 76.26,
-          "changePct": 0.0,
+          "changePct": 2.45,
           "printing": "1st Edition",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -969,7 +980,7 @@
           "prevPrice": 69.13,
           "changePct": 0.0,
           "printing": "1st Edition",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -985,7 +996,7 @@
           "prevPrice": 66.48,
           "changePct": 0.0,
           "printing": "1st Edition",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -1001,7 +1012,7 @@
           "prevPrice": 64.73,
           "changePct": 0.0,
           "printing": "1st Edition",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -1017,7 +1028,7 @@
           "prevPrice": 58.93,
           "changePct": 0.0,
           "printing": "1st Edition",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -1033,66 +1044,67 @@
           "prevPrice": 53.4,
           "changePct": 0.0,
           "printing": "1st Edition",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         }
       ],
       "snapshotRange": {
         "earliest": "2024-12-31",
-        "latest": "2026-11-29",
+        "latest": "2026-11-30",
         "count": 401
       },
       "movers": {
         "1D": {
           "available": true,
-          "baselineDate": "2026-11-28",
+          "baselineDate": "2026-11-29",
           "neededBy": null,
           "label": "vs previous snapshot",
           "gainers": [
             {
+              "id": "107074",
+              "name": "Pokemon Breeder",
+              "number": "076/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/107074_200w.jpg",
+              "setName": "Base Set (Shadowless)",
+              "price": 78.13,
+              "prevPrice": 76.26,
+              "changePct": 2.45
+            }
+          ],
+          "losers": [
+            {
               "id": "107014",
               "name": "Dugtrio",
               "number": "019/102",
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/107014_200w.jpg",
               "setName": "Base Set (Shadowless)",
-              "price": 122.41,
-              "prevPrice": 120.36,
-              "changePct": 1.7
+              "price": 120.36,
+              "prevPrice": 122.41,
+              "changePct": -1.67
             }
           ],
-          "losers": [],
           "breadth": {
             "available": true,
             "advancing": 1,
-            "declining": 0,
-            "unchanged": 26
+            "declining": 1,
+            "unchanged": 25
           }
         },
         "5D": {
           "available": true,
-          "baselineDate": "2026-11-24",
-          "neededBy": "2026-11-24",
-          "label": "vs 2026-11-24",
+          "baselineDate": "2026-11-25",
+          "neededBy": "2026-11-25",
+          "label": "vs 2026-11-25",
           "gainers": [
             {
-              "id": "106996",
-              "name": "Alakazam",
-              "number": "001/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/106996_200w.jpg",
+              "id": "107074",
+              "name": "Pokemon Breeder",
+              "number": "076/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/107074_200w.jpg",
               "setName": "Base Set (Shadowless)",
-              "price": 361.71,
-              "prevPrice": 323.42,
-              "changePct": 11.84
-            },
-            {
-              "id": "107014",
-              "name": "Dugtrio",
-              "number": "019/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/107014_200w.jpg",
-              "setName": "Base Set (Shadowless)",
-              "price": 122.41,
-              "prevPrice": 120.36,
-              "changePct": 1.7
+              "price": 78.13,
+              "prevPrice": 76.26,
+              "changePct": 2.45
             },
             {
               "id": "107015",
@@ -1106,16 +1118,6 @@
             }
           ],
           "losers": [
-            {
-              "id": "107010",
-              "name": "Venusaur",
-              "number": "015/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/107010_200w.jpg",
-              "setName": "Base Set (Shadowless)",
-              "price": 750.0,
-              "prevPrice": 1000.0,
-              "changePct": -25.0
-            },
             {
               "id": "107016",
               "name": "Electrode",
@@ -1139,16 +1141,16 @@
           ],
           "breadth": {
             "available": true,
-            "advancing": 3,
-            "declining": 3,
-            "unchanged": 21
+            "advancing": 2,
+            "declining": 2,
+            "unchanged": 23
           }
         },
         "30D": {
           "available": true,
-          "baselineDate": "2026-10-30",
-          "neededBy": "2026-10-30",
-          "label": "vs 2026-10-30",
+          "baselineDate": "2026-10-31",
+          "neededBy": "2026-10-31",
+          "label": "vs 2026-10-31",
           "gainers": [
             {
               "id": "107000",
@@ -1157,8 +1159,8 @@
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/107000_200w.jpg",
               "setName": "Base Set (Shadowless)",
               "price": 749.0,
-              "prevPrice": 141.07,
-              "changePct": 430.94
+              "prevPrice": 200.0,
+              "changePct": 274.5
             },
             {
               "id": "107001",
@@ -1241,14 +1243,14 @@
               "changePct": 4.24
             },
             {
-              "id": "107068",
-              "name": "Computer Search",
-              "number": "071/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/107068_200w.jpg",
+              "id": "107074",
+              "name": "Pokemon Breeder",
+              "number": "076/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/107074_200w.jpg",
               "setName": "Base Set (Shadowless)",
-              "price": 148.99,
-              "prevPrice": 145.66,
-              "changePct": 2.29
+              "price": 78.13,
+              "prevPrice": 76.26,
+              "changePct": 2.45
             }
           ],
           "losers": [
@@ -1283,24 +1285,14 @@
               "changePct": -11.45
             },
             {
-              "id": "107074",
-              "name": "Pokemon Breeder",
-              "number": "076/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/107074_200w.jpg",
-              "setName": "Base Set (Shadowless)",
-              "price": 76.26,
-              "prevPrice": 83.13,
-              "changePct": -8.26
-            },
-            {
               "id": "107014",
               "name": "Dugtrio",
               "number": "019/102",
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/107014_200w.jpg",
               "setName": "Base Set (Shadowless)",
-              "price": 122.41,
+              "price": 120.36,
               "prevPrice": 127.36,
-              "changePct": -3.89
+              "changePct": -5.5
             },
             {
               "id": "107072",
@@ -1335,16 +1327,16 @@
           ],
           "breadth": {
             "available": true,
-            "advancing": 13,
-            "declining": 8,
+            "advancing": 14,
+            "declining": 7,
             "unchanged": 6
           }
         },
         "1Y": {
           "available": true,
-          "baselineDate": "2025-11-29",
-          "neededBy": "2025-11-29",
-          "label": "vs 2025-11-29",
+          "baselineDate": "2025-11-30",
+          "neededBy": "2025-11-30",
+          "label": "vs 2025-11-30",
           "gainers": [
             {
               "id": "107010",
@@ -1402,19 +1394,9 @@
               "number": "076/102",
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/107074_200w.jpg",
               "setName": "Base Set (Shadowless)",
-              "price": 76.26,
+              "price": 78.13,
               "prevPrice": 48.31,
-              "changePct": 57.86
-            },
-            {
-              "id": "107014",
-              "name": "Dugtrio",
-              "number": "019/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/107014_200w.jpg",
-              "setName": "Base Set (Shadowless)",
-              "price": 122.41,
-              "prevPrice": 84.27,
-              "changePct": 45.26
+              "changePct": 61.73
             },
             {
               "id": "107009",
@@ -1425,6 +1407,16 @@
               "price": 550.0,
               "prevPrice": 385.0,
               "changePct": 42.86
+            },
+            {
+              "id": "107014",
+              "name": "Dugtrio",
+              "number": "019/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/107014_200w.jpg",
+              "setName": "Base Set (Shadowless)",
+              "price": 120.36,
+              "prevPrice": 84.27,
+              "changePct": 42.83
             },
             {
               "id": "107011",
@@ -1608,9 +1600,9 @@
               "number": "076/102",
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/107074_200w.jpg",
               "setName": "Base Set (Shadowless)",
-              "price": 76.26,
+              "price": 78.13,
               "prevPrice": 53.45,
-              "changePct": 42.68
+              "changePct": 46.17
             },
             {
               "id": "107008",
@@ -1665,6 +1657,16 @@
               "changePct": -70.42
             },
             {
+              "id": "107014",
+              "name": "Dugtrio",
+              "number": "019/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/107014_200w.jpg",
+              "setName": "Base Set (Shadowless)",
+              "price": 120.36,
+              "prevPrice": 188.08,
+              "changePct": -36.01
+            },
+            {
               "id": "106996",
               "name": "Alakazam",
               "number": "001/102",
@@ -1673,16 +1675,6 @@
               "price": 361.71,
               "prevPrice": 561.0,
               "changePct": -35.52
-            },
-            {
-              "id": "107014",
-              "name": "Dugtrio",
-              "number": "019/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/107014_200w.jpg",
-              "setName": "Base Set (Shadowless)",
-              "price": 122.41,
-              "prevPrice": 188.08,
-              "changePct": -34.92
             },
             {
               "id": "107076",
@@ -1761,130 +1753,60 @@
       "printing": "Unlimited Shadowless",
       "groupId": "1663",
       "groupName": "Base Set (Shadowless)",
-      "asOfDate": "2026-11-29",
+      "asOfDate": "2026-11-30",
       "universe": "English Base Set Shadowless (Unlimited) raw / ungraded (TCGPlayer Market, NM)",
       "staleDays": 70,
-      "index": 2194.43,
-      "prevIndex": 2200.91,
-      "change": -6.48,
-      "changePct": -0.29,
+      "index": 2193.98,
+      "prevIndex": 2194.43,
+      "change": -0.45,
+      "changePct": -0.02,
       "changeLabel": "vs previous snapshot",
       "divisor": 2.82436,
       "baseValue": 1000.0,
       "baseDate": "2024-02-08",
       "listedCount": 31,
       "constituentCount": 31,
-      "totalValue": 6197.87,
+      "totalValue": 6196.59,
       "pricedToday": 31,
       "listedUnpriced": [],
       "breadth": {
         "available": true,
-        "advancing": 4,
-        "declining": 6,
-        "unchanged": 21
+        "advancing": 1,
+        "declining": 2,
+        "unchanged": 28
       },
       "gainers": [
-        {
-          "id": "107014",
-          "name": "Dugtrio",
-          "number": "019/102",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/107014_200w.jpg",
-          "setName": "Base Set (Shadowless)",
-          "price": 31.19,
-          "prevPrice": 30.52,
-          "changePct": 2.2
-        },
-        {
-          "id": "107071",
-          "name": "Lass",
-          "number": "075/102",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/107071_200w.jpg",
-          "setName": "Base Set (Shadowless)",
-          "price": 9.75,
-          "prevPrice": 9.61,
-          "changePct": 1.46
-        },
-        {
-          "id": "107012",
-          "name": "Beedrill",
-          "number": "017/102",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/107012_200w.jpg",
-          "setName": "Base Set (Shadowless)",
-          "price": 21.19,
-          "prevPrice": 20.98,
-          "changePct": 1.0
-        },
-        {
-          "id": "107008",
-          "name": "Ninetales",
-          "number": "012/102",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/107008_200w.jpg",
-          "setName": "Base Set (Shadowless)",
-          "price": 172.57,
-          "prevPrice": 172.25,
-          "changePct": 0.19
-        }
-      ],
-      "losers": [
         {
           "id": "107015",
           "name": "Electabuzz",
           "number": "020/102",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/107015_200w.jpg",
           "setName": "Base Set (Shadowless)",
-          "price": 34.71,
-          "prevPrice": 45.81,
-          "changePct": -24.23
+          "price": 35.64,
+          "prevPrice": 34.71,
+          "changePct": 2.68
+        }
+      ],
+      "losers": [
+        {
+          "id": "107069",
+          "name": "Devolution Spray",
+          "number": "072/102",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/107069_200w.jpg",
+          "setName": "Base Set (Shadowless)",
+          "price": 12.5,
+          "prevPrice": 12.96,
+          "changePct": -3.55
         },
         {
-          "id": "107001",
-          "name": "Clefairy",
-          "number": "005/102",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/107001_200w.jpg",
+          "id": "107002",
+          "name": "Hitmonchan",
+          "number": "007/102",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/107002_200w.jpg",
           "setName": "Base Set (Shadowless)",
-          "price": 158.69,
-          "prevPrice": 166.75,
-          "changePct": -4.83
-        },
-        {
-          "id": "107068",
-          "name": "Computer Search",
-          "number": "071/102",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/107068_200w.jpg",
-          "setName": "Base Set (Shadowless)",
-          "price": 9.58,
-          "prevPrice": 9.66,
-          "changePct": -0.83
-        },
-        {
-          "id": "107075",
-          "name": "Scoop Up",
-          "number": "078/102",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/107075_200w.jpg",
-          "setName": "Base Set (Shadowless)",
-          "price": 15.87,
-          "prevPrice": 15.97,
-          "changePct": -0.63
-        },
-        {
-          "id": "107076",
-          "name": "Super Energy Removal",
-          "number": "079/102",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/107076_200w.jpg",
-          "setName": "Base Set (Shadowless)",
-          "price": 9.49,
-          "prevPrice": 9.54,
-          "changePct": -0.52
-        },
-        {
-          "id": "107003",
-          "name": "Magneton",
-          "number": "009/102",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/107003_200w.jpg",
-          "setName": "Base Set (Shadowless)",
-          "price": 84.98,
-          "prevPrice": 85.22,
-          "changePct": -0.28
+          "price": 101.99,
+          "prevPrice": 103.74,
+          "changePct": -1.69
         }
       ],
       "top": [
@@ -2056,7 +1978,7 @@
           "number": "007/102",
           "rarity": "Holo Rare",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/107002_200w.jpg",
-          "price": 103.74,
+          "price": 101.99,
           "printing": "Unlimited Holofoil",
           "carried": false
         },
@@ -2176,7 +2098,7 @@
           "number": "020/102",
           "rarity": "Rare",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/107015_200w.jpg",
-          "price": 34.71,
+          "price": 35.64,
           "printing": "Unlimited",
           "carried": false
         },
@@ -2226,7 +2148,7 @@
           "number": "072/102",
           "rarity": "Rare",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/107069_200w.jpg",
-          "price": 12.96,
+          "price": 12.5,
           "printing": "Unlimited",
           "carried": false
         },
@@ -2315,7 +2237,7 @@
           "prevPrice": 2172.24,
           "changePct": 0.0,
           "printing": "Unlimited Holofoil",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -2331,7 +2253,7 @@
           "prevPrice": 896.06,
           "changePct": 0.0,
           "printing": "Unlimited Holofoil",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -2347,7 +2269,7 @@
           "prevPrice": 490.98,
           "changePct": 0.0,
           "printing": "Unlimited Holofoil",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -2363,7 +2285,7 @@
           "prevPrice": 490.65,
           "changePct": 0.0,
           "printing": "Unlimited Holofoil",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -2379,7 +2301,7 @@
           "prevPrice": 339.99,
           "changePct": 0.0,
           "printing": "Unlimited Holofoil",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -2395,7 +2317,7 @@
           "prevPrice": 241.12,
           "changePct": 0.0,
           "printing": "Unlimited Holofoil",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -2411,7 +2333,7 @@
           "prevPrice": 177.99,
           "changePct": 0.0,
           "printing": "Unlimited Holofoil",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -2424,10 +2346,10 @@
           "setId": "1663",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/107008_200w.jpg",
           "price": 172.57,
-          "prevPrice": 172.25,
-          "changePct": 0.19,
+          "prevPrice": 172.57,
+          "changePct": 0.0,
           "printing": "Unlimited Holofoil",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -2440,10 +2362,10 @@
           "setId": "1663",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/107001_200w.jpg",
           "price": 158.69,
-          "prevPrice": 166.75,
-          "changePct": -4.83,
+          "prevPrice": 158.69,
+          "changePct": 0.0,
           "printing": "Unlimited Holofoil",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -2459,7 +2381,7 @@
           "prevPrice": 156.75,
           "changePct": 0.0,
           "printing": "Unlimited Holofoil",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -2475,7 +2397,7 @@
           "prevPrice": 150.0,
           "changePct": 0.0,
           "printing": "Unlimited Holofoil",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -2491,7 +2413,7 @@
           "prevPrice": 116.59,
           "changePct": 0.0,
           "printing": "Unlimited Holofoil",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -2503,11 +2425,11 @@
           "setName": "Base Set (Shadowless)",
           "setId": "1663",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/107002_200w.jpg",
-          "price": 103.74,
+          "price": 101.99,
           "prevPrice": 103.74,
-          "changePct": 0.0,
+          "changePct": -1.69,
           "printing": "Unlimited Holofoil",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -2523,7 +2445,7 @@
           "prevPrice": 96.24,
           "changePct": 0.0,
           "printing": "Unlimited Holofoil",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -2536,10 +2458,10 @@
           "setId": "1663",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/107003_200w.jpg",
           "price": 84.98,
-          "prevPrice": 85.22,
-          "changePct": -0.28,
+          "prevPrice": 84.98,
+          "changePct": 0.0,
           "printing": "Unlimited Holofoil",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -2555,7 +2477,7 @@
           "prevPrice": 60.26,
           "changePct": 0.0,
           "printing": "Unlimited",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -2567,11 +2489,11 @@
           "setName": "Base Set (Shadowless)",
           "setId": "1663",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/107015_200w.jpg",
-          "price": 34.71,
-          "prevPrice": 45.81,
-          "changePct": -24.23,
+          "price": 35.64,
+          "prevPrice": 34.71,
+          "changePct": 2.68,
           "printing": "Unlimited",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -2584,10 +2506,10 @@
           "setId": "1663",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/107014_200w.jpg",
           "price": 31.19,
-          "prevPrice": 30.52,
-          "changePct": 2.2,
+          "prevPrice": 31.19,
+          "changePct": 0.0,
           "printing": "Unlimited",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -2603,7 +2525,7 @@
           "prevPrice": 27.62,
           "changePct": 0.0,
           "printing": "Unlimited",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -2619,7 +2541,7 @@
           "prevPrice": 26.17,
           "changePct": 0.0,
           "printing": "Unlimited",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -2635,7 +2557,7 @@
           "prevPrice": 24.71,
           "changePct": 0.0,
           "printing": "Unlimited",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -2648,10 +2570,10 @@
           "setId": "1663",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/107012_200w.jpg",
           "price": 21.19,
-          "prevPrice": 20.98,
-          "changePct": 1.0,
+          "prevPrice": 21.19,
+          "changePct": 0.0,
           "printing": "Unlimited",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -2667,7 +2589,7 @@
           "prevPrice": 20.34,
           "changePct": 0.0,
           "printing": "Unlimited",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -2683,7 +2605,7 @@
           "prevPrice": 17.49,
           "changePct": 0.0,
           "printing": "Unlimited",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -2696,10 +2618,10 @@
           "setId": "1663",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/107075_200w.jpg",
           "price": 15.87,
-          "prevPrice": 15.97,
-          "changePct": -0.63,
+          "prevPrice": 15.87,
+          "changePct": 0.0,
           "printing": "Unlimited",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -2715,7 +2637,7 @@
           "prevPrice": 14.83,
           "changePct": 0.0,
           "printing": "Unlimited",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -2731,7 +2653,7 @@
           "prevPrice": 13.12,
           "changePct": 0.0,
           "printing": "Unlimited",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -2743,11 +2665,11 @@
           "setName": "Base Set (Shadowless)",
           "setId": "1663",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/107069_200w.jpg",
-          "price": 12.96,
+          "price": 12.5,
           "prevPrice": 12.96,
-          "changePct": 0.0,
+          "changePct": -3.55,
           "printing": "Unlimited",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -2760,10 +2682,10 @@
           "setId": "1663",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/107071_200w.jpg",
           "price": 9.75,
-          "prevPrice": 9.61,
-          "changePct": 1.46,
+          "prevPrice": 9.75,
+          "changePct": 0.0,
           "printing": "Unlimited",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -2776,10 +2698,10 @@
           "setId": "1663",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/107068_200w.jpg",
           "price": 9.58,
-          "prevPrice": 9.66,
-          "changePct": -0.83,
+          "prevPrice": 9.58,
+          "changePct": 0.0,
           "printing": "Unlimited",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -2792,140 +2714,70 @@
           "setId": "1663",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/107076_200w.jpg",
           "price": 9.49,
-          "prevPrice": 9.54,
-          "changePct": -0.52,
+          "prevPrice": 9.49,
+          "changePct": 0.0,
           "printing": "Unlimited",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         }
       ],
       "snapshotRange": {
         "earliest": "2024-12-31",
-        "latest": "2026-11-29",
+        "latest": "2026-11-30",
         "count": 401
       },
       "movers": {
         "1D": {
           "available": true,
-          "baselineDate": "2026-11-28",
+          "baselineDate": "2026-11-29",
           "neededBy": null,
           "label": "vs previous snapshot",
           "gainers": [
-            {
-              "id": "107014",
-              "name": "Dugtrio",
-              "number": "019/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/107014_200w.jpg",
-              "setName": "Base Set (Shadowless)",
-              "price": 31.19,
-              "prevPrice": 30.52,
-              "changePct": 2.2
-            },
-            {
-              "id": "107071",
-              "name": "Lass",
-              "number": "075/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/107071_200w.jpg",
-              "setName": "Base Set (Shadowless)",
-              "price": 9.75,
-              "prevPrice": 9.61,
-              "changePct": 1.46
-            },
-            {
-              "id": "107012",
-              "name": "Beedrill",
-              "number": "017/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/107012_200w.jpg",
-              "setName": "Base Set (Shadowless)",
-              "price": 21.19,
-              "prevPrice": 20.98,
-              "changePct": 1.0
-            },
-            {
-              "id": "107008",
-              "name": "Ninetales",
-              "number": "012/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/107008_200w.jpg",
-              "setName": "Base Set (Shadowless)",
-              "price": 172.57,
-              "prevPrice": 172.25,
-              "changePct": 0.19
-            }
-          ],
-          "losers": [
             {
               "id": "107015",
               "name": "Electabuzz",
               "number": "020/102",
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/107015_200w.jpg",
               "setName": "Base Set (Shadowless)",
-              "price": 34.71,
-              "prevPrice": 45.81,
-              "changePct": -24.23
+              "price": 35.64,
+              "prevPrice": 34.71,
+              "changePct": 2.68
+            }
+          ],
+          "losers": [
+            {
+              "id": "107069",
+              "name": "Devolution Spray",
+              "number": "072/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/107069_200w.jpg",
+              "setName": "Base Set (Shadowless)",
+              "price": 12.5,
+              "prevPrice": 12.96,
+              "changePct": -3.55
             },
             {
-              "id": "107001",
-              "name": "Clefairy",
-              "number": "005/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/107001_200w.jpg",
+              "id": "107002",
+              "name": "Hitmonchan",
+              "number": "007/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/107002_200w.jpg",
               "setName": "Base Set (Shadowless)",
-              "price": 158.69,
-              "prevPrice": 166.75,
-              "changePct": -4.83
-            },
-            {
-              "id": "107068",
-              "name": "Computer Search",
-              "number": "071/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/107068_200w.jpg",
-              "setName": "Base Set (Shadowless)",
-              "price": 9.58,
-              "prevPrice": 9.66,
-              "changePct": -0.83
-            },
-            {
-              "id": "107075",
-              "name": "Scoop Up",
-              "number": "078/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/107075_200w.jpg",
-              "setName": "Base Set (Shadowless)",
-              "price": 15.87,
-              "prevPrice": 15.97,
-              "changePct": -0.63
-            },
-            {
-              "id": "107076",
-              "name": "Super Energy Removal",
-              "number": "079/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/107076_200w.jpg",
-              "setName": "Base Set (Shadowless)",
-              "price": 9.49,
-              "prevPrice": 9.54,
-              "changePct": -0.52
-            },
-            {
-              "id": "107003",
-              "name": "Magneton",
-              "number": "009/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/107003_200w.jpg",
-              "setName": "Base Set (Shadowless)",
-              "price": 84.98,
-              "prevPrice": 85.22,
-              "changePct": -0.28
+              "price": 101.99,
+              "prevPrice": 103.74,
+              "changePct": -1.69
             }
           ],
           "breadth": {
             "available": true,
-            "advancing": 4,
-            "declining": 6,
-            "unchanged": 21
+            "advancing": 1,
+            "declining": 2,
+            "unchanged": 28
           }
         },
         "5D": {
           "available": true,
-          "baselineDate": "2026-11-24",
-          "neededBy": "2026-11-24",
-          "label": "vs 2026-11-24",
+          "baselineDate": "2026-11-25",
+          "neededBy": "2026-11-25",
+          "label": "vs 2026-11-25",
           "gainers": [
             {
               "id": "107014",
@@ -2936,16 +2788,6 @@
               "price": 31.19,
               "prevPrice": 29.78,
               "changePct": 4.73
-            },
-            {
-              "id": "107011",
-              "name": "Zapdos",
-              "number": "016/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/107011_200w.jpg",
-              "setName": "Base Set (Shadowless)",
-              "price": 150.0,
-              "prevPrice": 144.34,
-              "changePct": 3.92
             },
             {
               "id": "107068",
@@ -3025,9 +2867,19 @@
               "number": "020/102",
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/107015_200w.jpg",
               "setName": "Base Set (Shadowless)",
-              "price": 34.71,
-              "prevPrice": 45.69,
-              "changePct": -24.03
+              "price": 35.64,
+              "prevPrice": 45.81,
+              "changePct": -22.2
+            },
+            {
+              "id": "107069",
+              "name": "Devolution Spray",
+              "number": "072/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/107069_200w.jpg",
+              "setName": "Base Set (Shadowless)",
+              "price": 12.5,
+              "prevPrice": 13.45,
+              "changePct": -7.06
             },
             {
               "id": "107001",
@@ -3040,14 +2892,14 @@
               "changePct": -5.58
             },
             {
-              "id": "107069",
-              "name": "Devolution Spray",
-              "number": "072/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/107069_200w.jpg",
+              "id": "107002",
+              "name": "Hitmonchan",
+              "number": "007/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/107002_200w.jpg",
               "setName": "Base Set (Shadowless)",
-              "price": 12.96,
-              "prevPrice": 13.45,
-              "changePct": -3.64
+              "price": 101.99,
+              "prevPrice": 103.74,
+              "changePct": -1.69
             },
             {
               "id": "107009",
@@ -3092,27 +2944,17 @@
           ],
           "breadth": {
             "available": true,
-            "advancing": 9,
-            "declining": 7,
+            "advancing": 8,
+            "declining": 8,
             "unchanged": 15
           }
         },
         "30D": {
           "available": true,
-          "baselineDate": "2026-10-30",
-          "neededBy": "2026-10-30",
-          "label": "vs 2026-10-30",
+          "baselineDate": "2026-10-31",
+          "neededBy": "2026-10-31",
+          "label": "vs 2026-10-31",
           "gainers": [
-            {
-              "id": "107003",
-              "name": "Magneton",
-              "number": "009/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/107003_200w.jpg",
-              "setName": "Base Set (Shadowless)",
-              "price": 84.98,
-              "prevPrice": 1.29,
-              "changePct": 6487.6
-            },
             {
               "id": "107005",
               "name": "Mewtwo",
@@ -3202,6 +3044,16 @@
               "price": 13.12,
               "prevPrice": 12.8,
               "changePct": 2.5
+            },
+            {
+              "id": "107074",
+              "name": "Pokemon Breeder",
+              "number": "076/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/107074_200w.jpg",
+              "setName": "Base Set (Shadowless)",
+              "price": 17.49,
+              "prevPrice": 17.16,
+              "changePct": 1.92
             }
           ],
           "losers": [
@@ -3211,9 +3063,9 @@
               "number": "020/102",
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/107015_200w.jpg",
               "setName": "Base Set (Shadowless)",
-              "price": 34.71,
+              "price": 35.64,
               "prevPrice": 44.0,
-              "changePct": -21.11
+              "changePct": -19.0
             },
             {
               "id": "107069",
@@ -3221,9 +3073,9 @@
               "number": "072/102",
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/107069_200w.jpg",
               "setName": "Base Set (Shadowless)",
-              "price": 12.96,
+              "price": 12.5,
               "prevPrice": 14.62,
-              "changePct": -11.35
+              "changePct": -14.5
             },
             {
               "id": "107070",
@@ -3246,16 +3098,6 @@
               "changePct": -6.47
             },
             {
-              "id": "107068",
-              "name": "Computer Search",
-              "number": "071/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/107068_200w.jpg",
-              "setName": "Base Set (Shadowless)",
-              "price": 9.58,
-              "prevPrice": 10.03,
-              "changePct": -4.49
-            },
-            {
               "id": "107075",
               "name": "Scoop Up",
               "number": "078/102",
@@ -3276,6 +3118,16 @@
               "changePct": -3.12
             },
             {
+              "id": "107068",
+              "name": "Computer Search",
+              "number": "071/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/107068_200w.jpg",
+              "setName": "Base Set (Shadowless)",
+              "price": 9.58,
+              "prevPrice": 9.87,
+              "changePct": -2.94
+            },
+            {
               "id": "107012",
               "name": "Beedrill",
               "number": "017/102",
@@ -3286,6 +3138,16 @@
               "changePct": -1.99
             },
             {
+              "id": "107002",
+              "name": "Hitmonchan",
+              "number": "007/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/107002_200w.jpg",
+              "setName": "Base Set (Shadowless)",
+              "price": 101.99,
+              "prevPrice": 103.74,
+              "changePct": -1.69
+            },
+            {
               "id": "107009",
               "name": "Raichu",
               "number": "014/102",
@@ -3294,30 +3156,20 @@
               "price": 241.12,
               "prevPrice": 244.83,
               "changePct": -1.52
-            },
-            {
-              "id": "107007",
-              "name": "Poliwrath",
-              "number": "013/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/107007_200w.jpg",
-              "setName": "Base Set (Shadowless)",
-              "price": 156.75,
-              "prevPrice": 158.64,
-              "changePct": -1.19
             }
           ],
           "breadth": {
             "available": true,
             "advancing": 13,
-            "declining": 13,
-            "unchanged": 5
+            "declining": 14,
+            "unchanged": 4
           }
         },
         "1Y": {
           "available": true,
-          "baselineDate": "2025-11-29",
-          "neededBy": "2025-11-29",
-          "label": "vs 2025-11-29",
+          "baselineDate": "2025-11-30",
+          "neededBy": "2025-11-30",
+          "label": "vs 2025-11-30",
           "gainers": [
             {
               "id": "107073",
@@ -3326,8 +3178,8 @@
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/107073_200w.jpg",
               "setName": "Base Set (Shadowless)",
               "price": 20.34,
-              "prevPrice": 8.32,
-              "changePct": 144.47
+              "prevPrice": 8.25,
+              "changePct": 146.55
             },
             {
               "id": "107007",
@@ -3336,8 +3188,18 @@
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/107007_200w.jpg",
               "setName": "Base Set (Shadowless)",
               "price": 156.75,
-              "prevPrice": 72.52,
-              "changePct": 116.15
+              "prevPrice": 75.42,
+              "changePct": 107.84
+            },
+            {
+              "id": "107015",
+              "name": "Electabuzz",
+              "number": "020/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/107015_200w.jpg",
+              "setName": "Base Set (Shadowless)",
+              "price": 35.64,
+              "prevPrice": 17.45,
+              "changePct": 104.24
             },
             {
               "id": "106996",
@@ -3350,14 +3212,14 @@
               "changePct": 101.42
             },
             {
-              "id": "107002",
-              "name": "Hitmonchan",
-              "number": "007/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/107002_200w.jpg",
+              "id": "107070",
+              "name": "Impostor Professor Oak",
+              "number": "073/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/107070_200w.jpg",
               "setName": "Base Set (Shadowless)",
-              "price": 103.74,
-              "prevPrice": 51.81,
-              "changePct": 100.23
+              "price": 26.17,
+              "prevPrice": 13.49,
+              "changePct": 94.0
             },
             {
               "id": "107069",
@@ -3365,29 +3227,19 @@
               "number": "072/102",
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/107069_200w.jpg",
               "setName": "Base Set (Shadowless)",
-              "price": 12.96,
+              "price": 12.5,
               "prevPrice": 6.5,
-              "changePct": 99.38
+              "changePct": 92.31
             },
             {
-              "id": "107015",
-              "name": "Electabuzz",
-              "number": "020/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/107015_200w.jpg",
+              "id": "107002",
+              "name": "Hitmonchan",
+              "number": "007/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/107002_200w.jpg",
               "setName": "Base Set (Shadowless)",
-              "price": 34.71,
-              "prevPrice": 17.45,
-              "changePct": 98.91
-            },
-            {
-              "id": "107070",
-              "name": "Impostor Professor Oak",
-              "number": "073/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/107070_200w.jpg",
-              "setName": "Base Set (Shadowless)",
-              "price": 26.17,
-              "prevPrice": 13.36,
-              "changePct": 95.88
+              "price": 101.99,
+              "prevPrice": 53.1,
+              "changePct": 92.07
             },
             {
               "id": "107071",
@@ -3416,8 +3268,8 @@
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/107014_200w.jpg",
               "setName": "Base Set (Shadowless)",
               "price": 31.19,
-              "prevPrice": 17.9,
-              "changePct": 74.25
+              "prevPrice": 18.21,
+              "changePct": 71.28
             }
           ],
           "losers": [
@@ -3470,12 +3322,22 @@
               "price": 84.98,
               "prevPrice": 86.92,
               "changePct": -2.23
+            },
+            {
+              "id": "107000",
+              "name": "Gyarados",
+              "number": "006/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/107000_200w.jpg",
+              "setName": "Base Set (Shadowless)",
+              "price": 116.59,
+              "prevPrice": 117.95,
+              "changePct": -1.15
             }
           ],
           "breadth": {
             "available": true,
-            "advancing": 26,
-            "declining": 5,
+            "advancing": 25,
+            "declining": 6,
             "unchanged": 0
           }
         },
@@ -3496,6 +3358,16 @@
               "changePct": 136.51
             },
             {
+              "id": "107015",
+              "name": "Electabuzz",
+              "number": "020/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/107015_200w.jpg",
+              "setName": "Base Set (Shadowless)",
+              "price": 35.64,
+              "prevPrice": 17.35,
+              "changePct": 105.42
+            },
+            {
               "id": "107007",
               "name": "Poliwrath",
               "number": "013/102",
@@ -3506,16 +3378,6 @@
               "changePct": 102.73
             },
             {
-              "id": "107015",
-              "name": "Electabuzz",
-              "number": "020/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/107015_200w.jpg",
-              "setName": "Base Set (Shadowless)",
-              "price": 34.71,
-              "prevPrice": 17.35,
-              "changePct": 100.06
-            },
-            {
               "id": "106996",
               "name": "Alakazam",
               "number": "001/102",
@@ -3524,16 +3386,6 @@
               "price": 490.98,
               "prevPrice": 247.89,
               "changePct": 98.06
-            },
-            {
-              "id": "107069",
-              "name": "Devolution Spray",
-              "number": "072/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/107069_200w.jpg",
-              "setName": "Base Set (Shadowless)",
-              "price": 12.96,
-              "prevPrice": 7.01,
-              "changePct": 84.88
             },
             {
               "id": "107070",
@@ -3566,6 +3418,16 @@
               "changePct": 78.57
             },
             {
+              "id": "107069",
+              "name": "Devolution Spray",
+              "number": "072/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/107069_200w.jpg",
+              "setName": "Base Set (Shadowless)",
+              "price": 12.5,
+              "prevPrice": 7.01,
+              "changePct": 78.32
+            },
+            {
               "id": "107005",
               "name": "Mewtwo",
               "number": "010/102",
@@ -3576,14 +3438,14 @@
               "changePct": 75.8
             },
             {
-              "id": "107002",
-              "name": "Hitmonchan",
-              "number": "007/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/107002_200w.jpg",
+              "id": "107014",
+              "name": "Dugtrio",
+              "number": "019/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/107014_200w.jpg",
               "setName": "Base Set (Shadowless)",
-              "price": 103.74,
-              "prevPrice": 61.15,
-              "changePct": 69.65
+              "price": 31.19,
+              "prevPrice": 18.54,
+              "changePct": 68.23
             }
           ],
           "losers": [
@@ -3654,38 +3516,48 @@
       "printing": "Unlimited (with shadow)",
       "groupId": "604",
       "groupName": "Base Set",
-      "asOfDate": "2026-11-29",
+      "asOfDate": "2026-11-30",
       "universe": "English Base Set Unlimited (shadowed) raw / ungraded (TCGPlayer Market, NM)",
       "staleDays": 70,
-      "index": 2186.56,
-      "prevIndex": 2202.29,
-      "change": -15.73,
-      "changePct": -0.71,
+      "index": 2177.53,
+      "prevIndex": 2186.56,
+      "change": -9.03,
+      "changePct": -0.41,
       "changeLabel": "vs previous snapshot",
       "divisor": 0.96597,
       "baseValue": 1000.0,
       "baseDate": "2024-02-08",
       "listedCount": 31,
       "constituentCount": 31,
-      "totalValue": 2112.15,
+      "totalValue": 2103.43,
       "pricedToday": 31,
       "listedUnpriced": [],
       "breadth": {
         "available": true,
-        "advancing": 11,
-        "declining": 16,
-        "unchanged": 4
+        "advancing": 16,
+        "declining": 14,
+        "unchanged": 1
       },
       "gainers": [
         {
-          "id": "108648",
-          "name": "Pokemon Trader",
-          "number": "077/102",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/108648_200w.jpg",
+          "id": "42352",
+          "name": "Ninetales",
+          "number": "012/102",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/42352_200w.jpg",
           "setName": "Base Set",
-          "price": 5.5,
-          "prevPrice": 5.16,
-          "changePct": 6.59
+          "price": 40.45,
+          "prevPrice": 36.92,
+          "changePct": 9.56
+        },
+        {
+          "id": "42415",
+          "name": "Hitmonchan",
+          "number": "007/102",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/42415_200w.jpg",
+          "setName": "Base Set",
+          "price": 22.13,
+          "prevPrice": 20.48,
+          "changePct": 8.06
         },
         {
           "id": "42393",
@@ -3693,79 +3565,9 @@
           "number": "005/102",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42393_200w.jpg",
           "setName": "Base Set",
-          "price": 50.11,
-          "prevPrice": 47.67,
-          "changePct": 5.12
-        },
-        {
-          "id": "42355",
-          "name": "Venusaur",
-          "number": "015/102",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/42355_200w.jpg",
-          "setName": "Base Set",
-          "price": 135.9,
-          "prevPrice": 130.14,
-          "changePct": 4.43
-        },
-        {
-          "id": "42422",
-          "name": "Pokemon Breeder",
-          "number": "076/102",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/42422_200w.jpg",
-          "setName": "Base Set",
-          "price": 8.85,
-          "prevPrice": 8.58,
-          "changePct": 3.15
-        },
-        {
-          "id": "42363",
-          "name": "Pidgeotto",
-          "number": "022/102",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/42363_200w.jpg",
-          "setName": "Base Set",
-          "price": 15.26,
-          "prevPrice": 14.82,
-          "changePct": 2.97
-        },
-        {
-          "id": "42404",
-          "name": "Gyarados",
-          "number": "006/102",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/42404_200w.jpg",
-          "setName": "Base Set",
-          "price": 63.13,
-          "prevPrice": 61.7,
-          "changePct": 2.32
-        },
-        {
-          "id": "42354",
-          "name": "Raichu",
-          "number": "014/102",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/42354_200w.jpg",
-          "setName": "Base Set",
-          "price": 65.81,
-          "prevPrice": 64.56,
-          "changePct": 1.94
-        },
-        {
-          "id": "42360",
-          "name": "Blastoise",
-          "number": "002/102",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/42360_200w.jpg",
-          "setName": "Base Set",
-          "price": 236.05,
-          "prevPrice": 232.43,
-          "changePct": 1.56
-        },
-        {
-          "id": "42416",
-          "name": "Clefairy Doll",
-          "number": "070/102",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/42416_200w.jpg",
-          "setName": "Base Set",
-          "price": 10.27,
-          "prevPrice": 10.17,
-          "changePct": 0.98
+          "price": 52.74,
+          "prevPrice": 50.11,
+          "changePct": 5.25
         },
         {
           "id": "86271",
@@ -3773,71 +3575,81 @@
           "number": "073/102",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/86271_200w.jpg",
           "setName": "Base Set",
-          "price": 8.05,
-          "prevPrice": 8.0,
-          "changePct": 0.63
+          "price": 8.34,
+          "prevPrice": 8.05,
+          "changePct": 3.6
+        },
+        {
+          "id": "42363",
+          "name": "Pidgeotto",
+          "number": "022/102",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/42363_200w.jpg",
+          "setName": "Base Set",
+          "price": 15.8,
+          "prevPrice": 15.26,
+          "changePct": 3.54
+        },
+        {
+          "id": "108648",
+          "name": "Pokemon Trader",
+          "number": "077/102",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/108648_200w.jpg",
+          "setName": "Base Set",
+          "price": 5.61,
+          "prevPrice": 5.5,
+          "changePct": 2.0
+        },
+        {
+          "id": "42423",
+          "name": "Scoop Up",
+          "number": "078/102",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/42423_200w.jpg",
+          "setName": "Base Set",
+          "price": 9.21,
+          "prevPrice": 9.04,
+          "changePct": 1.88
+        },
+        {
+          "id": "42360",
+          "name": "Blastoise",
+          "number": "002/102",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/42360_200w.jpg",
+          "setName": "Base Set",
+          "price": 240.02,
+          "prevPrice": 236.05,
+          "changePct": 1.68
+        },
+        {
+          "id": "42421",
+          "name": "Lass",
+          "number": "075/102",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/42421_200w.jpg",
+          "setName": "Base Set",
+          "price": 3.17,
+          "prevPrice": 3.13,
+          "changePct": 1.28
+        },
+        {
+          "id": "42346",
+          "name": "Alakazam",
+          "number": "001/102",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/42346_200w.jpg",
+          "setName": "Base Set",
+          "price": 75.46,
+          "prevPrice": 74.56,
+          "changePct": 1.21
         }
       ],
       "losers": [
-        {
-          "id": "42417",
-          "name": "Computer Search",
-          "number": "071/102",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/42417_200w.jpg",
-          "setName": "Base Set",
-          "price": 4.01,
-          "prevPrice": 4.28,
-          "changePct": -6.31
-        },
-        {
-          "id": "42347",
-          "name": "Mewtwo",
-          "number": "010/102",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/42347_200w.jpg",
-          "setName": "Base Set",
-          "price": 82.7,
-          "prevPrice": 87.5,
-          "changePct": -5.49
-        },
         {
           "id": "42357",
           "name": "Beedrill",
           "number": "017/102",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42357_200w.jpg",
           "setName": "Base Set",
-          "price": 5.32,
-          "prevPrice": 5.5,
-          "changePct": -3.27
-        },
-        {
-          "id": "42424",
-          "name": "Super Energy Removal",
-          "number": "079/102",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/42424_200w.jpg",
-          "setName": "Base Set",
-          "price": 4.75,
-          "prevPrice": 4.88,
-          "changePct": -2.66
-        },
-        {
-          "id": "42358",
-          "name": "Dragonair",
-          "number": "018/102",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/42358_200w.jpg",
-          "setName": "Base Set",
-          "price": 17.6,
-          "prevPrice": 18.03,
-          "changePct": -2.38
-        },
-        {
-          "id": "42382",
-          "name": "Charizard",
-          "number": "004/102",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/42382_200w.jpg",
-          "setName": "Base Set",
-          "price": 999.65,
-          "prevPrice": 1022.84,
-          "changePct": -2.27
+          "price": 5.09,
+          "prevPrice": 5.32,
+          "changePct": -4.32
         },
         {
           "id": "42361",
@@ -3845,29 +3657,49 @@
           "number": "020/102",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42361_200w.jpg",
           "setName": "Base Set",
-          "price": 9.14,
-          "prevPrice": 9.29,
-          "changePct": -1.61
+          "price": 8.88,
+          "prevPrice": 9.14,
+          "changePct": -2.84
         },
         {
-          "id": "42362",
-          "name": "Electrode",
-          "number": "021/102",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/42362_200w.jpg",
+          "id": "42382",
+          "name": "Charizard",
+          "number": "004/102",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/42382_200w.jpg",
           "setName": "Base Set",
-          "price": 9.16,
-          "prevPrice": 9.3,
+          "price": 978.94,
+          "prevPrice": 999.65,
+          "changePct": -2.07
+        },
+        {
+          "id": "42420",
+          "name": "Item Finder",
+          "number": "074/102",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/42420_200w.jpg",
+          "setName": "Base Set",
+          "price": 8.82,
+          "prevPrice": 8.99,
+          "changePct": -1.89
+        },
+        {
+          "id": "42353",
+          "name": "Poliwrath",
+          "number": "013/102",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/42353_200w.jpg",
+          "setName": "Base Set",
+          "price": 33.84,
+          "prevPrice": 34.36,
           "changePct": -1.51
         },
         {
-          "id": "42418",
-          "name": "Devolution Spray",
-          "number": "072/102",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/42418_200w.jpg",
+          "id": "42422",
+          "name": "Pokemon Breeder",
+          "number": "076/102",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/42422_200w.jpg",
           "setName": "Base Set",
-          "price": 6.11,
-          "prevPrice": 6.19,
-          "changePct": -1.29
+          "price": 8.73,
+          "prevPrice": 8.85,
+          "changePct": -1.36
         },
         {
           "id": "42359",
@@ -3875,9 +3707,39 @@
           "number": "019/102",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42359_200w.jpg",
           "setName": "Base Set",
-          "price": 10.68,
-          "prevPrice": 10.8,
-          "changePct": -1.11
+          "price": 10.54,
+          "prevPrice": 10.68,
+          "changePct": -1.31
+        },
+        {
+          "id": "42417",
+          "name": "Computer Search",
+          "number": "071/102",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/42417_200w.jpg",
+          "setName": "Base Set",
+          "price": 3.97,
+          "prevPrice": 4.01,
+          "changePct": -1.0
+        },
+        {
+          "id": "42404",
+          "name": "Gyarados",
+          "number": "006/102",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/42404_200w.jpg",
+          "setName": "Base Set",
+          "price": 62.53,
+          "prevPrice": 63.13,
+          "changePct": -0.95
+        },
+        {
+          "id": "42371",
+          "name": "Chansey",
+          "number": "003/102",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/42371_200w.jpg",
+          "setName": "Base Set",
+          "price": 47.77,
+          "prevPrice": 48.21,
+          "changePct": -0.91
         }
       ],
       "top": [
@@ -3888,7 +3750,7 @@
           "number": "004/102",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42382_200w.jpg",
           "setName": "Base Set",
-          "price": 999.65,
+          "price": 978.94,
           "rarity": "Holo Rare"
         },
         {
@@ -3898,7 +3760,7 @@
           "number": "002/102",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42360_200w.jpg",
           "setName": "Base Set",
-          "price": 236.05,
+          "price": 240.02,
           "rarity": "Holo Rare"
         },
         {
@@ -3918,7 +3780,7 @@
           "number": "010/102",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42347_200w.jpg",
           "setName": "Base Set",
-          "price": 82.7,
+          "price": 83.11,
           "rarity": "Holo Rare"
         },
         {
@@ -3928,7 +3790,7 @@
           "number": "001/102",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42346_200w.jpg",
           "setName": "Base Set",
-          "price": 74.56,
+          "price": 75.46,
           "rarity": "Holo Rare"
         },
         {
@@ -3938,7 +3800,7 @@
           "number": "014/102",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42354_200w.jpg",
           "setName": "Base Set",
-          "price": 65.81,
+          "price": 65.7,
           "rarity": "Holo Rare"
         },
         {
@@ -3948,7 +3810,7 @@
           "number": "006/102",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42404_200w.jpg",
           "setName": "Base Set",
-          "price": 63.13,
+          "price": 62.53,
           "rarity": "Holo Rare"
         },
         {
@@ -3958,7 +3820,7 @@
           "number": "016/102",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42356_200w.jpg",
           "setName": "Base Set",
-          "price": 58.98,
+          "price": 59.28,
           "rarity": "Holo Rare"
         },
         {
@@ -3968,7 +3830,7 @@
           "number": "005/102",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42393_200w.jpg",
           "setName": "Base Set",
-          "price": 50.11,
+          "price": 52.74,
           "rarity": "Holo Rare"
         },
         {
@@ -3978,7 +3840,7 @@
           "number": "003/102",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42371_200w.jpg",
           "setName": "Base Set",
-          "price": 48.21,
+          "price": 47.77,
           "rarity": "Holo Rare"
         }
       ],
@@ -3989,7 +3851,7 @@
           "number": "001/102",
           "rarity": "Holo Rare",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42346_200w.jpg",
-          "price": 74.56,
+          "price": 75.46,
           "printing": "Holofoil",
           "carried": false
         },
@@ -3999,7 +3861,7 @@
           "number": "002/102",
           "rarity": "Holo Rare",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42360_200w.jpg",
-          "price": 236.05,
+          "price": 240.02,
           "printing": "Holofoil",
           "carried": false
         },
@@ -4009,7 +3871,7 @@
           "number": "003/102",
           "rarity": "Holo Rare",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42371_200w.jpg",
-          "price": 48.21,
+          "price": 47.77,
           "printing": "Holofoil",
           "carried": false
         },
@@ -4019,7 +3881,7 @@
           "number": "004/102",
           "rarity": "Holo Rare",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42382_200w.jpg",
-          "price": 999.65,
+          "price": 978.94,
           "printing": "Holofoil",
           "carried": false
         },
@@ -4029,7 +3891,7 @@
           "number": "005/102",
           "rarity": "Holo Rare",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42393_200w.jpg",
-          "price": 50.11,
+          "price": 52.74,
           "printing": "Holofoil",
           "carried": false
         },
@@ -4039,7 +3901,7 @@
           "number": "006/102",
           "rarity": "Holo Rare",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42404_200w.jpg",
-          "price": 63.13,
+          "price": 62.53,
           "printing": "Holofoil",
           "carried": false
         },
@@ -4049,7 +3911,7 @@
           "number": "007/102",
           "rarity": "Holo Rare",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42415_200w.jpg",
-          "price": 20.48,
+          "price": 22.13,
           "printing": "Holofoil",
           "carried": false
         },
@@ -4059,7 +3921,7 @@
           "number": "009/102",
           "rarity": "Holo Rare",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42433_200w.jpg",
-          "price": 30.27,
+          "price": 30.43,
           "printing": "Holofoil",
           "carried": false
         },
@@ -4069,7 +3931,7 @@
           "number": "010/102",
           "rarity": "Holo Rare",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42347_200w.jpg",
-          "price": 82.7,
+          "price": 83.11,
           "printing": "Holofoil",
           "carried": false
         },
@@ -4079,7 +3941,7 @@
           "number": "011/102",
           "rarity": "Holo Rare",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42351_200w.jpg",
-          "price": 39.16,
+          "price": 39.06,
           "printing": "Holofoil",
           "carried": false
         },
@@ -4089,7 +3951,7 @@
           "number": "012/102",
           "rarity": "Holo Rare",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42352_200w.jpg",
-          "price": 36.92,
+          "price": 40.45,
           "printing": "Holofoil",
           "carried": false
         },
@@ -4099,7 +3961,7 @@
           "number": "013/102",
           "rarity": "Holo Rare",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42353_200w.jpg",
-          "price": 34.36,
+          "price": 33.84,
           "printing": "Holofoil",
           "carried": false
         },
@@ -4109,7 +3971,7 @@
           "number": "014/102",
           "rarity": "Holo Rare",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42354_200w.jpg",
-          "price": 65.81,
+          "price": 65.7,
           "printing": "Holofoil",
           "carried": false
         },
@@ -4129,7 +3991,7 @@
           "number": "016/102",
           "rarity": "Holo Rare",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42356_200w.jpg",
-          "price": 58.98,
+          "price": 59.28,
           "printing": "Holofoil",
           "carried": false
         },
@@ -4139,7 +4001,7 @@
           "number": "017/102",
           "rarity": "Rare",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42357_200w.jpg",
-          "price": 5.32,
+          "price": 5.09,
           "printing": "Normal",
           "carried": false
         },
@@ -4149,7 +4011,7 @@
           "number": "018/102",
           "rarity": "Rare",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42358_200w.jpg",
-          "price": 17.6,
+          "price": 17.68,
           "printing": "Normal",
           "carried": false
         },
@@ -4159,7 +4021,7 @@
           "number": "019/102",
           "rarity": "Rare",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42359_200w.jpg",
-          "price": 10.68,
+          "price": 10.54,
           "printing": "Normal",
           "carried": false
         },
@@ -4169,7 +4031,7 @@
           "number": "020/102",
           "rarity": "Rare",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42361_200w.jpg",
-          "price": 9.14,
+          "price": 8.88,
           "printing": "Normal",
           "carried": false
         },
@@ -4179,7 +4041,7 @@
           "number": "021/102",
           "rarity": "Rare",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42362_200w.jpg",
-          "price": 9.16,
+          "price": 9.17,
           "printing": "Normal",
           "carried": false
         },
@@ -4189,7 +4051,7 @@
           "number": "022/102",
           "rarity": "Rare",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42363_200w.jpg",
-          "price": 15.26,
+          "price": 15.8,
           "printing": "Normal",
           "carried": false
         },
@@ -4199,7 +4061,7 @@
           "number": "070/102",
           "rarity": "Rare",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42416_200w.jpg",
-          "price": 10.27,
+          "price": 10.29,
           "printing": "Normal",
           "carried": false
         },
@@ -4209,7 +4071,7 @@
           "number": "071/102",
           "rarity": "Rare",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42417_200w.jpg",
-          "price": 4.01,
+          "price": 3.97,
           "printing": "Normal",
           "carried": false
         },
@@ -4219,7 +4081,7 @@
           "number": "072/102",
           "rarity": "Rare",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42418_200w.jpg",
-          "price": 6.11,
+          "price": 6.06,
           "printing": "Normal",
           "carried": false
         },
@@ -4229,7 +4091,7 @@
           "number": "073/102",
           "rarity": "Rare",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/86271_200w.jpg",
-          "price": 8.05,
+          "price": 8.34,
           "printing": "Normal",
           "carried": false
         },
@@ -4239,7 +4101,7 @@
           "number": "074/102",
           "rarity": "Rare",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42420_200w.jpg",
-          "price": 8.99,
+          "price": 8.82,
           "printing": "Normal",
           "carried": false
         },
@@ -4249,7 +4111,7 @@
           "number": "075/102",
           "rarity": "Rare",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42421_200w.jpg",
-          "price": 3.13,
+          "price": 3.17,
           "printing": "Normal",
           "carried": false
         },
@@ -4259,7 +4121,7 @@
           "number": "076/102",
           "rarity": "Rare",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42422_200w.jpg",
-          "price": 8.85,
+          "price": 8.73,
           "printing": "Normal",
           "carried": false
         },
@@ -4269,7 +4131,7 @@
           "number": "077/102",
           "rarity": "Rare",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/108648_200w.jpg",
-          "price": 5.5,
+          "price": 5.61,
           "printing": "Normal",
           "carried": false
         },
@@ -4279,7 +4141,7 @@
           "number": "078/102",
           "rarity": "Rare",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42423_200w.jpg",
-          "price": 9.04,
+          "price": 9.21,
           "printing": "Normal",
           "carried": false
         },
@@ -4289,7 +4151,7 @@
           "number": "079/102",
           "rarity": "Rare",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42424_200w.jpg",
-          "price": 4.75,
+          "price": 4.71,
           "printing": "Normal",
           "carried": false
         }
@@ -4304,11 +4166,11 @@
           "setName": "Base Set",
           "setId": "604",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42382_200w.jpg",
-          "price": 999.65,
-          "prevPrice": 1022.84,
-          "changePct": -2.27,
+          "price": 978.94,
+          "prevPrice": 999.65,
+          "changePct": -2.07,
           "printing": "Holofoil",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -4320,11 +4182,11 @@
           "setName": "Base Set",
           "setId": "604",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42360_200w.jpg",
-          "price": 236.05,
-          "prevPrice": 232.43,
-          "changePct": 1.56,
+          "price": 240.02,
+          "prevPrice": 236.05,
+          "changePct": 1.68,
           "printing": "Holofoil",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -4337,10 +4199,10 @@
           "setId": "604",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42355_200w.jpg",
           "price": 135.9,
-          "prevPrice": 130.14,
-          "changePct": 4.43,
+          "prevPrice": 135.9,
+          "changePct": 0.0,
           "printing": "Holofoil",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -4352,11 +4214,11 @@
           "setName": "Base Set",
           "setId": "604",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42347_200w.jpg",
-          "price": 82.7,
-          "prevPrice": 87.5,
-          "changePct": -5.49,
+          "price": 83.11,
+          "prevPrice": 82.7,
+          "changePct": 0.5,
           "printing": "Holofoil",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -4368,11 +4230,11 @@
           "setName": "Base Set",
           "setId": "604",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42346_200w.jpg",
-          "price": 74.56,
+          "price": 75.46,
           "prevPrice": 74.56,
-          "changePct": 0.0,
+          "changePct": 1.21,
           "printing": "Holofoil",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -4384,11 +4246,11 @@
           "setName": "Base Set",
           "setId": "604",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42354_200w.jpg",
-          "price": 65.81,
-          "prevPrice": 64.56,
-          "changePct": 1.94,
+          "price": 65.7,
+          "prevPrice": 65.81,
+          "changePct": -0.17,
           "printing": "Holofoil",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -4400,11 +4262,11 @@
           "setName": "Base Set",
           "setId": "604",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42404_200w.jpg",
-          "price": 63.13,
-          "prevPrice": 61.7,
-          "changePct": 2.32,
+          "price": 62.53,
+          "prevPrice": 63.13,
+          "changePct": -0.95,
           "printing": "Holofoil",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -4416,11 +4278,11 @@
           "setName": "Base Set",
           "setId": "604",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42356_200w.jpg",
-          "price": 58.98,
-          "prevPrice": 59.29,
-          "changePct": -0.52,
+          "price": 59.28,
+          "prevPrice": 58.98,
+          "changePct": 0.51,
           "printing": "Holofoil",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -4432,11 +4294,11 @@
           "setName": "Base Set",
           "setId": "604",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42393_200w.jpg",
-          "price": 50.11,
-          "prevPrice": 47.67,
-          "changePct": 5.12,
+          "price": 52.74,
+          "prevPrice": 50.11,
+          "changePct": 5.25,
           "printing": "Holofoil",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -4448,31 +4310,15 @@
           "setName": "Base Set",
           "setId": "604",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42371_200w.jpg",
-          "price": 48.21,
+          "price": 47.77,
           "prevPrice": 48.21,
-          "changePct": 0.0,
+          "changePct": -0.91,
           "printing": "Holofoil",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
           "rank": 11,
-          "id": "42351",
-          "name": "Nidoking",
-          "number": "011/102",
-          "rarity": "Holo Rare",
-          "setName": "Base Set",
-          "setId": "604",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/42351_200w.jpg",
-          "price": 39.16,
-          "prevPrice": 39.16,
-          "changePct": 0.0,
-          "printing": "Holofoil",
-          "pricedAsOf": "2026-11-29",
-          "carried": false
-        },
-        {
-          "rank": 12,
           "id": "42352",
           "name": "Ninetales",
           "number": "012/102",
@@ -4480,11 +4326,27 @@
           "setName": "Base Set",
           "setId": "604",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42352_200w.jpg",
-          "price": 36.92,
-          "prevPrice": 37.31,
-          "changePct": -1.05,
+          "price": 40.45,
+          "prevPrice": 36.92,
+          "changePct": 9.56,
           "printing": "Holofoil",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
+          "carried": false
+        },
+        {
+          "rank": 12,
+          "id": "42351",
+          "name": "Nidoking",
+          "number": "011/102",
+          "rarity": "Holo Rare",
+          "setName": "Base Set",
+          "setId": "604",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/42351_200w.jpg",
+          "price": 39.06,
+          "prevPrice": 39.16,
+          "changePct": -0.26,
+          "printing": "Holofoil",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -4496,11 +4358,11 @@
           "setName": "Base Set",
           "setId": "604",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42353_200w.jpg",
-          "price": 34.36,
-          "prevPrice": 34.69,
-          "changePct": -0.95,
+          "price": 33.84,
+          "prevPrice": 34.36,
+          "changePct": -1.51,
           "printing": "Holofoil",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -4512,11 +4374,11 @@
           "setName": "Base Set",
           "setId": "604",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42433_200w.jpg",
-          "price": 30.27,
-          "prevPrice": 30.49,
-          "changePct": -0.72,
+          "price": 30.43,
+          "prevPrice": 30.27,
+          "changePct": 0.53,
           "printing": "Holofoil",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -4528,11 +4390,11 @@
           "setName": "Base Set",
           "setId": "604",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42415_200w.jpg",
-          "price": 20.48,
-          "prevPrice": 20.56,
-          "changePct": -0.39,
+          "price": 22.13,
+          "prevPrice": 20.48,
+          "changePct": 8.06,
           "printing": "Holofoil",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -4544,11 +4406,11 @@
           "setName": "Base Set",
           "setId": "604",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42358_200w.jpg",
-          "price": 17.6,
-          "prevPrice": 18.03,
-          "changePct": -2.38,
+          "price": 17.68,
+          "prevPrice": 17.6,
+          "changePct": 0.45,
           "printing": "Normal",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -4560,11 +4422,11 @@
           "setName": "Base Set",
           "setId": "604",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42363_200w.jpg",
-          "price": 15.26,
-          "prevPrice": 14.82,
-          "changePct": 2.97,
+          "price": 15.8,
+          "prevPrice": 15.26,
+          "changePct": 3.54,
           "printing": "Normal",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -4576,11 +4438,11 @@
           "setName": "Base Set",
           "setId": "604",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42359_200w.jpg",
-          "price": 10.68,
-          "prevPrice": 10.8,
-          "changePct": -1.11,
+          "price": 10.54,
+          "prevPrice": 10.68,
+          "changePct": -1.31,
           "printing": "Normal",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -4592,47 +4454,15 @@
           "setName": "Base Set",
           "setId": "604",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42416_200w.jpg",
-          "price": 10.27,
-          "prevPrice": 10.17,
-          "changePct": 0.98,
+          "price": 10.29,
+          "prevPrice": 10.27,
+          "changePct": 0.19,
           "printing": "Normal",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
           "rank": 20,
-          "id": "42362",
-          "name": "Electrode",
-          "number": "021/102",
-          "rarity": "Rare",
-          "setName": "Base Set",
-          "setId": "604",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/42362_200w.jpg",
-          "price": 9.16,
-          "prevPrice": 9.3,
-          "changePct": -1.51,
-          "printing": "Normal",
-          "pricedAsOf": "2026-11-29",
-          "carried": false
-        },
-        {
-          "rank": 21,
-          "id": "42361",
-          "name": "Electabuzz",
-          "number": "020/102",
-          "rarity": "Rare",
-          "setName": "Base Set",
-          "setId": "604",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/42361_200w.jpg",
-          "price": 9.14,
-          "prevPrice": 9.29,
-          "changePct": -1.61,
-          "printing": "Normal",
-          "pricedAsOf": "2026-11-29",
-          "carried": false
-        },
-        {
-          "rank": 22,
           "id": "42423",
           "name": "Scoop Up",
           "number": "078/102",
@@ -4640,11 +4470,43 @@
           "setName": "Base Set",
           "setId": "604",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42423_200w.jpg",
-          "price": 9.04,
-          "prevPrice": 9.14,
-          "changePct": -1.09,
+          "price": 9.21,
+          "prevPrice": 9.04,
+          "changePct": 1.88,
           "printing": "Normal",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
+          "carried": false
+        },
+        {
+          "rank": 21,
+          "id": "42362",
+          "name": "Electrode",
+          "number": "021/102",
+          "rarity": "Rare",
+          "setName": "Base Set",
+          "setId": "604",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/42362_200w.jpg",
+          "price": 9.17,
+          "prevPrice": 9.16,
+          "changePct": 0.11,
+          "printing": "Normal",
+          "pricedAsOf": "2026-11-30",
+          "carried": false
+        },
+        {
+          "rank": 22,
+          "id": "42361",
+          "name": "Electabuzz",
+          "number": "020/102",
+          "rarity": "Rare",
+          "setName": "Base Set",
+          "setId": "604",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/42361_200w.jpg",
+          "price": 8.88,
+          "prevPrice": 9.14,
+          "changePct": -2.84,
+          "printing": "Normal",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -4656,11 +4518,11 @@
           "setName": "Base Set",
           "setId": "604",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42420_200w.jpg",
-          "price": 8.99,
-          "prevPrice": 8.97,
-          "changePct": 0.22,
+          "price": 8.82,
+          "prevPrice": 8.99,
+          "changePct": -1.89,
           "printing": "Normal",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -4672,11 +4534,11 @@
           "setName": "Base Set",
           "setId": "604",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42422_200w.jpg",
-          "price": 8.85,
-          "prevPrice": 8.58,
-          "changePct": 3.15,
+          "price": 8.73,
+          "prevPrice": 8.85,
+          "changePct": -1.36,
           "printing": "Normal",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -4688,11 +4550,11 @@
           "setName": "Base Set",
           "setId": "604",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/86271_200w.jpg",
-          "price": 8.05,
-          "prevPrice": 8.0,
-          "changePct": 0.63,
+          "price": 8.34,
+          "prevPrice": 8.05,
+          "changePct": 3.6,
           "printing": "Normal",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -4704,11 +4566,11 @@
           "setName": "Base Set",
           "setId": "604",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42418_200w.jpg",
-          "price": 6.11,
-          "prevPrice": 6.19,
-          "changePct": -1.29,
+          "price": 6.06,
+          "prevPrice": 6.11,
+          "changePct": -0.82,
           "printing": "Normal",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -4720,11 +4582,11 @@
           "setName": "Base Set",
           "setId": "604",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/108648_200w.jpg",
-          "price": 5.5,
-          "prevPrice": 5.16,
-          "changePct": 6.59,
+          "price": 5.61,
+          "prevPrice": 5.5,
+          "changePct": 2.0,
           "printing": "Normal",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -4736,11 +4598,11 @@
           "setName": "Base Set",
           "setId": "604",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42357_200w.jpg",
-          "price": 5.32,
-          "prevPrice": 5.5,
-          "changePct": -3.27,
+          "price": 5.09,
+          "prevPrice": 5.32,
+          "changePct": -4.32,
           "printing": "Normal",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -4752,11 +4614,11 @@
           "setName": "Base Set",
           "setId": "604",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42424_200w.jpg",
-          "price": 4.75,
-          "prevPrice": 4.88,
-          "changePct": -2.66,
+          "price": 4.71,
+          "prevPrice": 4.75,
+          "changePct": -0.84,
           "printing": "Normal",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -4768,11 +4630,11 @@
           "setName": "Base Set",
           "setId": "604",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42417_200w.jpg",
-          "price": 4.01,
-          "prevPrice": 4.28,
-          "changePct": -6.31,
+          "price": 3.97,
+          "prevPrice": 4.01,
+          "changePct": -1.0,
           "printing": "Normal",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -4784,281 +4646,35 @@
           "setName": "Base Set",
           "setId": "604",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42421_200w.jpg",
-          "price": 3.13,
+          "price": 3.17,
           "prevPrice": 3.13,
-          "changePct": 0.0,
+          "changePct": 1.28,
           "printing": "Normal",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         }
       ],
       "snapshotRange": {
         "earliest": "2024-12-31",
-        "latest": "2026-11-29",
+        "latest": "2026-11-30",
         "count": 401
       },
       "movers": {
         "1D": {
           "available": true,
-          "baselineDate": "2026-11-28",
+          "baselineDate": "2026-11-29",
           "neededBy": null,
           "label": "vs previous snapshot",
           "gainers": [
             {
-              "id": "108648",
-              "name": "Pokemon Trader",
-              "number": "077/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/108648_200w.jpg",
+              "id": "42352",
+              "name": "Ninetales",
+              "number": "012/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42352_200w.jpg",
               "setName": "Base Set",
-              "price": 5.5,
-              "prevPrice": 5.16,
-              "changePct": 6.59
-            },
-            {
-              "id": "42393",
-              "name": "Clefairy",
-              "number": "005/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42393_200w.jpg",
-              "setName": "Base Set",
-              "price": 50.11,
-              "prevPrice": 47.67,
-              "changePct": 5.12
-            },
-            {
-              "id": "42355",
-              "name": "Venusaur",
-              "number": "015/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42355_200w.jpg",
-              "setName": "Base Set",
-              "price": 135.9,
-              "prevPrice": 130.14,
-              "changePct": 4.43
-            },
-            {
-              "id": "42422",
-              "name": "Pokemon Breeder",
-              "number": "076/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42422_200w.jpg",
-              "setName": "Base Set",
-              "price": 8.85,
-              "prevPrice": 8.58,
-              "changePct": 3.15
-            },
-            {
-              "id": "42363",
-              "name": "Pidgeotto",
-              "number": "022/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42363_200w.jpg",
-              "setName": "Base Set",
-              "price": 15.26,
-              "prevPrice": 14.82,
-              "changePct": 2.97
-            },
-            {
-              "id": "42404",
-              "name": "Gyarados",
-              "number": "006/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42404_200w.jpg",
-              "setName": "Base Set",
-              "price": 63.13,
-              "prevPrice": 61.7,
-              "changePct": 2.32
-            },
-            {
-              "id": "42354",
-              "name": "Raichu",
-              "number": "014/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42354_200w.jpg",
-              "setName": "Base Set",
-              "price": 65.81,
-              "prevPrice": 64.56,
-              "changePct": 1.94
-            },
-            {
-              "id": "42360",
-              "name": "Blastoise",
-              "number": "002/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42360_200w.jpg",
-              "setName": "Base Set",
-              "price": 236.05,
-              "prevPrice": 232.43,
-              "changePct": 1.56
-            },
-            {
-              "id": "42416",
-              "name": "Clefairy Doll",
-              "number": "070/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42416_200w.jpg",
-              "setName": "Base Set",
-              "price": 10.27,
-              "prevPrice": 10.17,
-              "changePct": 0.98
-            },
-            {
-              "id": "86271",
-              "name": "Imposter Professor Oak",
-              "number": "073/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/86271_200w.jpg",
-              "setName": "Base Set",
-              "price": 8.05,
-              "prevPrice": 8.0,
-              "changePct": 0.63
-            }
-          ],
-          "losers": [
-            {
-              "id": "42417",
-              "name": "Computer Search",
-              "number": "071/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42417_200w.jpg",
-              "setName": "Base Set",
-              "price": 4.01,
-              "prevPrice": 4.28,
-              "changePct": -6.31
-            },
-            {
-              "id": "42347",
-              "name": "Mewtwo",
-              "number": "010/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42347_200w.jpg",
-              "setName": "Base Set",
-              "price": 82.7,
-              "prevPrice": 87.5,
-              "changePct": -5.49
-            },
-            {
-              "id": "42357",
-              "name": "Beedrill",
-              "number": "017/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42357_200w.jpg",
-              "setName": "Base Set",
-              "price": 5.32,
-              "prevPrice": 5.5,
-              "changePct": -3.27
-            },
-            {
-              "id": "42424",
-              "name": "Super Energy Removal",
-              "number": "079/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42424_200w.jpg",
-              "setName": "Base Set",
-              "price": 4.75,
-              "prevPrice": 4.88,
-              "changePct": -2.66
-            },
-            {
-              "id": "42358",
-              "name": "Dragonair",
-              "number": "018/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42358_200w.jpg",
-              "setName": "Base Set",
-              "price": 17.6,
-              "prevPrice": 18.03,
-              "changePct": -2.38
-            },
-            {
-              "id": "42382",
-              "name": "Charizard",
-              "number": "004/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42382_200w.jpg",
-              "setName": "Base Set",
-              "price": 999.65,
-              "prevPrice": 1022.84,
-              "changePct": -2.27
-            },
-            {
-              "id": "42361",
-              "name": "Electabuzz",
-              "number": "020/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42361_200w.jpg",
-              "setName": "Base Set",
-              "price": 9.14,
-              "prevPrice": 9.29,
-              "changePct": -1.61
-            },
-            {
-              "id": "42362",
-              "name": "Electrode",
-              "number": "021/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42362_200w.jpg",
-              "setName": "Base Set",
-              "price": 9.16,
-              "prevPrice": 9.3,
-              "changePct": -1.51
-            },
-            {
-              "id": "42418",
-              "name": "Devolution Spray",
-              "number": "072/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42418_200w.jpg",
-              "setName": "Base Set",
-              "price": 6.11,
-              "prevPrice": 6.19,
-              "changePct": -1.29
-            },
-            {
-              "id": "42359",
-              "name": "Dugtrio",
-              "number": "019/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42359_200w.jpg",
-              "setName": "Base Set",
-              "price": 10.68,
-              "prevPrice": 10.8,
-              "changePct": -1.11
-            }
-          ],
-          "breadth": {
-            "available": true,
-            "advancing": 11,
-            "declining": 16,
-            "unchanged": 4
-          }
-        },
-        "5D": {
-          "available": true,
-          "baselineDate": "2026-11-24",
-          "neededBy": "2026-11-24",
-          "label": "vs 2026-11-24",
-          "gainers": [
-            {
-              "id": "42363",
-              "name": "Pidgeotto",
-              "number": "022/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42363_200w.jpg",
-              "setName": "Base Set",
-              "price": 15.26,
-              "prevPrice": 11.45,
-              "changePct": 33.28
-            },
-            {
-              "id": "42422",
-              "name": "Pokemon Breeder",
-              "number": "076/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42422_200w.jpg",
-              "setName": "Base Set",
-              "price": 8.85,
-              "prevPrice": 7.39,
-              "changePct": 19.76
-            },
-            {
-              "id": "42416",
-              "name": "Clefairy Doll",
-              "number": "070/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42416_200w.jpg",
-              "setName": "Base Set",
-              "price": 10.27,
-              "prevPrice": 8.67,
-              "changePct": 18.45
-            },
-            {
-              "id": "108648",
-              "name": "Pokemon Trader",
-              "number": "077/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/108648_200w.jpg",
-              "setName": "Base Set",
-              "price": 5.5,
-              "prevPrice": 5.17,
-              "changePct": 6.38
+              "price": 40.45,
+              "prevPrice": 36.92,
+              "changePct": 9.56
             },
             {
               "id": "42415",
@@ -5066,19 +4682,9 @@
               "number": "007/102",
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/42415_200w.jpg",
               "setName": "Base Set",
-              "price": 20.48,
-              "prevPrice": 19.32,
-              "changePct": 6.0
-            },
-            {
-              "id": "42404",
-              "name": "Gyarados",
-              "number": "006/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42404_200w.jpg",
-              "setName": "Base Set",
-              "price": 63.13,
-              "prevPrice": 60.38,
-              "changePct": 4.55
+              "price": 22.13,
+              "prevPrice": 20.48,
+              "changePct": 8.06
             },
             {
               "id": "42393",
@@ -5086,9 +4692,9 @@
               "number": "005/102",
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/42393_200w.jpg",
               "setName": "Base Set",
-              "price": 50.11,
-              "prevPrice": 47.96,
-              "changePct": 4.48
+              "price": 52.74,
+              "prevPrice": 50.11,
+              "changePct": 5.25
             },
             {
               "id": "86271",
@@ -5096,19 +4702,101 @@
               "number": "073/102",
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/86271_200w.jpg",
               "setName": "Base Set",
-              "price": 8.05,
-              "prevPrice": 7.83,
-              "changePct": 2.81
+              "price": 8.34,
+              "prevPrice": 8.05,
+              "changePct": 3.6
             },
             {
-              "id": "42424",
-              "name": "Super Energy Removal",
-              "number": "079/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42424_200w.jpg",
+              "id": "42363",
+              "name": "Pidgeotto",
+              "number": "022/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42363_200w.jpg",
               "setName": "Base Set",
-              "price": 4.75,
-              "prevPrice": 4.62,
-              "changePct": 2.81
+              "price": 15.8,
+              "prevPrice": 15.26,
+              "changePct": 3.54
+            },
+            {
+              "id": "108648",
+              "name": "Pokemon Trader",
+              "number": "077/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/108648_200w.jpg",
+              "setName": "Base Set",
+              "price": 5.61,
+              "prevPrice": 5.5,
+              "changePct": 2.0
+            },
+            {
+              "id": "42423",
+              "name": "Scoop Up",
+              "number": "078/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42423_200w.jpg",
+              "setName": "Base Set",
+              "price": 9.21,
+              "prevPrice": 9.04,
+              "changePct": 1.88
+            },
+            {
+              "id": "42360",
+              "name": "Blastoise",
+              "number": "002/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42360_200w.jpg",
+              "setName": "Base Set",
+              "price": 240.02,
+              "prevPrice": 236.05,
+              "changePct": 1.68
+            },
+            {
+              "id": "42421",
+              "name": "Lass",
+              "number": "075/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42421_200w.jpg",
+              "setName": "Base Set",
+              "price": 3.17,
+              "prevPrice": 3.13,
+              "changePct": 1.28
+            },
+            {
+              "id": "42346",
+              "name": "Alakazam",
+              "number": "001/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42346_200w.jpg",
+              "setName": "Base Set",
+              "price": 75.46,
+              "prevPrice": 74.56,
+              "changePct": 1.21
+            }
+          ],
+          "losers": [
+            {
+              "id": "42357",
+              "name": "Beedrill",
+              "number": "017/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42357_200w.jpg",
+              "setName": "Base Set",
+              "price": 5.09,
+              "prevPrice": 5.32,
+              "changePct": -4.32
+            },
+            {
+              "id": "42361",
+              "name": "Electabuzz",
+              "number": "020/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42361_200w.jpg",
+              "setName": "Base Set",
+              "price": 8.88,
+              "prevPrice": 9.14,
+              "changePct": -2.84
+            },
+            {
+              "id": "42382",
+              "name": "Charizard",
+              "number": "004/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42382_200w.jpg",
+              "setName": "Base Set",
+              "price": 978.94,
+              "prevPrice": 999.65,
+              "changePct": -2.07
             },
             {
               "id": "42420",
@@ -5116,145 +4804,19 @@
               "number": "074/102",
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/42420_200w.jpg",
               "setName": "Base Set",
-              "price": 8.99,
-              "prevPrice": 8.78,
-              "changePct": 2.39
-            }
-          ],
-          "losers": [
-            {
-              "id": "42421",
-              "name": "Lass",
-              "number": "075/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42421_200w.jpg",
-              "setName": "Base Set",
-              "price": 3.13,
-              "prevPrice": 3.6,
-              "changePct": -13.06
+              "price": 8.82,
+              "prevPrice": 8.99,
+              "changePct": -1.89
             },
             {
-              "id": "42358",
-              "name": "Dragonair",
-              "number": "018/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42358_200w.jpg",
+              "id": "42353",
+              "name": "Poliwrath",
+              "number": "013/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42353_200w.jpg",
               "setName": "Base Set",
-              "price": 17.6,
-              "prevPrice": 19.61,
-              "changePct": -10.25
-            },
-            {
-              "id": "42417",
-              "name": "Computer Search",
-              "number": "071/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42417_200w.jpg",
-              "setName": "Base Set",
-              "price": 4.01,
-              "prevPrice": 4.36,
-              "changePct": -8.03
-            },
-            {
-              "id": "42357",
-              "name": "Beedrill",
-              "number": "017/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42357_200w.jpg",
-              "setName": "Base Set",
-              "price": 5.32,
-              "prevPrice": 5.77,
-              "changePct": -7.8
-            },
-            {
-              "id": "42371",
-              "name": "Chansey",
-              "number": "003/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42371_200w.jpg",
-              "setName": "Base Set",
-              "price": 48.21,
-              "prevPrice": 52.2,
-              "changePct": -7.64
-            },
-            {
-              "id": "42423",
-              "name": "Scoop Up",
-              "number": "078/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42423_200w.jpg",
-              "setName": "Base Set",
-              "price": 9.04,
-              "prevPrice": 9.77,
-              "changePct": -7.47
-            },
-            {
-              "id": "42351",
-              "name": "Nidoking",
-              "number": "011/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42351_200w.jpg",
-              "setName": "Base Set",
-              "price": 39.16,
-              "prevPrice": 41.45,
-              "changePct": -5.52
-            },
-            {
-              "id": "42347",
-              "name": "Mewtwo",
-              "number": "010/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42347_200w.jpg",
-              "setName": "Base Set",
-              "price": 82.7,
-              "prevPrice": 87.46,
-              "changePct": -5.44
-            },
-            {
-              "id": "42361",
-              "name": "Electabuzz",
-              "number": "020/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42361_200w.jpg",
-              "setName": "Base Set",
-              "price": 9.14,
-              "prevPrice": 9.56,
-              "changePct": -4.39
-            },
-            {
-              "id": "42418",
-              "name": "Devolution Spray",
-              "number": "072/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42418_200w.jpg",
-              "setName": "Base Set",
-              "price": 6.11,
-              "prevPrice": 6.36,
-              "changePct": -3.93
-            }
-          ],
-          "breadth": {
-            "available": true,
-            "advancing": 17,
-            "declining": 14,
-            "unchanged": 0
-          }
-        },
-        "30D": {
-          "available": true,
-          "baselineDate": "2026-10-30",
-          "neededBy": "2026-10-30",
-          "label": "vs 2026-10-30",
-          "gainers": [
-            {
-              "id": "42363",
-              "name": "Pidgeotto",
-              "number": "022/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42363_200w.jpg",
-              "setName": "Base Set",
-              "price": 15.26,
-              "prevPrice": 9.02,
-              "changePct": 69.18
-            },
-            {
-              "id": "42424",
-              "name": "Super Energy Removal",
-              "number": "079/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42424_200w.jpg",
-              "setName": "Base Set",
-              "price": 4.75,
-              "prevPrice": 3.77,
-              "changePct": 25.99
+              "price": 33.84,
+              "prevPrice": 34.36,
+              "changePct": -1.51
             },
             {
               "id": "42422",
@@ -5262,39 +4824,19 @@
               "number": "076/102",
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/42422_200w.jpg",
               "setName": "Base Set",
-              "price": 8.85,
-              "prevPrice": 7.06,
-              "changePct": 25.35
+              "price": 8.73,
+              "prevPrice": 8.85,
+              "changePct": -1.36
             },
             {
-              "id": "42416",
-              "name": "Clefairy Doll",
-              "number": "070/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42416_200w.jpg",
+              "id": "42359",
+              "name": "Dugtrio",
+              "number": "019/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42359_200w.jpg",
               "setName": "Base Set",
-              "price": 10.27,
-              "prevPrice": 8.29,
-              "changePct": 23.88
-            },
-            {
-              "id": "86271",
-              "name": "Imposter Professor Oak",
-              "number": "073/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/86271_200w.jpg",
-              "setName": "Base Set",
-              "price": 8.05,
-              "prevPrice": 6.84,
-              "changePct": 17.69
-            },
-            {
-              "id": "42356",
-              "name": "Zapdos",
-              "number": "016/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42356_200w.jpg",
-              "setName": "Base Set",
-              "price": 58.98,
-              "prevPrice": 51.23,
-              "changePct": 15.13
+              "price": 10.54,
+              "prevPrice": 10.68,
+              "changePct": -1.31
             },
             {
               "id": "42417",
@@ -5302,9 +4844,9 @@
               "number": "071/102",
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/42417_200w.jpg",
               "setName": "Base Set",
-              "price": 4.01,
-              "prevPrice": 3.56,
-              "changePct": 12.64
+              "price": 3.97,
+              "prevPrice": 4.01,
+              "changePct": -1.0
             },
             {
               "id": "42404",
@@ -5312,9 +4854,53 @@
               "number": "006/102",
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/42404_200w.jpg",
               "setName": "Base Set",
-              "price": 63.13,
-              "prevPrice": 56.76,
-              "changePct": 11.22
+              "price": 62.53,
+              "prevPrice": 63.13,
+              "changePct": -0.95
+            },
+            {
+              "id": "42371",
+              "name": "Chansey",
+              "number": "003/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42371_200w.jpg",
+              "setName": "Base Set",
+              "price": 47.77,
+              "prevPrice": 48.21,
+              "changePct": -0.91
+            }
+          ],
+          "breadth": {
+            "available": true,
+            "advancing": 16,
+            "declining": 14,
+            "unchanged": 1
+          }
+        },
+        "5D": {
+          "available": true,
+          "baselineDate": "2026-11-25",
+          "neededBy": "2026-11-25",
+          "label": "vs 2026-11-25",
+          "gainers": [
+            {
+              "id": "42422",
+              "name": "Pokemon Breeder",
+              "number": "076/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42422_200w.jpg",
+              "setName": "Base Set",
+              "price": 8.73,
+              "prevPrice": 7.63,
+              "changePct": 14.42
+            },
+            {
+              "id": "42415",
+              "name": "Hitmonchan",
+              "number": "007/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42415_200w.jpg",
+              "setName": "Base Set",
+              "price": 22.13,
+              "prevPrice": 19.92,
+              "changePct": 11.09
             },
             {
               "id": "42393",
@@ -5322,19 +4908,295 @@
               "number": "005/102",
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/42393_200w.jpg",
               "setName": "Base Set",
-              "price": 50.11,
-              "prevPrice": 46.46,
-              "changePct": 7.86
+              "price": 52.74,
+              "prevPrice": 47.96,
+              "changePct": 9.97
             },
             {
-              "id": "42354",
-              "name": "Raichu",
-              "number": "014/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42354_200w.jpg",
+              "id": "42352",
+              "name": "Ninetales",
+              "number": "012/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42352_200w.jpg",
               "setName": "Base Set",
-              "price": 65.81,
-              "prevPrice": 63.05,
-              "changePct": 4.38
+              "price": 40.45,
+              "prevPrice": 36.81,
+              "changePct": 9.89
+            },
+            {
+              "id": "108648",
+              "name": "Pokemon Trader",
+              "number": "077/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/108648_200w.jpg",
+              "setName": "Base Set",
+              "price": 5.61,
+              "prevPrice": 5.17,
+              "changePct": 8.51
+            },
+            {
+              "id": "42363",
+              "name": "Pidgeotto",
+              "number": "022/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42363_200w.jpg",
+              "setName": "Base Set",
+              "price": 15.8,
+              "prevPrice": 14.77,
+              "changePct": 6.97
+            },
+            {
+              "id": "86271",
+              "name": "Imposter Professor Oak",
+              "number": "073/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/86271_200w.jpg",
+              "setName": "Base Set",
+              "price": 8.34,
+              "prevPrice": 7.89,
+              "changePct": 5.7
+            },
+            {
+              "id": "42360",
+              "name": "Blastoise",
+              "number": "002/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42360_200w.jpg",
+              "setName": "Base Set",
+              "price": 240.02,
+              "prevPrice": 232.43,
+              "changePct": 3.27
+            },
+            {
+              "id": "42404",
+              "name": "Gyarados",
+              "number": "006/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42404_200w.jpg",
+              "setName": "Base Set",
+              "price": 62.53,
+              "prevPrice": 60.82,
+              "changePct": 2.81
+            },
+            {
+              "id": "42356",
+              "name": "Zapdos",
+              "number": "016/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42356_200w.jpg",
+              "setName": "Base Set",
+              "price": 59.28,
+              "prevPrice": 57.96,
+              "changePct": 2.28
+            }
+          ],
+          "losers": [
+            {
+              "id": "42357",
+              "name": "Beedrill",
+              "number": "017/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42357_200w.jpg",
+              "setName": "Base Set",
+              "price": 5.09,
+              "prevPrice": 5.91,
+              "changePct": -13.87
+            },
+            {
+              "id": "42421",
+              "name": "Lass",
+              "number": "075/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42421_200w.jpg",
+              "setName": "Base Set",
+              "price": 3.17,
+              "prevPrice": 3.6,
+              "changePct": -11.94
+            },
+            {
+              "id": "42417",
+              "name": "Computer Search",
+              "number": "071/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42417_200w.jpg",
+              "setName": "Base Set",
+              "price": 3.97,
+              "prevPrice": 4.36,
+              "changePct": -8.94
+            },
+            {
+              "id": "42358",
+              "name": "Dragonair",
+              "number": "018/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42358_200w.jpg",
+              "setName": "Base Set",
+              "price": 17.68,
+              "prevPrice": 19.22,
+              "changePct": -8.01
+            },
+            {
+              "id": "42361",
+              "name": "Electabuzz",
+              "number": "020/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42361_200w.jpg",
+              "setName": "Base Set",
+              "price": 8.88,
+              "prevPrice": 9.52,
+              "changePct": -6.72
+            },
+            {
+              "id": "42351",
+              "name": "Nidoking",
+              "number": "011/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42351_200w.jpg",
+              "setName": "Base Set",
+              "price": 39.06,
+              "prevPrice": 41.57,
+              "changePct": -6.04
+            },
+            {
+              "id": "42423",
+              "name": "Scoop Up",
+              "number": "078/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42423_200w.jpg",
+              "setName": "Base Set",
+              "price": 9.21,
+              "prevPrice": 9.77,
+              "changePct": -5.73
+            },
+            {
+              "id": "42371",
+              "name": "Chansey",
+              "number": "003/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42371_200w.jpg",
+              "setName": "Base Set",
+              "price": 47.77,
+              "prevPrice": 50.57,
+              "changePct": -5.54
+            },
+            {
+              "id": "42418",
+              "name": "Devolution Spray",
+              "number": "072/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42418_200w.jpg",
+              "setName": "Base Set",
+              "price": 6.06,
+              "prevPrice": 6.35,
+              "changePct": -4.57
+            },
+            {
+              "id": "42347",
+              "name": "Mewtwo",
+              "number": "010/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42347_200w.jpg",
+              "setName": "Base Set",
+              "price": 83.11,
+              "prevPrice": 86.88,
+              "changePct": -4.34
+            }
+          ],
+          "breadth": {
+            "available": true,
+            "advancing": 15,
+            "declining": 16,
+            "unchanged": 0
+          }
+        },
+        "30D": {
+          "available": true,
+          "baselineDate": "2026-10-31",
+          "neededBy": "2026-10-31",
+          "label": "vs 2026-10-31",
+          "gainers": [
+            {
+              "id": "42363",
+              "name": "Pidgeotto",
+              "number": "022/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42363_200w.jpg",
+              "setName": "Base Set",
+              "price": 15.8,
+              "prevPrice": 9.02,
+              "changePct": 75.17
+            },
+            {
+              "id": "42424",
+              "name": "Super Energy Removal",
+              "number": "079/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42424_200w.jpg",
+              "setName": "Base Set",
+              "price": 4.71,
+              "prevPrice": 3.77,
+              "changePct": 24.93
+            },
+            {
+              "id": "42416",
+              "name": "Clefairy Doll",
+              "number": "070/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42416_200w.jpg",
+              "setName": "Base Set",
+              "price": 10.29,
+              "prevPrice": 8.29,
+              "changePct": 24.13
+            },
+            {
+              "id": "42422",
+              "name": "Pokemon Breeder",
+              "number": "076/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42422_200w.jpg",
+              "setName": "Base Set",
+              "price": 8.73,
+              "prevPrice": 7.06,
+              "changePct": 23.65
+            },
+            {
+              "id": "86271",
+              "name": "Imposter Professor Oak",
+              "number": "073/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/86271_200w.jpg",
+              "setName": "Base Set",
+              "price": 8.34,
+              "prevPrice": 6.79,
+              "changePct": 22.83
+            },
+            {
+              "id": "42356",
+              "name": "Zapdos",
+              "number": "016/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42356_200w.jpg",
+              "setName": "Base Set",
+              "price": 59.28,
+              "prevPrice": 51.42,
+              "changePct": 15.29
+            },
+            {
+              "id": "42393",
+              "name": "Clefairy",
+              "number": "005/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42393_200w.jpg",
+              "setName": "Base Set",
+              "price": 52.74,
+              "prevPrice": 46.46,
+              "changePct": 13.52
+            },
+            {
+              "id": "42415",
+              "name": "Hitmonchan",
+              "number": "007/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42415_200w.jpg",
+              "setName": "Base Set",
+              "price": 22.13,
+              "prevPrice": 19.53,
+              "changePct": 13.31
+            },
+            {
+              "id": "42417",
+              "name": "Computer Search",
+              "number": "071/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42417_200w.jpg",
+              "setName": "Base Set",
+              "price": 3.97,
+              "prevPrice": 3.56,
+              "changePct": 11.52
+            },
+            {
+              "id": "42352",
+              "name": "Ninetales",
+              "number": "012/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42352_200w.jpg",
+              "setName": "Base Set",
+              "price": 40.45,
+              "prevPrice": 36.51,
+              "changePct": 10.79
             }
           ],
           "losers": [
@@ -5344,9 +5206,9 @@
               "number": "072/102",
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/42418_200w.jpg",
               "setName": "Base Set",
-              "price": 6.11,
+              "price": 6.06,
               "prevPrice": 8.51,
-              "changePct": -28.2
+              "changePct": -28.79
             },
             {
               "id": "42359",
@@ -5354,9 +5216,9 @@
               "number": "019/102",
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/42359_200w.jpg",
               "setName": "Base Set",
-              "price": 10.68,
+              "price": 10.54,
               "prevPrice": 14.33,
-              "changePct": -25.47
+              "changePct": -26.45
             },
             {
               "id": "42361",
@@ -5364,19 +5226,9 @@
               "number": "020/102",
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/42361_200w.jpg",
               "setName": "Base Set",
-              "price": 9.14,
+              "price": 8.88,
               "prevPrice": 10.68,
-              "changePct": -14.42
-            },
-            {
-              "id": "42421",
-              "name": "Lass",
-              "number": "075/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42421_200w.jpg",
-              "setName": "Base Set",
-              "price": 3.13,
-              "prevPrice": 3.61,
-              "changePct": -13.3
+              "changePct": -16.85
             },
             {
               "id": "42357",
@@ -5384,9 +5236,9 @@
               "number": "017/102",
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/42357_200w.jpg",
               "setName": "Base Set",
-              "price": 5.32,
-              "prevPrice": 6.13,
-              "changePct": -13.21
+              "price": 5.09,
+              "prevPrice": 5.89,
+              "changePct": -13.58
             },
             {
               "id": "42371",
@@ -5394,9 +5246,19 @@
               "number": "003/102",
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/42371_200w.jpg",
               "setName": "Base Set",
-              "price": 48.21,
+              "price": 47.77,
               "prevPrice": 54.84,
-              "changePct": -12.09
+              "changePct": -12.89
+            },
+            {
+              "id": "42421",
+              "name": "Lass",
+              "number": "075/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42421_200w.jpg",
+              "setName": "Base Set",
+              "price": 3.17,
+              "prevPrice": 3.61,
+              "changePct": -12.19
             },
             {
               "id": "42358",
@@ -5404,9 +5266,9 @@
               "number": "018/102",
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/42358_200w.jpg",
               "setName": "Base Set",
-              "price": 17.6,
+              "price": 17.68,
               "prevPrice": 19.47,
-              "changePct": -9.6
+              "changePct": -9.19
             },
             {
               "id": "42362",
@@ -5414,19 +5276,19 @@
               "number": "021/102",
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/42362_200w.jpg",
               "setName": "Base Set",
-              "price": 9.16,
-              "prevPrice": 9.76,
-              "changePct": -6.15
+              "price": 9.17,
+              "prevPrice": 9.88,
+              "changePct": -7.19
             },
             {
-              "id": "42423",
-              "name": "Scoop Up",
-              "number": "078/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42423_200w.jpg",
+              "id": "42351",
+              "name": "Nidoking",
+              "number": "011/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42351_200w.jpg",
               "setName": "Base Set",
-              "price": 9.04,
-              "prevPrice": 9.58,
-              "changePct": -5.64
+              "price": 39.06,
+              "prevPrice": 41.31,
+              "changePct": -5.45
             },
             {
               "id": "42355",
@@ -5441,16 +5303,16 @@
           ],
           "breadth": {
             "available": true,
-            "advancing": 15,
-            "declining": 16,
+            "advancing": 14,
+            "declining": 17,
             "unchanged": 0
           }
         },
         "1Y": {
           "available": true,
-          "baselineDate": "2025-11-29",
-          "neededBy": "2025-11-29",
-          "label": "vs 2025-11-29",
+          "baselineDate": "2025-11-30",
+          "neededBy": "2025-11-30",
+          "label": "vs 2025-11-30",
           "gainers": [
             {
               "id": "42382",
@@ -5458,9 +5320,9 @@
               "number": "004/102",
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/42382_200w.jpg",
               "setName": "Base Set",
-              "price": 999.65,
+              "price": 978.94,
               "prevPrice": 463.35,
-              "changePct": 115.74
+              "changePct": 111.27
             },
             {
               "id": "42371",
@@ -5468,19 +5330,9 @@
               "number": "003/102",
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/42371_200w.jpg",
               "setName": "Base Set",
-              "price": 48.21,
-              "prevPrice": 22.55,
-              "changePct": 113.79
-            },
-            {
-              "id": "42433",
-              "name": "Magneton",
-              "number": "009/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42433_200w.jpg",
-              "setName": "Base Set",
-              "price": 30.27,
-              "prevPrice": 14.69,
-              "changePct": 106.06
+              "price": 47.77,
+              "prevPrice": 22.65,
+              "changePct": 110.91
             },
             {
               "id": "42393",
@@ -5488,9 +5340,19 @@
               "number": "005/102",
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/42393_200w.jpg",
               "setName": "Base Set",
-              "price": 50.11,
-              "prevPrice": 25.23,
-              "changePct": 98.61
+              "price": 52.74,
+              "prevPrice": 25.24,
+              "changePct": 108.95
+            },
+            {
+              "id": "42433",
+              "name": "Magneton",
+              "number": "009/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42433_200w.jpg",
+              "setName": "Base Set",
+              "price": 30.43,
+              "prevPrice": 15.08,
+              "changePct": 101.79
             },
             {
               "id": "42347",
@@ -5498,9 +5360,9 @@
               "number": "010/102",
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/42347_200w.jpg",
               "setName": "Base Set",
-              "price": 82.7,
-              "prevPrice": 42.05,
-              "changePct": 96.67
+              "price": 83.11,
+              "prevPrice": 42.57,
+              "changePct": 95.23
             },
             {
               "id": "42404",
@@ -5508,19 +5370,9 @@
               "number": "006/102",
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/42404_200w.jpg",
               "setName": "Base Set",
-              "price": 63.13,
-              "prevPrice": 33.94,
-              "changePct": 86.0
-            },
-            {
-              "id": "42353",
-              "name": "Poliwrath",
-              "number": "013/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42353_200w.jpg",
-              "setName": "Base Set",
-              "price": 34.36,
-              "prevPrice": 18.97,
-              "changePct": 81.13
+              "price": 62.53,
+              "prevPrice": 33.91,
+              "changePct": 84.4
             },
             {
               "id": "42352",
@@ -5528,9 +5380,19 @@
               "number": "012/102",
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/42352_200w.jpg",
               "setName": "Base Set",
-              "price": 36.92,
-              "prevPrice": 22.0,
-              "changePct": 67.82
+              "price": 40.45,
+              "prevPrice": 22.18,
+              "changePct": 82.37
+            },
+            {
+              "id": "42353",
+              "name": "Poliwrath",
+              "number": "013/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42353_200w.jpg",
+              "setName": "Base Set",
+              "price": 33.84,
+              "prevPrice": 18.97,
+              "changePct": 78.39
             },
             {
               "id": "42363",
@@ -5538,9 +5400,9 @@
               "number": "022/102",
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/42363_200w.jpg",
               "setName": "Base Set",
-              "price": 15.26,
-              "prevPrice": 9.48,
-              "changePct": 60.97
+              "price": 15.8,
+              "prevPrice": 9.45,
+              "changePct": 67.2
             },
             {
               "id": "42416",
@@ -5548,17 +5410,28 @@
               "number": "070/102",
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/42416_200w.jpg",
               "setName": "Base Set",
-              "price": 10.27,
+              "price": 10.29,
               "prevPrice": 6.39,
-              "changePct": 60.72
+              "changePct": 61.03
             }
           ],
-          "losers": [],
+          "losers": [
+            {
+              "id": "42420",
+              "name": "Item Finder",
+              "number": "074/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42420_200w.jpg",
+              "setName": "Base Set",
+              "price": 8.82,
+              "prevPrice": 8.99,
+              "changePct": -1.89
+            }
+          ],
           "breadth": {
             "available": true,
             "advancing": 30,
-            "declining": 0,
-            "unchanged": 1
+            "declining": 1,
+            "unchanged": 0
           }
         },
         "YTD": {
@@ -5568,24 +5441,24 @@
           "label": "vs 2026-01-01",
           "gainers": [
             {
-              "id": "42382",
-              "name": "Charizard",
-              "number": "004/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42382_200w.jpg",
-              "setName": "Base Set",
-              "price": 999.65,
-              "prevPrice": 483.19,
-              "changePct": 106.89
-            },
-            {
               "id": "42393",
               "name": "Clefairy",
               "number": "005/102",
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/42393_200w.jpg",
               "setName": "Base Set",
-              "price": 50.11,
+              "price": 52.74,
               "prevPrice": 24.85,
-              "changePct": 101.65
+              "changePct": 112.23
+            },
+            {
+              "id": "42382",
+              "name": "Charizard",
+              "number": "004/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42382_200w.jpg",
+              "setName": "Base Set",
+              "price": 978.94,
+              "prevPrice": 483.19,
+              "changePct": 102.6
             },
             {
               "id": "42347",
@@ -5593,19 +5466,9 @@
               "number": "010/102",
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/42347_200w.jpg",
               "setName": "Base Set",
-              "price": 82.7,
+              "price": 83.11,
               "prevPrice": 44.06,
-              "changePct": 87.7
-            },
-            {
-              "id": "42404",
-              "name": "Gyarados",
-              "number": "006/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42404_200w.jpg",
-              "setName": "Base Set",
-              "price": 63.13,
-              "prevPrice": 35.22,
-              "changePct": 79.24
+              "changePct": 88.63
             },
             {
               "id": "42416",
@@ -5613,19 +5476,9 @@
               "number": "070/102",
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/42416_200w.jpg",
               "setName": "Base Set",
-              "price": 10.27,
+              "price": 10.29,
               "prevPrice": 5.75,
-              "changePct": 78.61
-            },
-            {
-              "id": "42433",
-              "name": "Magneton",
-              "number": "009/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42433_200w.jpg",
-              "setName": "Base Set",
-              "price": 30.27,
-              "prevPrice": 17.35,
-              "changePct": 74.47
+              "changePct": 78.96
             },
             {
               "id": "86271",
@@ -5633,19 +5486,29 @@
               "number": "073/102",
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/86271_200w.jpg",
               "setName": "Base Set",
-              "price": 8.05,
+              "price": 8.34,
               "prevPrice": 4.68,
-              "changePct": 72.01
+              "changePct": 78.21
             },
             {
-              "id": "42353",
-              "name": "Poliwrath",
-              "number": "013/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42353_200w.jpg",
+              "id": "42404",
+              "name": "Gyarados",
+              "number": "006/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42404_200w.jpg",
               "setName": "Base Set",
-              "price": 34.36,
-              "prevPrice": 20.56,
-              "changePct": 67.12
+              "price": 62.53,
+              "prevPrice": 35.22,
+              "changePct": 77.54
+            },
+            {
+              "id": "42433",
+              "name": "Magneton",
+              "number": "009/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42433_200w.jpg",
+              "setName": "Base Set",
+              "price": 30.43,
+              "prevPrice": 17.35,
+              "changePct": 75.39
             },
             {
               "id": "42363",
@@ -5653,19 +5516,29 @@
               "number": "022/102",
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/42363_200w.jpg",
               "setName": "Base Set",
-              "price": 15.26,
+              "price": 15.8,
               "prevPrice": 9.41,
-              "changePct": 62.17
+              "changePct": 67.91
             },
             {
-              "id": "42359",
-              "name": "Dugtrio",
-              "number": "019/102",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42359_200w.jpg",
+              "id": "42353",
+              "name": "Poliwrath",
+              "number": "013/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42353_200w.jpg",
               "setName": "Base Set",
-              "price": 10.68,
-              "prevPrice": 6.59,
-              "changePct": 62.06
+              "price": 33.84,
+              "prevPrice": 20.56,
+              "changePct": 64.59
+            },
+            {
+              "id": "42352",
+              "name": "Ninetales",
+              "number": "012/102",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42352_200w.jpg",
+              "setName": "Base Set",
+              "price": 40.45,
+              "prevPrice": 25.01,
+              "changePct": 61.74
             }
           ],
           "losers": [
@@ -5675,9 +5548,9 @@
               "number": "071/102",
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/42417_200w.jpg",
               "setName": "Base Set",
-              "price": 4.01,
+              "price": 3.97,
               "prevPrice": 5.19,
-              "changePct": -22.74
+              "changePct": -23.51
             },
             {
               "id": "42420",
@@ -5685,9 +5558,9 @@
               "number": "074/102",
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/42420_200w.jpg",
               "setName": "Base Set",
-              "price": 8.99,
+              "price": 8.82,
               "prevPrice": 10.02,
-              "changePct": -10.28
+              "changePct": -11.98
             },
             {
               "id": "42357",
@@ -5695,9 +5568,9 @@
               "number": "017/102",
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/42357_200w.jpg",
               "setName": "Base Set",
-              "price": 5.32,
+              "price": 5.09,
               "prevPrice": 5.35,
-              "changePct": -0.56
+              "changePct": -4.86
             }
           ],
           "breadth": {
@@ -5716,48 +5589,48 @@
       "printing": "Base Set 2",
       "groupId": "605",
       "groupName": "Base Set 2",
-      "asOfDate": "2026-11-29",
+      "asOfDate": "2026-11-30",
       "universe": "English Base Set 2 raw / ungraded (TCGPlayer Market, NM)",
       "staleDays": 70,
-      "index": 2404.66,
-      "prevIndex": 2404.4,
-      "change": 0.26,
-      "changePct": 0.01,
+      "index": 2403.08,
+      "prevIndex": 2404.66,
+      "change": -1.58,
+      "changePct": -0.07,
       "changeLabel": "vs previous snapshot",
       "divisor": 0.61325,
       "baseValue": 1000.0,
       "baseDate": "2024-02-08",
       "listedCount": 29,
       "constituentCount": 29,
-      "totalValue": 1474.66,
+      "totalValue": 1473.69,
       "pricedToday": 29,
       "listedUnpriced": [],
       "breadth": {
         "available": true,
-        "advancing": 6,
+        "advancing": 3,
         "declining": 5,
-        "unchanged": 18
+        "unchanged": 21
       },
       "gainers": [
         {
-          "id": "42465",
-          "name": "Zapdos",
-          "number": "020/130",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/42465_200w.jpg",
+          "id": "42500",
+          "name": "Pidgeotto",
+          "number": "028/130",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/42500_200w.jpg",
           "setName": "Base Set 2",
-          "price": 46.6,
-          "prevPrice": 45.87,
-          "changePct": 1.59
+          "price": 5.87,
+          "prevPrice": 5.82,
+          "changePct": 0.86
         },
         {
-          "id": "42467",
-          "name": "Dragonair",
-          "number": "022/130",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/42467_200w.jpg",
+          "id": "42459",
+          "name": "Poliwrath",
+          "number": "015/130",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/42459_200w.jpg",
           "setName": "Base Set 2",
-          "price": 16.74,
-          "prevPrice": 16.51,
-          "changePct": 1.39
+          "price": 21.39,
+          "prevPrice": 21.23,
+          "changePct": 0.75
         },
         {
           "id": "106358",
@@ -5765,39 +5638,9 @@
           "number": "106/130",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/106358_200w.jpg",
           "setName": "Base Set 2",
-          "price": 3.46,
-          "prevPrice": 3.43,
-          "changePct": 0.87
-        },
-        {
-          "id": "42464",
-          "name": "Blastoise",
-          "number": "002/130",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/42464_200w.jpg",
-          "setName": "Base Set 2",
-          "price": 153.01,
-          "prevPrice": 152.12,
-          "changePct": 0.59
-        },
-        {
-          "id": "42445",
-          "name": "Mewtwo",
-          "number": "010/130",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/42445_200w.jpg",
-          "setName": "Base Set 2",
-          "price": 164.92,
-          "prevPrice": 164.52,
-          "changePct": 0.24
-        },
-        {
-          "id": "42500",
-          "name": "Pidgeotto",
-          "number": "028/130",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/42500_200w.jpg",
-          "setName": "Base Set 2",
-          "price": 5.82,
-          "prevPrice": 5.81,
-          "changePct": 0.17
+          "price": 3.48,
+          "prevPrice": 3.46,
+          "changePct": 0.58
         }
       ],
       "losers": [
@@ -5807,29 +5650,9 @@
           "number": "001/130",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42444_200w.jpg",
           "setName": "Base Set 2",
-          "price": 51.45,
-          "prevPrice": 52.99,
-          "changePct": -2.91
-        },
-        {
-          "id": "42557",
-          "name": "Super Energy Removal",
-          "number": "108/130",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/42557_200w.jpg",
-          "setName": "Base Set 2",
-          "price": 2.81,
-          "prevPrice": 2.86,
-          "changePct": -1.75
-        },
-        {
-          "id": "42470",
-          "name": "Electrode",
-          "number": "025/130",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/42470_200w.jpg",
-          "setName": "Base Set 2",
-          "price": 8.91,
-          "prevPrice": 8.99,
-          "changePct": -0.89
+          "price": 50.93,
+          "prevPrice": 51.45,
+          "changePct": -1.01
         },
         {
           "id": "42457",
@@ -5837,19 +5660,39 @@
           "number": "013/130",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42457_200w.jpg",
           "setName": "Base Set 2",
-          "price": 36.92,
-          "prevPrice": 37.15,
-          "changePct": -0.62
+          "price": 36.62,
+          "prevPrice": 36.92,
+          "changePct": -0.81
         },
         {
-          "id": "42448",
-          "name": "Nidoking",
-          "number": "011/130",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/42448_200w.jpg",
+          "id": "42468",
+          "name": "Dugtrio",
+          "number": "023/130",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/42468_200w.jpg",
           "setName": "Base Set 2",
-          "price": 42.97,
-          "prevPrice": 43.2,
-          "changePct": -0.53
+          "price": 4.48,
+          "prevPrice": 4.49,
+          "changePct": -0.22
+        },
+        {
+          "id": "42445",
+          "name": "Mewtwo",
+          "number": "010/130",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/42445_200w.jpg",
+          "setName": "Base Set 2",
+          "price": 164.58,
+          "prevPrice": 164.92,
+          "changePct": -0.21
+        },
+        {
+          "id": "42483",
+          "name": "Clefairy",
+          "number": "006/130",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/42483_200w.jpg",
+          "setName": "Base Set 2",
+          "price": 27.27,
+          "prevPrice": 27.3,
+          "changePct": -0.11
         }
       ],
       "top": [
@@ -5870,7 +5713,7 @@
           "number": "010/130",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42445_200w.jpg",
           "setName": "Base Set 2",
-          "price": 164.92,
+          "price": 164.58,
           "rarity": "Holo Rare"
         },
         {
@@ -5920,7 +5763,7 @@
           "number": "001/130",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42444_200w.jpg",
           "setName": "Base Set 2",
-          "price": 51.45,
+          "price": 50.93,
           "rarity": "Holo Rare"
         },
         {
@@ -5950,7 +5793,7 @@
           "number": "013/130",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42457_200w.jpg",
           "setName": "Base Set 2",
-          "price": 36.92,
+          "price": 36.62,
           "rarity": "Holo Rare"
         }
       ],
@@ -5961,7 +5804,7 @@
           "number": "001/130",
           "rarity": "Holo Rare",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42444_200w.jpg",
-          "price": 51.45,
+          "price": 50.93,
           "printing": "Holofoil",
           "carried": false
         },
@@ -6001,7 +5844,7 @@
           "number": "006/130",
           "rarity": "Holo Rare",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42483_200w.jpg",
-          "price": 27.3,
+          "price": 27.27,
           "printing": "Holofoil",
           "carried": false
         },
@@ -6041,7 +5884,7 @@
           "number": "010/130",
           "rarity": "Holo Rare",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42445_200w.jpg",
-          "price": 164.92,
+          "price": 164.58,
           "printing": "Holofoil",
           "carried": false
         },
@@ -6061,7 +5904,7 @@
           "number": "013/130",
           "rarity": "Holo Rare",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42457_200w.jpg",
-          "price": 36.92,
+          "price": 36.62,
           "printing": "Holofoil",
           "carried": false
         },
@@ -6071,7 +5914,7 @@
           "number": "015/130",
           "rarity": "Holo Rare",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42459_200w.jpg",
-          "price": 21.23,
+          "price": 21.39,
           "printing": "Holofoil",
           "carried": false
         },
@@ -6131,7 +5974,7 @@
           "number": "023/130",
           "rarity": "Rare",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42468_200w.jpg",
-          "price": 4.49,
+          "price": 4.48,
           "printing": "Normal",
           "carried": false
         },
@@ -6161,7 +6004,7 @@
           "number": "028/130",
           "rarity": "Rare",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42500_200w.jpg",
-          "price": 5.82,
+          "price": 5.87,
           "printing": "Normal",
           "carried": false
         },
@@ -6221,7 +6064,7 @@
           "number": "106/130",
           "rarity": "Rare",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/106358_200w.jpg",
-          "price": 3.46,
+          "price": 3.48,
           "printing": "Normal",
           "carried": false
         },
@@ -6260,7 +6103,7 @@
           "prevPrice": 511.58,
           "changePct": 0.0,
           "printing": "Holofoil",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -6272,11 +6115,11 @@
           "setName": "Base Set 2",
           "setId": "605",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42445_200w.jpg",
-          "price": 164.92,
-          "prevPrice": 164.52,
-          "changePct": 0.24,
+          "price": 164.58,
+          "prevPrice": 164.92,
+          "changePct": -0.21,
           "printing": "Holofoil",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -6289,10 +6132,10 @@
           "setId": "605",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42464_200w.jpg",
           "price": 153.01,
-          "prevPrice": 152.12,
-          "changePct": 0.59,
+          "prevPrice": 153.01,
+          "changePct": 0.0,
           "printing": "Holofoil",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -6308,7 +6151,7 @@
           "prevPrice": 122.39,
           "changePct": 0.0,
           "printing": "Holofoil",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -6324,7 +6167,7 @@
           "prevPrice": 69.59,
           "changePct": 0.0,
           "printing": "Holofoil",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -6340,7 +6183,7 @@
           "prevPrice": 63.93,
           "changePct": 0.0,
           "printing": "Holofoil",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -6352,11 +6195,11 @@
           "setName": "Base Set 2",
           "setId": "605",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42444_200w.jpg",
-          "price": 51.45,
-          "prevPrice": 52.99,
-          "changePct": -2.91,
+          "price": 50.93,
+          "prevPrice": 51.45,
+          "changePct": -1.01,
           "printing": "Holofoil",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -6369,10 +6212,10 @@
           "setId": "605",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42465_200w.jpg",
           "price": 46.6,
-          "prevPrice": 45.87,
-          "changePct": 1.59,
+          "prevPrice": 46.6,
+          "changePct": 0.0,
           "printing": "Holofoil",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -6385,10 +6228,10 @@
           "setId": "605",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42448_200w.jpg",
           "price": 42.97,
-          "prevPrice": 43.2,
-          "changePct": -0.53,
+          "prevPrice": 42.97,
+          "changePct": 0.0,
           "printing": "Holofoil",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -6400,11 +6243,11 @@
           "setName": "Base Set 2",
           "setId": "605",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42457_200w.jpg",
-          "price": 36.92,
-          "prevPrice": 37.15,
-          "changePct": -0.62,
+          "price": 36.62,
+          "prevPrice": 36.92,
+          "changePct": -0.81,
           "printing": "Holofoil",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -6420,7 +6263,7 @@
           "prevPrice": 34.32,
           "changePct": 0.0,
           "printing": "Holofoil",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -6432,11 +6275,11 @@
           "setName": "Base Set 2",
           "setId": "605",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42483_200w.jpg",
-          "price": 27.3,
+          "price": 27.27,
           "prevPrice": 27.3,
-          "changePct": 0.0,
+          "changePct": -0.11,
           "printing": "Holofoil",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -6452,7 +6295,7 @@
           "prevPrice": 26.53,
           "changePct": 0.0,
           "printing": "Holofoil",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -6468,7 +6311,7 @@
           "prevPrice": 26.09,
           "changePct": 0.0,
           "printing": "Holofoil",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -6480,11 +6323,11 @@
           "setName": "Base Set 2",
           "setId": "605",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42459_200w.jpg",
-          "price": 21.23,
+          "price": 21.39,
           "prevPrice": 21.23,
-          "changePct": 0.0,
+          "changePct": 0.75,
           "printing": "Holofoil",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -6497,10 +6340,10 @@
           "setId": "605",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42467_200w.jpg",
           "price": 16.74,
-          "prevPrice": 16.51,
-          "changePct": 1.39,
+          "prevPrice": 16.74,
+          "changePct": 0.0,
           "printing": "Normal",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -6513,10 +6356,10 @@
           "setId": "605",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42470_200w.jpg",
           "price": 8.91,
-          "prevPrice": 8.99,
-          "changePct": -0.89,
+          "prevPrice": 8.91,
+          "changePct": 0.0,
           "printing": "Normal",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -6532,7 +6375,7 @@
           "prevPrice": 6.97,
           "changePct": 0.0,
           "printing": "Normal",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -6544,11 +6387,11 @@
           "setName": "Base Set 2",
           "setId": "605",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42500_200w.jpg",
-          "price": 5.82,
-          "prevPrice": 5.81,
-          "changePct": 0.17,
+          "price": 5.87,
+          "prevPrice": 5.82,
+          "changePct": 0.86,
           "printing": "Normal",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -6564,7 +6407,7 @@
           "prevPrice": 5.41,
           "changePct": 0.0,
           "printing": "Normal",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -6580,7 +6423,7 @@
           "prevPrice": 4.75,
           "changePct": 0.0,
           "printing": "Normal",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -6592,11 +6435,11 @@
           "setName": "Base Set 2",
           "setId": "605",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42468_200w.jpg",
-          "price": 4.49,
+          "price": 4.48,
           "prevPrice": 4.49,
-          "changePct": 0.0,
+          "changePct": -0.22,
           "printing": "Normal",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -6612,7 +6455,7 @@
           "prevPrice": 4.05,
           "changePct": 0.0,
           "printing": "Normal",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -6628,7 +6471,7 @@
           "prevPrice": 3.5,
           "changePct": 0.0,
           "printing": "Normal",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -6640,11 +6483,11 @@
           "setName": "Base Set 2",
           "setId": "605",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/106358_200w.jpg",
-          "price": 3.46,
-          "prevPrice": 3.43,
-          "changePct": 0.87,
+          "price": 3.48,
+          "prevPrice": 3.46,
+          "changePct": 0.58,
           "printing": "Normal",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -6660,7 +6503,7 @@
           "prevPrice": 3.01,
           "changePct": 0.0,
           "printing": "Normal",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -6676,7 +6519,7 @@
           "prevPrice": 2.98,
           "changePct": 0.0,
           "printing": "Normal",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -6692,7 +6535,7 @@
           "prevPrice": 2.93,
           "changePct": 0.0,
           "printing": "Normal",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         },
         {
@@ -6705,44 +6548,44 @@
           "setId": "605",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/42557_200w.jpg",
           "price": 2.81,
-          "prevPrice": 2.86,
-          "changePct": -1.75,
+          "prevPrice": 2.81,
+          "changePct": 0.0,
           "printing": "Normal",
-          "pricedAsOf": "2026-11-29",
+          "pricedAsOf": "2026-11-30",
           "carried": false
         }
       ],
       "snapshotRange": {
         "earliest": "2024-12-31",
-        "latest": "2026-11-29",
+        "latest": "2026-11-30",
         "count": 401
       },
       "movers": {
         "1D": {
           "available": true,
-          "baselineDate": "2026-11-28",
+          "baselineDate": "2026-11-29",
           "neededBy": null,
           "label": "vs previous snapshot",
           "gainers": [
             {
-              "id": "42465",
-              "name": "Zapdos",
-              "number": "020/130",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42465_200w.jpg",
+              "id": "42500",
+              "name": "Pidgeotto",
+              "number": "028/130",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42500_200w.jpg",
               "setName": "Base Set 2",
-              "price": 46.6,
-              "prevPrice": 45.87,
-              "changePct": 1.59
+              "price": 5.87,
+              "prevPrice": 5.82,
+              "changePct": 0.86
             },
             {
-              "id": "42467",
-              "name": "Dragonair",
-              "number": "022/130",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42467_200w.jpg",
+              "id": "42459",
+              "name": "Poliwrath",
+              "number": "015/130",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42459_200w.jpg",
               "setName": "Base Set 2",
-              "price": 16.74,
-              "prevPrice": 16.51,
-              "changePct": 1.39
+              "price": 21.39,
+              "prevPrice": 21.23,
+              "changePct": 0.75
             },
             {
               "id": "106358",
@@ -6750,39 +6593,9 @@
               "number": "106/130",
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/106358_200w.jpg",
               "setName": "Base Set 2",
-              "price": 3.46,
-              "prevPrice": 3.43,
-              "changePct": 0.87
-            },
-            {
-              "id": "42464",
-              "name": "Blastoise",
-              "number": "002/130",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42464_200w.jpg",
-              "setName": "Base Set 2",
-              "price": 153.01,
-              "prevPrice": 152.12,
-              "changePct": 0.59
-            },
-            {
-              "id": "42445",
-              "name": "Mewtwo",
-              "number": "010/130",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42445_200w.jpg",
-              "setName": "Base Set 2",
-              "price": 164.92,
-              "prevPrice": 164.52,
-              "changePct": 0.24
-            },
-            {
-              "id": "42500",
-              "name": "Pidgeotto",
-              "number": "028/130",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42500_200w.jpg",
-              "setName": "Base Set 2",
-              "price": 5.82,
-              "prevPrice": 5.81,
-              "changePct": 0.17
+              "price": 3.48,
+              "prevPrice": 3.46,
+              "changePct": 0.58
             }
           ],
           "losers": [
@@ -6792,29 +6605,9 @@
               "number": "001/130",
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/42444_200w.jpg",
               "setName": "Base Set 2",
-              "price": 51.45,
-              "prevPrice": 52.99,
-              "changePct": -2.91
-            },
-            {
-              "id": "42557",
-              "name": "Super Energy Removal",
-              "number": "108/130",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42557_200w.jpg",
-              "setName": "Base Set 2",
-              "price": 2.81,
-              "prevPrice": 2.86,
-              "changePct": -1.75
-            },
-            {
-              "id": "42470",
-              "name": "Electrode",
-              "number": "025/130",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42470_200w.jpg",
-              "setName": "Base Set 2",
-              "price": 8.91,
-              "prevPrice": 8.99,
-              "changePct": -0.89
+              "price": 50.93,
+              "prevPrice": 51.45,
+              "changePct": -1.01
             },
             {
               "id": "42457",
@@ -6822,33 +6615,53 @@
               "number": "013/130",
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/42457_200w.jpg",
               "setName": "Base Set 2",
-              "price": 36.92,
-              "prevPrice": 37.15,
-              "changePct": -0.62
+              "price": 36.62,
+              "prevPrice": 36.92,
+              "changePct": -0.81
             },
             {
-              "id": "42448",
-              "name": "Nidoking",
-              "number": "011/130",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42448_200w.jpg",
+              "id": "42468",
+              "name": "Dugtrio",
+              "number": "023/130",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42468_200w.jpg",
               "setName": "Base Set 2",
-              "price": 42.97,
-              "prevPrice": 43.2,
-              "changePct": -0.53
+              "price": 4.48,
+              "prevPrice": 4.49,
+              "changePct": -0.22
+            },
+            {
+              "id": "42445",
+              "name": "Mewtwo",
+              "number": "010/130",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42445_200w.jpg",
+              "setName": "Base Set 2",
+              "price": 164.58,
+              "prevPrice": 164.92,
+              "changePct": -0.21
+            },
+            {
+              "id": "42483",
+              "name": "Clefairy",
+              "number": "006/130",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42483_200w.jpg",
+              "setName": "Base Set 2",
+              "price": 27.27,
+              "prevPrice": 27.3,
+              "changePct": -0.11
             }
           ],
           "breadth": {
             "available": true,
-            "advancing": 6,
+            "advancing": 3,
             "declining": 5,
-            "unchanged": 18
+            "unchanged": 21
           }
         },
         "5D": {
           "available": true,
-          "baselineDate": "2026-11-24",
-          "neededBy": "2026-11-24",
-          "label": "vs 2026-11-24",
+          "baselineDate": "2026-11-25",
+          "neededBy": "2026-11-25",
+          "label": "vs 2026-11-25",
           "gainers": [
             {
               "id": "42500",
@@ -6856,9 +6669,9 @@
               "number": "028/130",
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/42500_200w.jpg",
               "setName": "Base Set 2",
-              "price": 5.82,
-              "prevPrice": 5.12,
-              "changePct": 13.67
+              "price": 5.87,
+              "prevPrice": 5.13,
+              "changePct": 14.42
             },
             {
               "id": "42446",
@@ -6871,14 +6684,14 @@
               "changePct": 6.16
             },
             {
-              "id": "42556",
-              "name": "Scoop Up",
-              "number": "107/130",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42556_200w.jpg",
+              "id": "106358",
+              "name": "Pokemon Trader",
+              "number": "106/130",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/106358_200w.jpg",
               "setName": "Base Set 2",
-              "price": 5.41,
-              "prevPrice": 5.24,
-              "changePct": 3.24
+              "price": 3.48,
+              "prevPrice": 3.4,
+              "changePct": 2.35
             },
             {
               "id": "42465",
@@ -6889,6 +6702,16 @@
               "price": 46.6,
               "prevPrice": 45.59,
               "changePct": 2.22
+            },
+            {
+              "id": "42556",
+              "name": "Scoop Up",
+              "number": "107/130",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42556_200w.jpg",
+              "setName": "Base Set 2",
+              "price": 5.41,
+              "prevPrice": 5.3,
+              "changePct": 2.08
             },
             {
               "id": "42470",
@@ -6916,9 +6739,9 @@
               "number": "023/130",
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/42468_200w.jpg",
               "setName": "Base Set 2",
-              "price": 4.49,
+              "price": 4.48,
               "prevPrice": 4.44,
-              "changePct": 1.13
+              "changePct": 0.9
             },
             {
               "id": "42462",
@@ -6931,24 +6754,14 @@
               "changePct": 0.77
             },
             {
-              "id": "42555",
-              "name": "Pokemon Breeder",
-              "number": "105/130",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42555_200w.jpg",
+              "id": "42459",
+              "name": "Poliwrath",
+              "number": "015/130",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42459_200w.jpg",
               "setName": "Base Set 2",
-              "price": 4.75,
-              "prevPrice": 4.72,
-              "changePct": 0.64
-            },
-            {
-              "id": "42464",
-              "name": "Blastoise",
-              "number": "002/130",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42464_200w.jpg",
-              "setName": "Base Set 2",
-              "price": 153.01,
-              "prevPrice": 152.12,
-              "changePct": 0.59
+              "price": 21.39,
+              "prevPrice": 21.23,
+              "changePct": 0.75
             }
           ],
           "losers": [
@@ -6963,24 +6776,14 @@
               "changePct": -6.69
             },
             {
-              "id": "42554",
-              "name": "Lass",
-              "number": "104/130",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42554_200w.jpg",
-              "setName": "Base Set 2",
-              "price": 2.98,
-              "prevPrice": 3.13,
-              "changePct": -4.79
-            },
-            {
               "id": "42444",
               "name": "Alakazam",
               "number": "001/130",
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/42444_200w.jpg",
               "setName": "Base Set 2",
-              "price": 51.45,
+              "price": 50.93,
               "prevPrice": 52.99,
-              "changePct": -2.91
+              "changePct": -3.89
             },
             {
               "id": "42553",
@@ -7003,14 +6806,24 @@
               "changePct": -1.75
             },
             {
-              "id": "106358",
-              "name": "Pokemon Trader",
-              "number": "106/130",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/106358_200w.jpg",
+              "id": "42457",
+              "name": "Ninetales",
+              "number": "013/130",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42457_200w.jpg",
               "setName": "Base Set 2",
-              "price": 3.46,
-              "prevPrice": 3.5,
-              "changePct": -1.14
+              "price": 36.62,
+              "prevPrice": 37.24,
+              "changePct": -1.66
+            },
+            {
+              "id": "42554",
+              "name": "Lass",
+              "number": "104/130",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42554_200w.jpg",
+              "setName": "Base Set 2",
+              "price": 2.98,
+              "prevPrice": 3.03,
+              "changePct": -1.65
             },
             {
               "id": "42448",
@@ -7023,26 +6836,6 @@
               "changePct": -1.08
             },
             {
-              "id": "42457",
-              "name": "Ninetales",
-              "number": "013/130",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42457_200w.jpg",
-              "setName": "Base Set 2",
-              "price": 36.92,
-              "prevPrice": 37.24,
-              "changePct": -0.86
-            },
-            {
-              "id": "42552",
-              "name": "Imposter Professor Oak",
-              "number": "102/130",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42552_200w.jpg",
-              "setName": "Base Set 2",
-              "price": 3.5,
-              "prevPrice": 3.53,
-              "changePct": -0.85
-            },
-            {
               "id": "42496",
               "name": "Hitmonchan",
               "number": "008/130",
@@ -7051,21 +6844,51 @@
               "price": 26.53,
               "prevPrice": 26.69,
               "changePct": -0.6
+            },
+            {
+              "id": "42479",
+              "name": "Charizard",
+              "number": "004/130",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42479_200w.jpg",
+              "setName": "Base Set 2",
+              "price": 511.58,
+              "prevPrice": 513.67,
+              "changePct": -0.41
+            },
+            {
+              "id": "42445",
+              "name": "Mewtwo",
+              "number": "010/130",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42445_200w.jpg",
+              "setName": "Base Set 2",
+              "price": 164.58,
+              "prevPrice": 165.24,
+              "changePct": -0.4
             }
           ],
           "breadth": {
             "available": true,
-            "advancing": 11,
-            "declining": 13,
+            "advancing": 13,
+            "declining": 11,
             "unchanged": 5
           }
         },
         "30D": {
           "available": true,
-          "baselineDate": "2026-10-30",
-          "neededBy": "2026-10-30",
-          "label": "vs 2026-10-30",
+          "baselineDate": "2026-10-31",
+          "neededBy": "2026-10-31",
+          "label": "vs 2026-10-31",
           "gainers": [
+            {
+              "id": "42500",
+              "name": "Pidgeotto",
+              "number": "028/130",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42500_200w.jpg",
+              "setName": "Base Set 2",
+              "price": 5.87,
+              "prevPrice": 4.99,
+              "changePct": 17.64
+            },
             {
               "id": "42460",
               "name": "Raichu",
@@ -7075,16 +6898,6 @@
               "price": 69.59,
               "prevPrice": 59.82,
               "changePct": 16.33
-            },
-            {
-              "id": "42500",
-              "name": "Pidgeotto",
-              "number": "028/130",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42500_200w.jpg",
-              "setName": "Base Set 2",
-              "price": 5.82,
-              "prevPrice": 5.03,
-              "changePct": 15.71
             },
             {
               "id": "42465",
@@ -7103,18 +6916,8 @@
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/42446_200w.jpg",
               "setName": "Base Set 2",
               "price": 2.93,
-              "prevPrice": 2.68,
-              "changePct": 9.33
-            },
-            {
-              "id": "42467",
-              "name": "Dragonair",
-              "number": "022/130",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42467_200w.jpg",
-              "setName": "Base Set 2",
-              "price": 16.74,
-              "prevPrice": 15.34,
-              "changePct": 9.13
+              "prevPrice": 2.67,
+              "changePct": 9.74
             },
             {
               "id": "42489",
@@ -7127,14 +6930,24 @@
               "changePct": 8.54
             },
             {
+              "id": "42467",
+              "name": "Dragonair",
+              "number": "022/130",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42467_200w.jpg",
+              "setName": "Base Set 2",
+              "price": 16.74,
+              "prevPrice": 15.52,
+              "changePct": 7.86
+            },
+            {
               "id": "42445",
               "name": "Mewtwo",
               "number": "010/130",
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/42445_200w.jpg",
               "setName": "Base Set 2",
-              "price": 164.92,
+              "price": 164.58,
               "prevPrice": 153.97,
-              "changePct": 7.11
+              "changePct": 6.89
             },
             {
               "id": "42462",
@@ -7194,9 +7007,19 @@
               "number": "015/130",
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/42459_200w.jpg",
               "setName": "Base Set 2",
-              "price": 21.23,
-              "prevPrice": 22.42,
-              "changePct": -5.31
+              "price": 21.39,
+              "prevPrice": 22.75,
+              "changePct": -5.98
+            },
+            {
+              "id": "42444",
+              "name": "Alakazam",
+              "number": "001/130",
+              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42444_200w.jpg",
+              "setName": "Base Set 2",
+              "price": 50.93,
+              "prevPrice": 53.6,
+              "changePct": -4.98
             },
             {
               "id": "42469",
@@ -7209,24 +7032,14 @@
               "changePct": -4.26
             },
             {
-              "id": "42444",
-              "name": "Alakazam",
-              "number": "001/130",
-              "image": "https://tcgplayer-cdn.tcgplayer.com/product/42444_200w.jpg",
-              "setName": "Base Set 2",
-              "price": 51.45,
-              "prevPrice": 53.6,
-              "changePct": -4.01
-            },
-            {
               "id": "42554",
               "name": "Lass",
               "number": "104/130",
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/42554_200w.jpg",
               "setName": "Base Set 2",
               "price": 2.98,
-              "prevPrice": 3.07,
-              "changePct": -2.93
+              "prevPrice": 3.1,
+              "changePct": -3.87
             },
             {
               "id": "42497",
@@ -7271,16 +7084,16 @@
           ],
           "breadth": {
             "available": true,
-            "advancing": 18,
-            "declining": 10,
-            "unchanged": 1
+            "advancing": 16,
+            "declining": 11,
+            "unchanged": 2
           }
         },
         "1Y": {
           "available": true,
-          "baselineDate": "2025-11-29",
-          "neededBy": "2025-11-29",
-          "label": "vs 2025-11-29",
+          "baselineDate": "2025-11-30",
+          "neededBy": "2025-11-30",
+          "label": "vs 2025-11-30",
           "gainers": [
             {
               "id": "42445",
@@ -7288,9 +7101,9 @@
               "number": "010/130",
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/42445_200w.jpg",
               "setName": "Base Set 2",
-              "price": 164.92,
+              "price": 164.58,
               "prevPrice": 42.85,
-              "changePct": 284.88
+              "changePct": 284.08
             },
             {
               "id": "42483",
@@ -7298,9 +7111,9 @@
               "number": "006/130",
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/42483_200w.jpg",
               "setName": "Base Set 2",
-              "price": 27.3,
+              "price": 27.27,
               "prevPrice": 11.36,
-              "changePct": 140.32
+              "changePct": 140.05
             },
             {
               "id": "42470",
@@ -7319,8 +7132,8 @@
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/42489_200w.jpg",
               "setName": "Base Set 2",
               "price": 63.93,
-              "prevPrice": 28.02,
-              "changePct": 128.16
+              "prevPrice": 27.95,
+              "changePct": 128.73
             },
             {
               "id": "42471",
@@ -7349,8 +7162,8 @@
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/42497_200w.jpg",
               "setName": "Base Set 2",
               "price": 26.09,
-              "prevPrice": 12.62,
-              "changePct": 106.74
+              "prevPrice": 12.74,
+              "changePct": 104.79
             },
             {
               "id": "42465",
@@ -7414,9 +7227,9 @@
               "number": "010/130",
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/42445_200w.jpg",
               "setName": "Base Set 2",
-              "price": 164.92,
+              "price": 164.58,
               "prevPrice": 44.36,
-              "changePct": 271.78
+              "changePct": 271.01
             },
             {
               "id": "42470",
@@ -7434,9 +7247,9 @@
               "number": "006/130",
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/42483_200w.jpg",
               "setName": "Base Set 2",
-              "price": 27.3,
+              "price": 27.27,
               "prevPrice": 11.94,
-              "changePct": 128.64
+              "changePct": 128.39
             },
             {
               "id": "42489",
@@ -7526,9 +7339,9 @@
               "number": "106/130",
               "image": "https://tcgplayer-cdn.tcgplayer.com/product/106358_200w.jpg",
               "setName": "Base Set 2",
-              "price": 3.46,
+              "price": 3.48,
               "prevPrice": 3.62,
-              "changePct": -4.42
+              "changePct": -3.87
             }
           ],
           "breadth": {
