@@ -61,3 +61,9 @@ python3 tools/refresh_box_ev.py --root . --pc-dir /tmp/pc-sets
 ```
 
 If `/tmp/pc-sets` is empty the script **exits without writing** (will not invent prices or bump `as_of`). SNKRDUNK Grade A **singles** in `data.json` are also not auto-refreshed. `calc.html` turns the freshness banner orange after ≥8 days (card snapshot `as_of`).
+
+## Base Set PSA / CGC pop
+
+The 人口 table is `market-vintage.html#pop` (`market-base-psa-pop.html` redirects). Weekly scrape: `.github/workflows/update-base-psa-pop.yml` → `tools/refresh_base_psa_pop.py`. PR CI is `--self-test` only.
+
+PriceCharting catalog slugs of the form `pokemon-base-set/{name}-{number}` are often the 1999-2000 copyright page, a tiny unlabeled page, or an empty page, not main Unlimited. `data/base-psa-pop/overrides.json` is applied after every scrape and after `--prices-only`. Locked columns keep TCGBerg PSA (2026-11-29; not an official PSA report), official CGC or RareAlert CGC, and drop prices from the rejected slug. A later scrape must not put those stub figures back. Delete an override only after a verified main-print PriceCharting page is the catalog slug. Do not invent a pop, a price, or a Machamp Unlimited / Base Set 2 column. Details: `data/base-psa-pop/README.md`.

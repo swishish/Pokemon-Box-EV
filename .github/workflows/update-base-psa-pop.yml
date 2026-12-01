@@ -48,6 +48,8 @@ jobs:
           python3 tools/build_base_psa_pop_catalog.py --self-test
           python3 tools/refresh_base_psa_pop.py --self-test
       - name: Fetch PriceCharting POP pages
+        # refresh_base_psa_pop.py re-applies data/base-psa-pop/overrides.json
+        # after the scrape, so rejected slugs cannot replace corrected columns.
         run: python3 tools/refresh_base_psa_pop.py --root .
       - name: Commit updated data
         run: |
