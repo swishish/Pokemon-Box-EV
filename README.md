@@ -120,6 +120,8 @@ Phase 1 **不做**日版熱度頁、eBay、PriceCharting 付費 API、TickerMint
 
 英文 Base 頁 `market-vintage.html`：四條 **固定** chase 籃子（Holo Rare + Rare），日線各自基準 **1,000 @ 2024-02-08**。同一頁可切 **指數 Pulse**／**卡冊 Binder**／**PC 月線**／**人口**（格狀縮圖＋USD；`#1st/binder` 深連結；人口是 `#pop`）。`#base2` 是 Base Set 2。日版 PSA10 頁的 `#en-1st` 等只把這條日線疊上日版圖，不是第二個指數台。PriceCharting 月線（2023-01-01＝1000）留在 `#pc/1st`。兩條鏈不能相減。
 
+人口表的未校正欄仍是 PriceCharting PSA＋CGC。對到 1999-2000、變體或空白頁的欄改由 `data/base-psa-pop/overrides.json` 鎖定：PSA 用 TCGBerg 2026-11-29（不是 PSA 官方全表），CGC 用官方報告或 RareAlert，對不上就留空，變體價不顯示。每週抓取之後會再套一次 override，短頁數字不會蓋回來。細則在 `data/base-psa-pop/README.md`。
+
 | 指數 | 印刷 | TCGCSV |
 | --- | --- | --- |
 | Base 1st Edition | 第一版 stamp | group 1663，subtype `1st Edition` / `1st Edition Holofoil` |

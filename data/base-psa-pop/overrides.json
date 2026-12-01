@@ -1,0 +1,4477 @@
+{
+  "version": 1,
+  "as_of_policy": "Applied after every PriceCharting pop scrape and after --prices-only. A locked entry replaces the listed fields for that card and print even when the scrape still returns the rejected slug. Delete the entry only after a verified main-print PriceCharting page is the catalog slug and its PSA matches an independent census. Do not point a census at a slug whose page is the 1999-2000, variant, or empty product.",
+  "psa_source": {
+    "name": "TCGBerg Base Set / Base Set 2 pop report",
+    "as_of": "2026-11-29",
+    "urls": {
+      "base-set": "https://www.tcgberg.com/sets/base-set/pop-report",
+      "base-set-2": "https://www.tcgberg.com/sets/base-set-2/pop-report"
+    },
+    "bucketing": "Half grades into the lower whole grade (8.5→8, 7.5→7, 6.5→6). Not an official PSA pop report.",
+    "official_spot_check": "Public PSA cert 52727849 (1999 Pokemon Game #15 Venusaur-Holo, no variety, MINT 9): Population 5793 = PSA 9, Pop Higher 583 = PSA 10. TCGBerg Unlimited is PSA 10=583 and PSA 9=5794."
+  },
+  "cgc_sources": {
+    "venusaur_unlimited_official": {
+      "as_of": "2026-12-01",
+      "total": 8738,
+      "note": "1999 Unlimited Holo #15/102. Pristine 10=7, Gem Mint 10=159, 9.5=72, 9=777, 8.5=1227, 8=1166, 7.5=967, 7=734, 6.5=819, 6=724. Grades below 6 not itemized. 1999-2000 variant total 23 is not used."
+    },
+    "rarealert": {
+      "as_of": "2026-11-27",
+      "note": "Used only when the card page's PSA 10 equals the TCGBerg PSA 10 for that print. BGS ignored. CGC 0 excluded from the 1–10 total."
+    }
+  },
+  "entries": [
+    {
+      "card_id": "alakazam",
+      "name": "Alakazam",
+      "number_base": 1,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/alakazam-1"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Alakazam #1 (Unlimited)",
+        "counts": {
+          "1": 250,
+          "2": 163,
+          "3": 366,
+          "4": 1045,
+          "5": 2567,
+          "6": 3327,
+          "7": 3848,
+          "8": 5306,
+          "9": 3699,
+          "10": 457
+        },
+        "total": 21028
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/alakazam-1-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 127,
+          "9": 666,
+          "8": 1558,
+          "7": 1001,
+          "6": 717,
+          "5": 447,
+          "4": 186,
+          "3": 68,
+          "2": 13,
+          "1": 7
+        },
+        "total": 4790,
+        "excluded_grade_0": 28,
+        "excluded_perfect": 1,
+        "unexplained_gap": 12,
+        "rarealert_reported_total": 4831,
+        "rarealert_psa_10": 457
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Alakazam #1 (Unlimited)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/alakazam-1 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/alakazam-1-unlimited）。卡頁 PSA 10＝457。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 28 張未計入（本表只到 1–10）。CGC Perfect／Black Label 1 張未併入任何一級（不確定是否已包含在 Pristine）。RareAlert 報告合計 4,831，逐級列明加總少 12 張；這差額沒有逐級來源，不記入、也不分派到某一級。本欄合計是已列明的 1–10。"
+      }
+    },
+    {
+      "card_id": "blastoise",
+      "name": "Blastoise",
+      "number_base": 2,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/blastoise-2"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Blastoise #2 (Unlimited)",
+        "counts": {
+          "1": 1344,
+          "2": 1177,
+          "3": 2125,
+          "4": 4616,
+          "5": 8431,
+          "6": 9813,
+          "7": 10172,
+          "8": 10627,
+          "9": 4936,
+          "10": 382
+        },
+        "total": 53623
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/blastoise-2-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 153,
+          "9": 815,
+          "8": 2525,
+          "7": 1802,
+          "6": 1498,
+          "5": 1315,
+          "4": 654,
+          "3": 236,
+          "2": 75,
+          "1": 26
+        },
+        "total": 9099,
+        "excluded_grade_0": 53,
+        "excluded_perfect": 0,
+        "unexplained_gap": 13,
+        "rarealert_reported_total": 9165,
+        "rarealert_psa_10": 382
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Blastoise #2 (Unlimited)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/blastoise-2 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/blastoise-2-unlimited）。卡頁 PSA 10＝382。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 53 張未計入（本表只到 1–10）。RareAlert 報告合計 9,165，逐級列明加總少 13 張；這差額沒有逐級來源，不記入、也不分派到某一級。本欄合計是已列明的 1–10。"
+      }
+    },
+    {
+      "card_id": "chansey",
+      "name": "Chansey",
+      "number_base": 3,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/chansey-3"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Chansey #3 (Unlimited)",
+        "counts": {
+          "1": 194,
+          "2": 146,
+          "3": 301,
+          "4": 805,
+          "5": 2166,
+          "6": 2911,
+          "7": 3669,
+          "8": 4266,
+          "9": 2108,
+          "10": 147
+        },
+        "total": 16713
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/chansey-3-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 111,
+          "9": 642,
+          "8": 1598,
+          "7": 828,
+          "6": 550,
+          "5": 378,
+          "4": 193,
+          "3": 79,
+          "2": 24,
+          "1": 3
+        },
+        "total": 4406,
+        "excluded_grade_0": 52,
+        "excluded_perfect": 0,
+        "unexplained_gap": 7,
+        "rarealert_reported_total": 4465,
+        "rarealert_psa_10": 147
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Chansey #3 (Unlimited)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/chansey-3 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/chansey-3-unlimited）。卡頁 PSA 10＝147。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 52 張未計入（本表只到 1–10）。RareAlert 報告合計 4,465，逐級列明加總少 7 張；這差額沒有逐級來源，不記入、也不分派到某一級。本欄合計是已列明的 1–10。"
+      }
+    },
+    {
+      "card_id": "charizard",
+      "name": "Charizard",
+      "number_base": 4,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/charizard-4"
+      ],
+      "psa": {
+        "action": "keep"
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/charizard-4-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 297,
+          "9": 1182,
+          "8": 3457,
+          "7": 2824,
+          "6": 2700,
+          "5": 2196,
+          "4": 1356,
+          "3": 658,
+          "2": 246,
+          "1": 143
+        },
+        "total": 15059,
+        "excluded_grade_0": 179,
+        "excluded_perfect": 1,
+        "unexplained_gap": 33,
+        "rarealert_reported_total": 15272,
+        "rarealert_psa_10": 489
+      },
+      "prices": {
+        "action": "keep"
+      },
+      "census": {
+        "tag": "PC PSA · RareAlert CGC",
+        "note": "Unlimited：PSA 仍是 PriceCharting 2026-12-01 這條 slug 的數字（pokemon-base-set/charizard-4，PSA 99,246／10＝486，與 TCGBerg 2026-11-29 108,388／10＝489 同一印刷）。PriceCharting 的 CGC 只有 9，是短頁，已不顯示。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/charizard-4-unlimited）。卡頁 PSA 10＝489。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 179 張未計入（本表只到 1–10）。CGC Perfect／Black Label 1 張未併入任何一級（不確定是否已包含在 Pristine）。RareAlert 報告合計 15,272，逐級列明加總少 33 張；這差額沒有逐級來源，不記入、也不分派到某一級。本欄合計是已列明的 1–10。指示價仍用這條 PriceCharting game 頁（PSA 印刷對得上，不是 1999-2000 頁）。"
+      }
+    },
+    {
+      "card_id": "clefairy",
+      "name": "Clefairy",
+      "number_base": 5,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/clefairy-5"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Clefairy #5 (Unlimited)",
+        "counts": {
+          "1": 119,
+          "2": 105,
+          "3": 197,
+          "4": 567,
+          "5": 1491,
+          "6": 2135,
+          "7": 2878,
+          "8": 3945,
+          "9": 2328,
+          "10": 167
+        },
+        "total": 13932
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/clefairy-5-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 119,
+          "9": 648,
+          "8": 1404,
+          "7": 707,
+          "6": 475,
+          "5": 345,
+          "4": 157,
+          "3": 51,
+          "2": 12,
+          "1": 2
+        },
+        "total": 3920,
+        "excluded_grade_0": 35,
+        "excluded_perfect": 0,
+        "unexplained_gap": 7,
+        "rarealert_reported_total": 3962,
+        "rarealert_psa_10": 167
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Clefairy #5 (Unlimited)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/clefairy-5 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/clefairy-5-unlimited）。卡頁 PSA 10＝167。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 35 張未計入（本表只到 1–10）。RareAlert 報告合計 3,962，逐級列明加總少 7 張；這差額沒有逐級來源，不記入、也不分派到某一級。本欄合計是已列明的 1–10。"
+      }
+    },
+    {
+      "card_id": "gyarados",
+      "name": "Gyarados",
+      "number_base": 6,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/gyarados-6"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Gyarados #6 (Unlimited)",
+        "counts": {
+          "1": 484,
+          "2": 256,
+          "3": 575,
+          "4": 1338,
+          "5": 3120,
+          "6": 3920,
+          "7": 4942,
+          "8": 6295,
+          "9": 4523,
+          "10": 534
+        },
+        "total": 25987
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/gyarados-6-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 179,
+          "9": 929,
+          "8": 2203,
+          "7": 1305,
+          "6": 1009,
+          "5": 755,
+          "4": 374,
+          "3": 124,
+          "2": 41,
+          "1": 13
+        },
+        "total": 6932,
+        "excluded_grade_0": 42,
+        "excluded_perfect": 0,
+        "unexplained_gap": 10,
+        "rarealert_reported_total": 6984,
+        "rarealert_psa_10": 534
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Gyarados #6 (Unlimited)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/gyarados-6 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/gyarados-6-unlimited）。卡頁 PSA 10＝534。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 42 張未計入（本表只到 1–10）。RareAlert 報告合計 6,984，逐級列明加總少 10 張；這差額沒有逐級來源，不記入、也不分派到某一級。本欄合計是已列明的 1–10。"
+      }
+    },
+    {
+      "card_id": "hitmonchan",
+      "name": "Hitmonchan",
+      "number_base": 7,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/hitmonchan-7"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Hitmonchan #7 (Unlimited)",
+        "counts": {
+          "1": 213,
+          "2": 167,
+          "3": 330,
+          "4": 911,
+          "5": 2472,
+          "6": 2985,
+          "7": 3516,
+          "8": 4506,
+          "9": 2420,
+          "10": 211
+        },
+        "total": 17731
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/hitmonchan-7-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 140,
+          "9": 642,
+          "8": 1648,
+          "7": 1134,
+          "6": 873,
+          "5": 591,
+          "4": 288,
+          "3": 112,
+          "2": 28,
+          "1": 5
+        },
+        "total": 5461,
+        "excluded_grade_0": 44,
+        "excluded_perfect": 1,
+        "unexplained_gap": 7,
+        "rarealert_reported_total": 5513,
+        "rarealert_psa_10": 211
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Hitmonchan #7 (Unlimited)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/hitmonchan-7 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/hitmonchan-7-unlimited）。卡頁 PSA 10＝211。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 44 張未計入（本表只到 1–10）。CGC Perfect／Black Label 1 張未併入任何一級（不確定是否已包含在 Pristine）。RareAlert 報告合計 5,513，逐級列明加總少 7 張；這差額沒有逐級來源，不記入、也不分派到某一級。本欄合計是已列明的 1–10。"
+      }
+    },
+    {
+      "card_id": "machamp",
+      "name": "Machamp",
+      "number_base": 8,
+      "print": "1st",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/machamp-1st-edition-8"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Machamp #8 (1st Edition)",
+        "counts": {
+          "1": 755,
+          "2": 698,
+          "3": 1548,
+          "4": 3452,
+          "5": 5963,
+          "6": 6057,
+          "7": 5164,
+          "8": 7582,
+          "9": 6079,
+          "10": 428
+        },
+        "total": 37726
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/machamp-8-1st-edition",
+        "as_of": "2026-11-27",
+        "href_title": "1st Edition",
+        "counts": {
+          "10": 197,
+          "9": 832,
+          "8": 1725,
+          "7": 1209,
+          "6": 1167,
+          "5": 1079,
+          "4": 617,
+          "3": 208,
+          "2": 60,
+          "1": 22
+        },
+        "total": 7116,
+        "excluded_grade_0": 67,
+        "excluded_perfect": 0,
+        "unexplained_gap": 13,
+        "rarealert_reported_total": 7196,
+        "rarealert_psa_10": 428
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "1st Edition：PSA 來自 TCGBerg 2026-11-29（Machamp #8 (1st Edition)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/machamp-1st-edition-8 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。這條 PriceCharting 1st slug 的人口其實靠近 Shadowless 1st（TCGBerg 8,188／10＝19），主 1st 以 TCGBerg 37,726／10＝428 為準。CGC 用 RareAlert 2026-11-27（1st Edition，https://rarealert.io/intelligence/pokemon/sets/base-set/machamp-8-1st-edition）。卡頁 PSA 10＝428。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 67 張未計入（本表只到 1–10）。RareAlert 報告合計 7,196，逐級列明加總少 13 張；這差額沒有逐級來源，不記入、也不分派到某一級。本欄合計是已列明的 1–10。"
+      }
+    },
+    {
+      "card_id": "machamp",
+      "name": "Machamp",
+      "number_base": 8,
+      "print": "shadowless",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/machamp-shadowless-8"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Machamp #8 (1st Edition)",
+        "counts": {
+          "1": 275,
+          "2": 225,
+          "3": 474,
+          "4": 1096,
+          "5": 1808,
+          "6": 1537,
+          "7": 1212,
+          "8": 1067,
+          "9": 475,
+          "10": 19
+        },
+        "total": 8188
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/machamp-8-shadowless-1st-edition",
+        "as_of": "2026-11-27",
+        "href_title": "Shadowless · 1st Edition",
+        "counts": {
+          "10": 35,
+          "9": 157,
+          "8": 373,
+          "7": 326,
+          "6": 394,
+          "5": 373,
+          "4": 203,
+          "3": 74,
+          "2": 18,
+          "1": 2
+        },
+        "total": 1955,
+        "excluded_grade_0": 21,
+        "excluded_perfect": 0,
+        "unexplained_gap": 7,
+        "rarealert_reported_total": 1983,
+        "rarealert_psa_10": 19
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Shadowless：PSA 來自 TCGBerg 2026-11-29（Machamp #8 (1st Edition)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/machamp-shadowless-8 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。PriceCharting Shadowless 頁是空的。這欄 PSA 是 TCGBerg 的 1st Edition Shadowless（8,188／10＝19）。CGC 用 RareAlert 2026-11-27（Shadowless · 1st Edition，https://rarealert.io/intelligence/pokemon/sets/base-set/machamp-8-shadowless-1st-edition）。卡頁 PSA 10＝19。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 21 張未計入（本表只到 1–10）。RareAlert 報告合計 1,983，逐級列明加總少 7 張；這差額沒有逐級來源，不記入、也不分派到某一級。本欄合計是已列明的 1–10。"
+      }
+    },
+    {
+      "card_id": "magneton",
+      "name": "Magneton",
+      "number_base": 9,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/magneton-9"
+      ],
+      "psa": {
+        "action": "keep"
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/magneton-9-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 115,
+          "9": 598,
+          "8": 1375,
+          "7": 820,
+          "6": 539,
+          "5": 360,
+          "4": 159,
+          "3": 47,
+          "2": 14,
+          "1": 4
+        },
+        "total": 4031,
+        "excluded_grade_0": 37,
+        "excluded_perfect": 0,
+        "unexplained_gap": 10,
+        "rarealert_reported_total": 4078,
+        "rarealert_psa_10": 190
+      },
+      "prices": {
+        "action": "keep"
+      },
+      "census": {
+        "tag": "PC PSA · RareAlert CGC",
+        "note": "Unlimited：PSA 仍是 PriceCharting 2026-12-01 這條 slug 的數字（pokemon-base-set/magneton-9，PSA 12,586／10＝190，與 TCGBerg 2026-11-29 13,369／10＝190 同一印刷）。PriceCharting 的 CGC 只有 9，是短頁，已不顯示。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/magneton-9-unlimited）。卡頁 PSA 10＝190。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 37 張未計入（本表只到 1–10）。RareAlert 報告合計 4,078，逐級列明加總少 10 張；這差額沒有逐級來源，不記入、也不分派到某一級。本欄合計是已列明的 1–10。指示價仍用這條 PriceCharting game 頁（PSA 印刷對得上，不是 1999-2000 頁）。"
+      }
+    },
+    {
+      "card_id": "mewtwo",
+      "name": "Mewtwo",
+      "number_base": 10,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/mewtwo-10"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Mewtwo #10 (Unlimited)",
+        "counts": {
+          "1": 679,
+          "2": 373,
+          "3": 785,
+          "4": 1905,
+          "5": 4384,
+          "6": 5475,
+          "7": 5914,
+          "8": 7354,
+          "9": 4981,
+          "10": 597
+        },
+        "total": 32447
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/mewtwo-10-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 174,
+          "9": 971,
+          "8": 2350,
+          "7": 1474,
+          "6": 1171,
+          "5": 749,
+          "4": 400,
+          "3": 143,
+          "2": 26,
+          "1": 22
+        },
+        "total": 7480,
+        "excluded_grade_0": 75,
+        "excluded_perfect": 0,
+        "unexplained_gap": 14,
+        "rarealert_reported_total": 7569,
+        "rarealert_psa_10": 597
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Mewtwo #10 (Unlimited)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/mewtwo-10 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/mewtwo-10-unlimited）。卡頁 PSA 10＝597。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 75 張未計入（本表只到 1–10）。RareAlert 報告合計 7,569，逐級列明加總少 14 張；這差額沒有逐級來源，不記入、也不分派到某一級。本欄合計是已列明的 1–10。"
+      }
+    },
+    {
+      "card_id": "nidoking",
+      "name": "Nidoking",
+      "number_base": 11,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/nidoking-11"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Nidoking #11 (Unlimited)",
+        "counts": {
+          "1": 178,
+          "2": 114,
+          "3": 233,
+          "4": 639,
+          "5": 1660,
+          "6": 2385,
+          "7": 3191,
+          "8": 4508,
+          "9": 3071,
+          "10": 374
+        },
+        "total": 16353
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/nidoking-11-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 130,
+          "9": 675,
+          "8": 1568,
+          "7": 854,
+          "6": 589,
+          "5": 367,
+          "4": 197,
+          "3": 52,
+          "2": 16,
+          "1": 4
+        },
+        "total": 4452,
+        "excluded_grade_0": 29,
+        "excluded_perfect": 0,
+        "unexplained_gap": 7,
+        "rarealert_reported_total": 4488,
+        "rarealert_psa_10": 374
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Nidoking #11 (Unlimited)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/nidoking-11 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/nidoking-11-unlimited）。卡頁 PSA 10＝374。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 29 張未計入（本表只到 1–10）。RareAlert 報告合計 4,488，逐級列明加總少 7 張；這差額沒有逐級來源，不記入、也不分派到某一級。本欄合計是已列明的 1–10。"
+      }
+    },
+    {
+      "card_id": "ninetales",
+      "name": "Ninetales",
+      "number_base": 12,
+      "print": "shadowless",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/ninetales-shadowless-12"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Ninetales #12 (Shadowless)",
+        "counts": {
+          "1": 138,
+          "2": 121,
+          "3": 173,
+          "4": 470,
+          "5": 936,
+          "6": 1093,
+          "7": 988,
+          "8": 1106,
+          "9": 603,
+          "10": 48
+        },
+        "total": 5676
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/ninetales-12-shadowless",
+        "as_of": "2026-11-27",
+        "href_title": "Shadowless",
+        "counts": {
+          "10": 9,
+          "9": 48,
+          "8": 217,
+          "7": 235,
+          "6": 224,
+          "5": 217,
+          "4": 122,
+          "3": 50,
+          "2": 12,
+          "1": 3
+        },
+        "total": 1137,
+        "excluded_grade_0": 8,
+        "excluded_perfect": 0,
+        "unexplained_gap": 1,
+        "rarealert_reported_total": 1146,
+        "rarealert_psa_10": 48
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Shadowless：PSA 來自 TCGBerg 2026-11-29（Ninetales #12 (Shadowless)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/ninetales-shadowless-12 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Shadowless，https://rarealert.io/intelligence/pokemon/sets/base-set/ninetales-12-shadowless）。卡頁 PSA 10＝48。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 8 張未計入（本表只到 1–10）。RareAlert 報告合計 1,146，逐級列明加總少 1 張；這差額沒有逐級來源，不記入、也不分派到某一級。本欄合計是已列明的 1–10。"
+      }
+    },
+    {
+      "card_id": "ninetales",
+      "name": "Ninetales",
+      "number_base": 12,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/ninetales-12"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Ninetales #12 (Unlimited)",
+        "counts": {
+          "1": 290,
+          "2": 201,
+          "3": 381,
+          "4": 1076,
+          "5": 2513,
+          "6": 3263,
+          "7": 3826,
+          "8": 5427,
+          "9": 4218,
+          "10": 479
+        },
+        "total": 21674
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/ninetales-12-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 158,
+          "9": 930,
+          "8": 1939,
+          "7": 1116,
+          "6": 896,
+          "5": 683,
+          "4": 337,
+          "3": 105,
+          "2": 25,
+          "1": 8
+        },
+        "total": 6197,
+        "excluded_grade_0": 49,
+        "excluded_perfect": 1,
+        "unexplained_gap": 10,
+        "rarealert_reported_total": 6257,
+        "rarealert_psa_10": 479
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Ninetales #12 (Unlimited)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/ninetales-12 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/ninetales-12-unlimited）。卡頁 PSA 10＝479。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 49 張未計入（本表只到 1–10）。CGC Perfect／Black Label 1 張未併入任何一級（不確定是否已包含在 Pristine）。RareAlert 報告合計 6,257，逐級列明加總少 10 張；這差額沒有逐級來源，不記入、也不分派到某一級。本欄合計是已列明的 1–10。"
+      }
+    },
+    {
+      "card_id": "poliwrath",
+      "name": "Poliwrath",
+      "number_base": 13,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/poliwrath-13"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Poliwrath #13 (Unlimited)",
+        "counts": {
+          "1": 155,
+          "2": 98,
+          "3": 202,
+          "4": 571,
+          "5": 1429,
+          "6": 2024,
+          "7": 2604,
+          "8": 4243,
+          "9": 3771,
+          "10": 567
+        },
+        "total": 15664
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/poliwrath-13-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 137,
+          "9": 708,
+          "8": 1547,
+          "7": 759,
+          "6": 520,
+          "5": 360,
+          "4": 175,
+          "3": 74,
+          "2": 17,
+          "1": 4
+        },
+        "total": 4301,
+        "excluded_grade_0": 21,
+        "excluded_perfect": 0,
+        "unexplained_gap": 8,
+        "rarealert_reported_total": 4330,
+        "rarealert_psa_10": 567
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Poliwrath #13 (Unlimited)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/poliwrath-13 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/poliwrath-13-unlimited）。卡頁 PSA 10＝567。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 21 張未計入（本表只到 1–10）。RareAlert 報告合計 4,330，逐級列明加總少 8 張；這差額沒有逐級來源，不記入、也不分派到某一級。本欄合計是已列明的 1–10。"
+      }
+    },
+    {
+      "card_id": "raichu",
+      "name": "Raichu",
+      "number_base": 14,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/raichu-14"
+      ],
+      "psa": {
+        "action": "keep"
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/raichu-14-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 117,
+          "9": 609,
+          "8": 1471,
+          "7": 784,
+          "6": 565,
+          "5": 414,
+          "4": 184,
+          "3": 67,
+          "2": 13,
+          "1": 4
+        },
+        "total": 4228,
+        "excluded_grade_0": 28,
+        "excluded_perfect": 0,
+        "unexplained_gap": 6,
+        "rarealert_reported_total": 4262,
+        "rarealert_psa_10": 255
+      },
+      "prices": {
+        "action": "keep"
+      },
+      "census": {
+        "tag": "PC PSA · RareAlert CGC",
+        "note": "Unlimited：PSA 仍是 PriceCharting 2026-12-01 這條 slug 的數字（pokemon-base-set/raichu-14，PSA 16,304／10＝255，與 TCGBerg 2026-11-29 17,664／10＝255 同一印刷）。PriceCharting 的 CGC 只有 7，是短頁，已不顯示。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/raichu-14-unlimited）。卡頁 PSA 10＝255。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 28 張未計入（本表只到 1–10）。RareAlert 報告合計 4,262，逐級列明加總少 6 張；這差額沒有逐級來源，不記入、也不分派到某一級。本欄合計是已列明的 1–10。指示價仍用這條 PriceCharting game 頁（PSA 印刷對得上，不是 1999-2000 頁）。"
+      }
+    },
+    {
+      "card_id": "venusaur",
+      "name": "Venusaur",
+      "number_base": 15,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/venusaur-15"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Venusaur #15 (Unlimited)",
+        "counts": {
+          "1": 1033,
+          "2": 962,
+          "3": 1732,
+          "4": 4008,
+          "5": 7601,
+          "6": 8375,
+          "7": 8643,
+          "8": 9571,
+          "9": 5794,
+          "10": 583
+        },
+        "total": 48302
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "Official CGC public population report",
+        "source_url": null,
+        "as_of": "2026-12-01",
+        "counts": {
+          "10": 166,
+          "9": 849,
+          "8": 2393,
+          "7": 1701,
+          "6": 1543
+        },
+        "total": 8738,
+        "unitemized_below": 6,
+        "excluded_grade_0": 0
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg PSA · CGC官方",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Venusaur #15 (Unlimited)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/venusaur-15 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用官方公開報告 2026-12-01（1999 Unlimited Holo #15/102，合計 8,738）。Pristine 10＝7 與 Gem Mint 10＝159 併入 10；9.5→9、8.5→8、7.5→7、6.5→6。6 級以下官方摘錄沒有逐級數字，格子留空，但合計包含這 2,086 張。1999-2000 變體合計 23 不是這欄。RareAlert 2026-11-27 的 CGC 合計是 8,748，沒有拿來蓋過官方數字。公開 PSA 證書 52727849：PSA 9＝5,793、Pop Higher（PSA 10）＝583；TCGBerg 的 PSA 9 是 5,794、PSA 10 是 583。"
+      }
+    },
+    {
+      "card_id": "zapdos",
+      "name": "Zapdos",
+      "number_base": 16,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/zapdos-16"
+      ],
+      "psa": {
+        "action": "keep"
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/zapdos-16-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 157,
+          "9": 738,
+          "8": 1589,
+          "7": 936,
+          "6": 645,
+          "5": 408,
+          "4": 223,
+          "3": 77,
+          "2": 22,
+          "1": 6
+        },
+        "total": 4801,
+        "excluded_grade_0": 36,
+        "excluded_perfect": 0,
+        "unexplained_gap": 9,
+        "rarealert_reported_total": 4846,
+        "rarealert_psa_10": 685
+      },
+      "prices": {
+        "action": "keep"
+      },
+      "census": {
+        "tag": "PC PSA · RareAlert CGC",
+        "note": "Unlimited：PSA 仍是 PriceCharting 2026-12-01 這條 slug 的數字（pokemon-base-set/zapdos-16，PSA 18,313／10＝685，與 TCGBerg 2026-11-29 19,716／10＝685 同一印刷）。PriceCharting 的 CGC 只有 8，是短頁，已不顯示。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/zapdos-16-unlimited）。卡頁 PSA 10＝685。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 36 張未計入（本表只到 1–10）。RareAlert 報告合計 4,846，逐級列明加總少 9 張；這差額沒有逐級來源，不記入、也不分派到某一級。本欄合計是已列明的 1–10。指示價仍用這條 PriceCharting game 頁（PSA 印刷對得上，不是 1999-2000 頁）。"
+      }
+    },
+    {
+      "card_id": "beedrill",
+      "name": "Beedrill",
+      "number_base": 17,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/beedrill-17"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Beedrill #17 (Unlimited)",
+        "counts": {
+          "1": 7,
+          "2": 7,
+          "3": 26,
+          "4": 50,
+          "5": 96,
+          "6": 132,
+          "7": 197,
+          "8": 409,
+          "9": 708,
+          "10": 416
+        },
+        "total": 2048
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/beedrill-17-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 56,
+          "9": 149,
+          "8": 239,
+          "7": 95,
+          "6": 83,
+          "5": 57,
+          "4": 22,
+          "3": 10,
+          "2": 4,
+          "1": 1
+        },
+        "total": 716,
+        "excluded_grade_0": 11,
+        "excluded_perfect": 0,
+        "unexplained_gap": 0,
+        "rarealert_reported_total": 727,
+        "rarealert_psa_10": 416
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Beedrill #17 (Unlimited)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/beedrill-17 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/beedrill-17-unlimited）。卡頁 PSA 10＝416。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 11 張未計入（本表只到 1–10）。"
+      }
+    },
+    {
+      "card_id": "dragonair",
+      "name": "Dragonair",
+      "number_base": 18,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/dragonair-18"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Dragonair #18 (Unlimited)",
+        "counts": {
+          "1": 14,
+          "2": 15,
+          "3": 17,
+          "4": 78,
+          "5": 169,
+          "6": 258,
+          "7": 352,
+          "8": 563,
+          "9": 773,
+          "10": 312
+        },
+        "total": 2551
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/dragonair-18-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 85,
+          "9": 172,
+          "8": 272,
+          "7": 165,
+          "6": 106,
+          "5": 69,
+          "4": 32,
+          "3": 10,
+          "2": 1,
+          "1": 1
+        },
+        "total": 913,
+        "excluded_grade_0": 15,
+        "excluded_perfect": 0,
+        "unexplained_gap": 4,
+        "rarealert_reported_total": 932,
+        "rarealert_psa_10": 312
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Dragonair #18 (Unlimited)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/dragonair-18 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/dragonair-18-unlimited）。卡頁 PSA 10＝312。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 15 張未計入（本表只到 1–10）。RareAlert 報告合計 932，逐級列明加總少 4 張；這差額沒有逐級來源，不記入、也不分派到某一級。本欄合計是已列明的 1–10。"
+      }
+    },
+    {
+      "card_id": "dugtrio",
+      "name": "Dugtrio",
+      "number_base": 19,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/dugtrio-19"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Dugtrio #19 (Unlimited)",
+        "counts": {
+          "1": 2,
+          "2": 5,
+          "3": 18,
+          "4": 25,
+          "5": 51,
+          "6": 105,
+          "7": 143,
+          "8": 272,
+          "9": 399,
+          "10": 240
+        },
+        "total": 1260
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/dugtrio-19-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 66,
+          "9": 96,
+          "8": 161,
+          "7": 86,
+          "6": 58,
+          "5": 37,
+          "4": 15,
+          "3": 7,
+          "2": 1,
+          "1": 0
+        },
+        "total": 527,
+        "excluded_grade_0": 5,
+        "excluded_perfect": 0,
+        "unexplained_gap": 1,
+        "rarealert_reported_total": 533,
+        "rarealert_psa_10": 240
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Dugtrio #19 (Unlimited)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/dugtrio-19 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/dugtrio-19-unlimited）。卡頁 PSA 10＝240。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 5 張未計入（本表只到 1–10）。RareAlert 報告合計 533，逐級列明加總少 1 張；這差額沒有逐級來源，不記入、也不分派到某一級。本欄合計是已列明的 1–10。"
+      }
+    },
+    {
+      "card_id": "electabuzz",
+      "name": "Electabuzz",
+      "number_base": 20,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/electabuzz-20"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Electabuzz #20 (Unlimited)",
+        "counts": {
+          "1": 4,
+          "2": 12,
+          "3": 11,
+          "4": 43,
+          "5": 97,
+          "6": 135,
+          "7": 193,
+          "8": 406,
+          "9": 535,
+          "10": 310
+        },
+        "total": 1746
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/electabuzz-20-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 64,
+          "9": 145,
+          "8": 219,
+          "7": 106,
+          "6": 67,
+          "5": 64,
+          "4": 22,
+          "3": 16,
+          "2": 1,
+          "1": 1
+        },
+        "total": 705,
+        "excluded_grade_0": 14,
+        "excluded_perfect": 0,
+        "unexplained_gap": 1,
+        "rarealert_reported_total": 720,
+        "rarealert_psa_10": 310
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Electabuzz #20 (Unlimited)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/electabuzz-20 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/electabuzz-20-unlimited）。卡頁 PSA 10＝310。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 14 張未計入（本表只到 1–10）。RareAlert 報告合計 720，逐級列明加總少 1 張；這差額沒有逐級來源，不記入、也不分派到某一級。本欄合計是已列明的 1–10。"
+      }
+    },
+    {
+      "card_id": "electrode",
+      "name": "Electrode",
+      "number_base": 21,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/electrode-21"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Electrode #21 (Unlimited)",
+        "counts": {
+          "1": 3,
+          "2": 10,
+          "3": 15,
+          "4": 28,
+          "5": 75,
+          "6": 108,
+          "7": 188,
+          "8": 358,
+          "9": 494,
+          "10": 260
+        },
+        "total": 1539
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/electrode-21-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 78,
+          "9": 117,
+          "8": 194,
+          "7": 100,
+          "6": 58,
+          "5": 37,
+          "4": 14,
+          "3": 5,
+          "2": 5,
+          "1": 0
+        },
+        "total": 608,
+        "excluded_grade_0": 19,
+        "excluded_perfect": 0,
+        "unexplained_gap": 1,
+        "rarealert_reported_total": 628,
+        "rarealert_psa_10": 260
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Electrode #21 (Unlimited)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/electrode-21 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/electrode-21-unlimited）。卡頁 PSA 10＝260。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 19 張未計入（本表只到 1–10）。RareAlert 報告合計 628，逐級列明加總少 1 張；這差額沒有逐級來源，不記入、也不分派到某一級。本欄合計是已列明的 1–10。"
+      }
+    },
+    {
+      "card_id": "pidgeotto",
+      "name": "Pidgeotto",
+      "number_base": 22,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/pidgeotto-22"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Pidgeotto #22 (Unlimited)",
+        "counts": {
+          "1": 3,
+          "2": 1,
+          "3": 10,
+          "4": 36,
+          "5": 70,
+          "6": 130,
+          "7": 156,
+          "8": 332,
+          "9": 529,
+          "10": 241
+        },
+        "total": 1508
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/pidgeotto-22-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 52,
+          "9": 128,
+          "8": 174,
+          "7": 80,
+          "6": 71,
+          "5": 39,
+          "4": 19,
+          "3": 7,
+          "2": 1,
+          "1": 1
+        },
+        "total": 572,
+        "excluded_grade_0": 8,
+        "excluded_perfect": 0,
+        "unexplained_gap": 2,
+        "rarealert_reported_total": 582,
+        "rarealert_psa_10": 241
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Pidgeotto #22 (Unlimited)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/pidgeotto-22 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/pidgeotto-22-unlimited）。卡頁 PSA 10＝241。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 8 張未計入（本表只到 1–10）。RareAlert 報告合計 582，逐級列明加總少 2 張；這差額沒有逐級來源，不記入、也不分派到某一級。本欄合計是已列明的 1–10。"
+      }
+    },
+    {
+      "card_id": "arcanine",
+      "name": "Arcanine",
+      "number_base": 23,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/arcanine-23"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Arcanine #23 (Unlimited)",
+        "counts": {
+          "1": 9,
+          "2": 15,
+          "3": 18,
+          "4": 58,
+          "5": 116,
+          "6": 174,
+          "7": 314,
+          "8": 641,
+          "9": 967,
+          "10": 439
+        },
+        "total": 2751
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/arcanine-23-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 137,
+          "9": 365,
+          "8": 412,
+          "7": 159,
+          "6": 105,
+          "5": 60,
+          "4": 32,
+          "3": 8,
+          "2": 2,
+          "1": 0
+        },
+        "total": 1280,
+        "excluded_grade_0": 21,
+        "excluded_perfect": 0,
+        "unexplained_gap": 0,
+        "rarealert_reported_total": 1301,
+        "rarealert_psa_10": 439
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Arcanine #23 (Unlimited)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/arcanine-23 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/arcanine-23-unlimited）。卡頁 PSA 10＝439。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 21 張未計入（本表只到 1–10）。"
+      }
+    },
+    {
+      "card_id": "charmeleon",
+      "name": "Charmeleon",
+      "number_base": 24,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/charmeleon-24"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Charmeleon #24 (Unlimited)",
+        "counts": {
+          "1": 33,
+          "2": 63,
+          "3": 93,
+          "4": 185,
+          "5": 454,
+          "6": 632,
+          "7": 1052,
+          "8": 2028,
+          "9": 3382,
+          "10": 1569
+        },
+        "total": 9491
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/charmeleon-24-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 240,
+          "9": 594,
+          "8": 1118,
+          "7": 522,
+          "6": 307,
+          "5": 228,
+          "4": 78,
+          "3": 22,
+          "2": 8,
+          "1": 4
+        },
+        "total": 3121,
+        "excluded_grade_0": 49,
+        "excluded_perfect": 0,
+        "unexplained_gap": 0,
+        "rarealert_reported_total": 3170,
+        "rarealert_psa_10": 1569
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Charmeleon #24 (Unlimited)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/charmeleon-24 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/charmeleon-24-unlimited）。卡頁 PSA 10＝1569。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 49 張未計入（本表只到 1–10）。"
+      }
+    },
+    {
+      "card_id": "dewgong",
+      "name": "Dewgong",
+      "number_base": 25,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/dewgong-25"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Dewgong #25 (Unlimited)",
+        "counts": {
+          "1": 0,
+          "2": 1,
+          "3": 7,
+          "4": 12,
+          "5": 32,
+          "6": 58,
+          "7": 95,
+          "8": 240,
+          "9": 440,
+          "10": 204
+        },
+        "total": 1089
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/dewgong-25-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 82,
+          "9": 238,
+          "8": 274,
+          "7": 114,
+          "6": 42,
+          "5": 24,
+          "4": 16,
+          "3": 6,
+          "2": 0,
+          "1": 1
+        },
+        "total": 797,
+        "excluded_grade_0": 12,
+        "excluded_perfect": 0,
+        "unexplained_gap": 0,
+        "rarealert_reported_total": 809,
+        "rarealert_psa_10": 204
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Dewgong #25 (Unlimited)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/dewgong-25 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/dewgong-25-unlimited）。卡頁 PSA 10＝204。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 12 張未計入（本表只到 1–10）。"
+      }
+    },
+    {
+      "card_id": "dratini",
+      "name": "Dratini",
+      "number_base": 26,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/dratini-26"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Dratini #26 (Unlimited)",
+        "counts": {
+          "1": 3,
+          "2": 5,
+          "3": 6,
+          "4": 21,
+          "5": 54,
+          "6": 146,
+          "7": 201,
+          "8": 477,
+          "9": 855,
+          "10": 420
+        },
+        "total": 2188
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/dratini-26-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 118,
+          "9": 265,
+          "8": 373,
+          "7": 238,
+          "6": 143,
+          "5": 70,
+          "4": 23,
+          "3": 9,
+          "2": 3,
+          "1": 0
+        },
+        "total": 1242,
+        "excluded_grade_0": 10,
+        "excluded_perfect": 0,
+        "unexplained_gap": 0,
+        "rarealert_reported_total": 1252,
+        "rarealert_psa_10": 420
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Dratini #26 (Unlimited)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/dratini-26 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/dratini-26-unlimited）。卡頁 PSA 10＝420。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 10 張未計入（本表只到 1–10）。"
+      }
+    },
+    {
+      "card_id": "farfetchd",
+      "name": "Farfetch'd",
+      "number_base": 27,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/farfetch'd-27"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Farfetch'd #27 (Unlimited)",
+        "counts": {
+          "1": 0,
+          "2": 5,
+          "3": 6,
+          "4": 14,
+          "5": 38,
+          "6": 60,
+          "7": 105,
+          "8": 247,
+          "9": 562,
+          "10": 325
+        },
+        "total": 1362
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/farfetchd-27-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 134,
+          "9": 280,
+          "8": 334,
+          "7": 155,
+          "6": 114,
+          "5": 64,
+          "4": 28,
+          "3": 10,
+          "2": 1,
+          "1": 0
+        },
+        "total": 1120,
+        "excluded_grade_0": 9,
+        "excluded_perfect": 0,
+        "unexplained_gap": 0,
+        "rarealert_reported_total": 1129,
+        "rarealert_psa_10": 325
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Farfetch'd #27 (Unlimited)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/farfetch'd-27 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/farfetchd-27-unlimited）。卡頁 PSA 10＝325。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 9 張未計入（本表只到 1–10）。"
+      }
+    },
+    {
+      "card_id": "growlithe",
+      "name": "Growlithe",
+      "number_base": 28,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/growlithe-28"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Growlithe #28 (Unlimited)",
+        "counts": {
+          "1": 7,
+          "2": 9,
+          "3": 11,
+          "4": 30,
+          "5": 59,
+          "6": 94,
+          "7": 164,
+          "8": 424,
+          "9": 852,
+          "10": 515
+        },
+        "total": 2165
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/growlithe-28-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 144,
+          "9": 350,
+          "8": 381,
+          "7": 168,
+          "6": 138,
+          "5": 91,
+          "4": 30,
+          "3": 16,
+          "2": 4,
+          "1": 0
+        },
+        "total": 1322,
+        "excluded_grade_0": 9,
+        "excluded_perfect": 0,
+        "unexplained_gap": 0,
+        "rarealert_reported_total": 1331,
+        "rarealert_psa_10": 515
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Growlithe #28 (Unlimited)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/growlithe-28 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/growlithe-28-unlimited）。卡頁 PSA 10＝515。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 9 張未計入（本表只到 1–10）。"
+      }
+    },
+    {
+      "card_id": "haunter",
+      "name": "Haunter",
+      "number_base": 29,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/haunter-29"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Haunter #29 (Unlimited)",
+        "counts": {
+          "1": 4,
+          "2": 6,
+          "3": 8,
+          "4": 26,
+          "5": 52,
+          "6": 118,
+          "7": 190,
+          "8": 400,
+          "9": 763,
+          "10": 322
+        },
+        "total": 1889
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/haunter-29-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 111,
+          "9": 335,
+          "8": 354,
+          "7": 163,
+          "6": 128,
+          "5": 54,
+          "4": 26,
+          "3": 9,
+          "2": 0,
+          "1": 0
+        },
+        "total": 1180,
+        "excluded_grade_0": 18,
+        "excluded_perfect": 0,
+        "unexplained_gap": 0,
+        "rarealert_reported_total": 1198,
+        "rarealert_psa_10": 322
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Haunter #29 (Unlimited)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/haunter-29 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/haunter-29-unlimited）。卡頁 PSA 10＝322。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 18 張未計入（本表只到 1–10）。"
+      }
+    },
+    {
+      "card_id": "ivysaur",
+      "name": "Ivysaur",
+      "number_base": 30,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/ivysaur-30"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Ivysaur #30 (Unlimited)",
+        "counts": {
+          "1": 22,
+          "2": 28,
+          "3": 49,
+          "4": 111,
+          "5": 246,
+          "6": 359,
+          "7": 625,
+          "8": 1299,
+          "9": 1988,
+          "10": 867
+        },
+        "total": 5594
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/ivysaur-30-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 121,
+          "9": 444,
+          "8": 803,
+          "7": 300,
+          "6": 182,
+          "5": 96,
+          "4": 38,
+          "3": 11,
+          "2": 4,
+          "1": 1
+        },
+        "total": 2000,
+        "excluded_grade_0": 21,
+        "excluded_perfect": 0,
+        "unexplained_gap": 0,
+        "rarealert_reported_total": 2021,
+        "rarealert_psa_10": 867
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Ivysaur #30 (Unlimited)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/ivysaur-30 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/ivysaur-30-unlimited）。卡頁 PSA 10＝867。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 21 張未計入（本表只到 1–10）。"
+      }
+    },
+    {
+      "card_id": "jynx",
+      "name": "Jynx",
+      "number_base": 31,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/jynx-31"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Jynx #31 (Unlimited)",
+        "counts": {
+          "1": 3,
+          "2": 2,
+          "3": 6,
+          "4": 19,
+          "5": 49,
+          "6": 83,
+          "7": 162,
+          "8": 384,
+          "9": 629,
+          "10": 296
+        },
+        "total": 1633
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/jynx-31-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 127,
+          "9": 363,
+          "8": 334,
+          "7": 158,
+          "6": 123,
+          "5": 69,
+          "4": 32,
+          "3": 10,
+          "2": 0,
+          "1": 0
+        },
+        "total": 1216,
+        "excluded_grade_0": 8,
+        "excluded_perfect": 0,
+        "unexplained_gap": 0,
+        "rarealert_reported_total": 1224,
+        "rarealert_psa_10": 296
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Jynx #31 (Unlimited)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/jynx-31 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/jynx-31-unlimited）。卡頁 PSA 10＝296。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 8 張未計入（本表只到 1–10）。"
+      }
+    },
+    {
+      "card_id": "kadabra",
+      "name": "Kadabra",
+      "number_base": 32,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/kadabra-32"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Kadabra #32 (Unlimited)",
+        "counts": {
+          "1": 8,
+          "2": 10,
+          "3": 26,
+          "4": 60,
+          "5": 107,
+          "6": 203,
+          "7": 328,
+          "8": 595,
+          "9": 904,
+          "10": 399
+        },
+        "total": 2640
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/kadabra-32-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 143,
+          "9": 327,
+          "8": 462,
+          "7": 215,
+          "6": 150,
+          "5": 79,
+          "4": 30,
+          "3": 8,
+          "2": 1,
+          "1": 0
+        },
+        "total": 1415,
+        "excluded_grade_0": 16,
+        "excluded_perfect": 0,
+        "unexplained_gap": 0,
+        "rarealert_reported_total": 1431,
+        "rarealert_psa_10": 399
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Kadabra #32 (Unlimited)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/kadabra-32 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/kadabra-32-unlimited）。卡頁 PSA 10＝399。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 16 張未計入（本表只到 1–10）。"
+      }
+    },
+    {
+      "card_id": "kakuna",
+      "name": "Kakuna",
+      "number_base": 33,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/kakuna-33"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Kakuna #33 (Unlimited)",
+        "counts": {
+          "1": 0,
+          "2": 1,
+          "3": 2,
+          "4": 11,
+          "5": 21,
+          "6": 55,
+          "7": 68,
+          "8": 191,
+          "9": 466,
+          "10": 265
+        },
+        "total": 1080
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/kakuna-33-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 108,
+          "9": 279,
+          "8": 314,
+          "7": 140,
+          "6": 109,
+          "5": 49,
+          "4": 19,
+          "3": 9,
+          "2": 1,
+          "1": 0
+        },
+        "total": 1028,
+        "excluded_grade_0": 8,
+        "excluded_perfect": 0,
+        "unexplained_gap": 0,
+        "rarealert_reported_total": 1036,
+        "rarealert_psa_10": 265
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Kakuna #33 (Unlimited)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/kakuna-33 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/kakuna-33-unlimited）。卡頁 PSA 10＝265。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 8 張未計入（本表只到 1–10）。"
+      }
+    },
+    {
+      "card_id": "machoke",
+      "name": "Machoke",
+      "number_base": 34,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/machoke-34"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Machoke #34 (Unlimited)",
+        "counts": {
+          "1": 8,
+          "2": 7,
+          "3": 18,
+          "4": 31,
+          "5": 68,
+          "6": 141,
+          "7": 203,
+          "8": 431,
+          "9": 906,
+          "10": 483
+        },
+        "total": 2296
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/machoke-34-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 169,
+          "9": 452,
+          "8": 460,
+          "7": 217,
+          "6": 150,
+          "5": 85,
+          "4": 64,
+          "3": 9,
+          "2": 6,
+          "1": 0
+        },
+        "total": 1612,
+        "excluded_grade_0": 11,
+        "excluded_perfect": 0,
+        "unexplained_gap": 0,
+        "rarealert_reported_total": 1623,
+        "rarealert_psa_10": 483
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Machoke #34 (Unlimited)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/machoke-34 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/machoke-34-unlimited）。卡頁 PSA 10＝483。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 11 張未計入（本表只到 1–10）。"
+      }
+    },
+    {
+      "card_id": "magikarp",
+      "name": "Magikarp",
+      "number_base": 35,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/magikarp-35"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Magikarp #35 (Unlimited)",
+        "counts": {
+          "1": 31,
+          "2": 3,
+          "3": 12,
+          "4": 28,
+          "5": 58,
+          "6": 124,
+          "7": 212,
+          "8": 490,
+          "9": 838,
+          "10": 411
+        },
+        "total": 2207
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/magikarp-35-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 130,
+          "9": 333,
+          "8": 346,
+          "7": 136,
+          "6": 114,
+          "5": 47,
+          "4": 20,
+          "3": 3,
+          "2": 1,
+          "1": 1
+        },
+        "total": 1131,
+        "excluded_grade_0": 24,
+        "excluded_perfect": 0,
+        "unexplained_gap": 0,
+        "rarealert_reported_total": 1155,
+        "rarealert_psa_10": 411
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Magikarp #35 (Unlimited)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/magikarp-35 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/magikarp-35-unlimited）。卡頁 PSA 10＝411。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 24 張未計入（本表只到 1–10）。"
+      }
+    },
+    {
+      "card_id": "magmar",
+      "name": "Magmar",
+      "number_base": 36,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/magmar-36"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Magmar #36 (Unlimited)",
+        "counts": {
+          "1": 2,
+          "2": 2,
+          "3": 3,
+          "4": 11,
+          "5": 36,
+          "6": 71,
+          "7": 129,
+          "8": 260,
+          "9": 483,
+          "10": 168
+        },
+        "total": 1165
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/magmar-36-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 97,
+          "9": 273,
+          "8": 273,
+          "7": 97,
+          "6": 58,
+          "5": 32,
+          "4": 18,
+          "3": 4,
+          "2": 1,
+          "1": 1
+        },
+        "total": 854,
+        "excluded_grade_0": 7,
+        "excluded_perfect": 0,
+        "unexplained_gap": 0,
+        "rarealert_reported_total": 861,
+        "rarealert_psa_10": 168
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Magmar #36 (Unlimited)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/magmar-36 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/magmar-36-unlimited）。卡頁 PSA 10＝168。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 7 張未計入（本表只到 1–10）。"
+      }
+    },
+    {
+      "card_id": "nidorino",
+      "name": "Nidorino",
+      "number_base": 37,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/nidorino-37"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Nidorino #37 (Unlimited)",
+        "counts": {
+          "1": 0,
+          "2": 5,
+          "3": 2,
+          "4": 12,
+          "5": 29,
+          "6": 56,
+          "7": 94,
+          "8": 268,
+          "9": 408,
+          "10": 150
+        },
+        "total": 1024
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/nidorino-37-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 84,
+          "9": 244,
+          "8": 271,
+          "7": 101,
+          "6": 51,
+          "5": 26,
+          "4": 14,
+          "3": 4,
+          "2": 0,
+          "1": 0
+        },
+        "total": 795,
+        "excluded_grade_0": 7,
+        "excluded_perfect": 0,
+        "unexplained_gap": 0,
+        "rarealert_reported_total": 802,
+        "rarealert_psa_10": 150
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Nidorino #37 (Unlimited)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/nidorino-37 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/nidorino-37-unlimited）。卡頁 PSA 10＝150。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 7 張未計入（本表只到 1–10）。"
+      }
+    },
+    {
+      "card_id": "poliwhirl",
+      "name": "Poliwhirl",
+      "number_base": 38,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/poliwhirl-38"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Poliwhirl #38 (Unlimited)",
+        "counts": {
+          "1": 3,
+          "2": 7,
+          "3": 11,
+          "4": 19,
+          "5": 53,
+          "6": 92,
+          "7": 172,
+          "8": 350,
+          "9": 599,
+          "10": 284
+        },
+        "total": 1590
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/poliwhirl-38-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 88,
+          "9": 328,
+          "8": 392,
+          "7": 152,
+          "6": 94,
+          "5": 50,
+          "4": 22,
+          "3": 3,
+          "2": 4,
+          "1": 1
+        },
+        "total": 1134,
+        "excluded_grade_0": 8,
+        "excluded_perfect": 0,
+        "unexplained_gap": 0,
+        "rarealert_reported_total": 1142,
+        "rarealert_psa_10": 284
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Poliwhirl #38 (Unlimited)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/poliwhirl-38 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/poliwhirl-38-unlimited）。卡頁 PSA 10＝284。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 8 張未計入（本表只到 1–10）。"
+      }
+    },
+    {
+      "card_id": "porygon",
+      "name": "Porygon",
+      "number_base": 39,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/porygon-39"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Porygon #39 (Unlimited)",
+        "counts": {
+          "1": 2,
+          "2": 1,
+          "3": 4,
+          "4": 16,
+          "5": 33,
+          "6": 44,
+          "7": 128,
+          "8": 226,
+          "9": 401,
+          "10": 221
+        },
+        "total": 1076
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/porygon-39-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 90,
+          "9": 288,
+          "8": 285,
+          "7": 111,
+          "6": 66,
+          "5": 31,
+          "4": 7,
+          "3": 8,
+          "2": 1,
+          "1": 0
+        },
+        "total": 887,
+        "excluded_grade_0": 7,
+        "excluded_perfect": 0,
+        "unexplained_gap": 0,
+        "rarealert_reported_total": 894,
+        "rarealert_psa_10": 221
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Porygon #39 (Unlimited)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/porygon-39 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/porygon-39-unlimited）。卡頁 PSA 10＝221。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 7 張未計入（本表只到 1–10）。"
+      }
+    },
+    {
+      "card_id": "raticate",
+      "name": "Raticate",
+      "number_base": 40,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/raticate-40"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Raticate #40 (Unlimited)",
+        "counts": {
+          "1": 1,
+          "2": 6,
+          "3": 2,
+          "4": 8,
+          "5": 22,
+          "6": 47,
+          "7": 97,
+          "8": 209,
+          "9": 353,
+          "10": 177
+        },
+        "total": 922
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/raticate-40-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 66,
+          "9": 218,
+          "8": 251,
+          "7": 95,
+          "6": 60,
+          "5": 34,
+          "4": 9,
+          "3": 4,
+          "2": 1,
+          "1": 1
+        },
+        "total": 739,
+        "excluded_grade_0": 4,
+        "excluded_perfect": 0,
+        "unexplained_gap": 0,
+        "rarealert_reported_total": 743,
+        "rarealert_psa_10": 177
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Raticate #40 (Unlimited)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/raticate-40 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/raticate-40-unlimited）。卡頁 PSA 10＝177。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 4 張未計入（本表只到 1–10）。"
+      }
+    },
+    {
+      "card_id": "seel",
+      "name": "Seel",
+      "number_base": 41,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/seel-41"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Seel #41 (Unlimited)",
+        "counts": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 10,
+          "5": 20,
+          "6": 37,
+          "7": 96,
+          "8": 204,
+          "9": 385,
+          "10": 185
+        },
+        "total": 940
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/seel-41-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 89,
+          "9": 279,
+          "8": 282,
+          "7": 97,
+          "6": 64,
+          "5": 31,
+          "4": 10,
+          "3": 4,
+          "2": 3,
+          "1": 0
+        },
+        "total": 859,
+        "excluded_grade_0": 8,
+        "excluded_perfect": 0,
+        "unexplained_gap": 0,
+        "rarealert_reported_total": 867,
+        "rarealert_psa_10": 185
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Seel #41 (Unlimited)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/seel-41 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/seel-41-unlimited）。卡頁 PSA 10＝185。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 8 張未計入（本表只到 1–10）。"
+      }
+    },
+    {
+      "card_id": "wartortle",
+      "name": "Wartortle",
+      "number_base": 42,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/wartortle-42"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Wartortle #42 (Unlimited)",
+        "counts": {
+          "1": 12,
+          "2": 24,
+          "3": 39,
+          "4": 110,
+          "5": 279,
+          "6": 439,
+          "7": 719,
+          "8": 1382,
+          "9": 1927,
+          "10": 830
+        },
+        "total": 5761
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/wartortle-42-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 135,
+          "9": 373,
+          "8": 647,
+          "7": 428,
+          "6": 189,
+          "5": 122,
+          "4": 41,
+          "3": 13,
+          "2": 8,
+          "1": 0
+        },
+        "total": 1956,
+        "excluded_grade_0": 22,
+        "excluded_perfect": 0,
+        "unexplained_gap": 0,
+        "rarealert_reported_total": 1978,
+        "rarealert_psa_10": 830
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Wartortle #42 (Unlimited)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/wartortle-42 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/wartortle-42-unlimited）。卡頁 PSA 10＝830。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 22 張未計入（本表只到 1–10）。"
+      }
+    },
+    {
+      "card_id": "abra",
+      "name": "Abra",
+      "number_base": 43,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/abra-43"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Abra #43 (Unlimited)",
+        "counts": {
+          "1": 8,
+          "2": 3,
+          "3": 10,
+          "4": 31,
+          "5": 71,
+          "6": 115,
+          "7": 203,
+          "8": 567,
+          "9": 1099,
+          "10": 578
+        },
+        "total": 2685
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/abra-43-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 247,
+          "9": 589,
+          "8": 651,
+          "7": 311,
+          "6": 183,
+          "5": 93,
+          "4": 30,
+          "3": 10,
+          "2": 1,
+          "1": 1
+        },
+        "total": 2116,
+        "excluded_grade_0": 15,
+        "excluded_perfect": 1,
+        "unexplained_gap": 0,
+        "rarealert_reported_total": 2132,
+        "rarealert_psa_10": 578
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Abra #43 (Unlimited)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/abra-43 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/abra-43-unlimited）。卡頁 PSA 10＝578。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 15 張未計入（本表只到 1–10）。CGC Perfect／Black Label 1 張未併入任何一級（不確定是否已包含在 Pristine）。"
+      }
+    },
+    {
+      "card_id": "bulbasaur",
+      "name": "Bulbasaur",
+      "number_base": 44,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/bulbasaur-44"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Bulbasaur #44 (Unlimited)",
+        "counts": {
+          "1": 75,
+          "2": 47,
+          "3": 114,
+          "4": 254,
+          "5": 648,
+          "6": 889,
+          "7": 1471,
+          "8": 2990,
+          "9": 4787,
+          "10": 2232
+        },
+        "total": 13507
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/bulbasaur-44-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 308,
+          "9": 919,
+          "8": 1638,
+          "7": 825,
+          "6": 436,
+          "5": 204,
+          "4": 87,
+          "3": 26,
+          "2": 3,
+          "1": 1
+        },
+        "total": 4447,
+        "excluded_grade_0": 153,
+        "excluded_perfect": 0,
+        "unexplained_gap": 0,
+        "rarealert_reported_total": 4600,
+        "rarealert_psa_10": 2232
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Bulbasaur #44 (Unlimited)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/bulbasaur-44 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/bulbasaur-44-unlimited）。卡頁 PSA 10＝2232。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 153 張未計入（本表只到 1–10）。"
+      }
+    },
+    {
+      "card_id": "caterpie",
+      "name": "Caterpie",
+      "number_base": 45,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/caterpie-45"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Caterpie #45 (Unlimited)",
+        "counts": {
+          "1": 2,
+          "2": 2,
+          "3": 4,
+          "4": 19,
+          "5": 35,
+          "6": 52,
+          "7": 98,
+          "8": 213,
+          "9": 533,
+          "10": 404
+        },
+        "total": 1362
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/caterpie-45-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 254,
+          "9": 394,
+          "8": 401,
+          "7": 146,
+          "6": 77,
+          "5": 41,
+          "4": 14,
+          "3": 9,
+          "2": 0,
+          "1": 0
+        },
+        "total": 1336,
+        "excluded_grade_0": 5,
+        "excluded_perfect": 0,
+        "unexplained_gap": 0,
+        "rarealert_reported_total": 1341,
+        "rarealert_psa_10": 404
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Caterpie #45 (Unlimited)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/caterpie-45 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/caterpie-45-unlimited）。卡頁 PSA 10＝404。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 5 張未計入（本表只到 1–10）。"
+      }
+    },
+    {
+      "card_id": "charmander",
+      "name": "Charmander",
+      "number_base": 46,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/charmander-46"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Charmander #46 (Unlimited)",
+        "counts": {
+          "1": 75,
+          "2": 92,
+          "3": 173,
+          "4": 366,
+          "5": 996,
+          "6": 1454,
+          "7": 2178,
+          "8": 4280,
+          "9": 7233,
+          "10": 3645
+        },
+        "total": 20492
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/charmander-46-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 539,
+          "9": 1354,
+          "8": 2258,
+          "7": 1174,
+          "6": 665,
+          "5": 375,
+          "4": 161,
+          "3": 38,
+          "2": 14,
+          "1": 4
+        },
+        "total": 6582,
+        "excluded_grade_0": 102,
+        "excluded_perfect": 1,
+        "unexplained_gap": 0,
+        "rarealert_reported_total": 6685,
+        "rarealert_psa_10": 3645
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Charmander #46 (Unlimited)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/charmander-46 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/charmander-46-unlimited）。卡頁 PSA 10＝3645。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 102 張未計入（本表只到 1–10）。CGC Perfect／Black Label 1 張未併入任何一級（不確定是否已包含在 Pristine）。"
+      }
+    },
+    {
+      "card_id": "diglett",
+      "name": "Diglett",
+      "number_base": 47,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/diglett-47"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Diglett #47 (Unlimited)",
+        "counts": {
+          "1": 5,
+          "2": 4,
+          "3": 6,
+          "4": 18,
+          "5": 26,
+          "6": 64,
+          "7": 110,
+          "8": 327,
+          "9": 799,
+          "10": 586
+        },
+        "total": 1945
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/diglett-47-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 282,
+          "9": 520,
+          "8": 630,
+          "7": 211,
+          "6": 135,
+          "5": 75,
+          "4": 35,
+          "3": 5,
+          "2": 1,
+          "1": 0
+        },
+        "total": 1894,
+        "excluded_grade_0": 3,
+        "excluded_perfect": 0,
+        "unexplained_gap": 0,
+        "rarealert_reported_total": 1897,
+        "rarealert_psa_10": 586
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Diglett #47 (Unlimited)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/diglett-47 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/diglett-47-unlimited）。卡頁 PSA 10＝586。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 3 張未計入（本表只到 1–10）。"
+      }
+    },
+    {
+      "card_id": "doduo",
+      "name": "Doduo",
+      "number_base": 48,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/doduo-48"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Doduo #48 (Unlimited)",
+        "counts": {
+          "1": 3,
+          "2": 1,
+          "3": 1,
+          "4": 5,
+          "5": 21,
+          "6": 33,
+          "7": 78,
+          "8": 196,
+          "9": 459,
+          "10": 355
+        },
+        "total": 1152
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/doduo-48-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 168,
+          "9": 436,
+          "8": 423,
+          "7": 163,
+          "6": 104,
+          "5": 50,
+          "4": 16,
+          "3": 2,
+          "2": 1,
+          "1": 0
+        },
+        "total": 1363,
+        "excluded_grade_0": 5,
+        "excluded_perfect": 0,
+        "unexplained_gap": 0,
+        "rarealert_reported_total": 1368,
+        "rarealert_psa_10": 355
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Doduo #48 (Unlimited)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/doduo-48 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/doduo-48-unlimited）。卡頁 PSA 10＝355。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 5 張未計入（本表只到 1–10）。"
+      }
+    },
+    {
+      "card_id": "drowzee",
+      "name": "Drowzee",
+      "number_base": 49,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/drowzee-49"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Drowzee #49 (Unlimited)",
+        "counts": {
+          "1": 1,
+          "2": 1,
+          "3": 9,
+          "4": 10,
+          "5": 28,
+          "6": 60,
+          "7": 107,
+          "8": 293,
+          "9": 604,
+          "10": 400
+        },
+        "total": 1513
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/drowzee-49-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 163,
+          "9": 487,
+          "8": 418,
+          "7": 178,
+          "6": 126,
+          "5": 63,
+          "4": 22,
+          "3": 13,
+          "2": 3,
+          "1": 0
+        },
+        "total": 1473,
+        "excluded_grade_0": 9,
+        "excluded_perfect": 0,
+        "unexplained_gap": 0,
+        "rarealert_reported_total": 1482,
+        "rarealert_psa_10": 400
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Drowzee #49 (Unlimited)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/drowzee-49 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/drowzee-49-unlimited）。卡頁 PSA 10＝400。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 9 張未計入（本表只到 1–10）。"
+      }
+    },
+    {
+      "card_id": "gastly",
+      "name": "Gastly",
+      "number_base": 50,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/gastly-50"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Gastly #50 (Unlimited)",
+        "counts": {
+          "1": 5,
+          "2": 0,
+          "3": 9,
+          "4": 16,
+          "5": 42,
+          "6": 81,
+          "7": 146,
+          "8": 339,
+          "9": 827,
+          "10": 451
+        },
+        "total": 1916
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/gastly-50-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 237,
+          "9": 537,
+          "8": 466,
+          "7": 175,
+          "6": 124,
+          "5": 68,
+          "4": 35,
+          "3": 10,
+          "2": 0,
+          "1": 1
+        },
+        "total": 1653,
+        "excluded_grade_0": 20,
+        "excluded_perfect": 0,
+        "unexplained_gap": 0,
+        "rarealert_reported_total": 1673,
+        "rarealert_psa_10": 451
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Gastly #50 (Unlimited)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/gastly-50 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/gastly-50-unlimited）。卡頁 PSA 10＝451。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 20 張未計入（本表只到 1–10）。"
+      }
+    },
+    {
+      "card_id": "koffing",
+      "name": "Koffing",
+      "number_base": 51,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/koffing-51"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Koffing #51 (Unlimited)",
+        "counts": {
+          "1": 2,
+          "2": 3,
+          "3": 4,
+          "4": 11,
+          "5": 26,
+          "6": 52,
+          "7": 87,
+          "8": 248,
+          "9": 630,
+          "10": 396
+        },
+        "total": 1459
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/koffing-51-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 265,
+          "9": 469,
+          "8": 569,
+          "7": 252,
+          "6": 139,
+          "5": 59,
+          "4": 43,
+          "3": 4,
+          "2": 0,
+          "1": 0
+        },
+        "total": 1800,
+        "excluded_grade_0": 9,
+        "excluded_perfect": 0,
+        "unexplained_gap": 0,
+        "rarealert_reported_total": 1809,
+        "rarealert_psa_10": 396
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Koffing #51 (Unlimited)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/koffing-51 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/koffing-51-unlimited）。卡頁 PSA 10＝396。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 9 張未計入（本表只到 1–10）。"
+      }
+    },
+    {
+      "card_id": "machop",
+      "name": "Machop",
+      "number_base": 52,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/machop-52"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Machop #52 (Unlimited)",
+        "counts": {
+          "1": 4,
+          "2": 6,
+          "3": 16,
+          "4": 24,
+          "5": 52,
+          "6": 103,
+          "7": 189,
+          "8": 420,
+          "9": 1373,
+          "10": 818
+        },
+        "total": 3005
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/machop-52-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 350,
+          "9": 846,
+          "8": 684,
+          "7": 310,
+          "6": 245,
+          "5": 143,
+          "4": 46,
+          "3": 17,
+          "2": 3,
+          "1": 0
+        },
+        "total": 2644,
+        "excluded_grade_0": 6,
+        "excluded_perfect": 0,
+        "unexplained_gap": 0,
+        "rarealert_reported_total": 2650,
+        "rarealert_psa_10": 818
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Machop #52 (Unlimited)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/machop-52 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/machop-52-unlimited）。卡頁 PSA 10＝818。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 6 張未計入（本表只到 1–10）。"
+      }
+    },
+    {
+      "card_id": "magnemite",
+      "name": "Magnemite",
+      "number_base": 53,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/magnemite-53"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Magnemite #53 (Unlimited)",
+        "counts": {
+          "1": 1,
+          "2": 4,
+          "3": 2,
+          "4": 9,
+          "5": 35,
+          "6": 50,
+          "7": 107,
+          "8": 250,
+          "9": 631,
+          "10": 465
+        },
+        "total": 1554
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/magnemite-53-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 207,
+          "9": 432,
+          "8": 401,
+          "7": 180,
+          "6": 102,
+          "5": 82,
+          "4": 29,
+          "3": 7,
+          "2": 6,
+          "1": 0
+        },
+        "total": 1446,
+        "excluded_grade_0": 7,
+        "excluded_perfect": 1,
+        "unexplained_gap": 0,
+        "rarealert_reported_total": 1454,
+        "rarealert_psa_10": 465
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Magnemite #53 (Unlimited)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/magnemite-53 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/magnemite-53-unlimited）。卡頁 PSA 10＝465。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 7 張未計入（本表只到 1–10）。CGC Perfect／Black Label 1 張未併入任何一級（不確定是否已包含在 Pristine）。"
+      }
+    },
+    {
+      "card_id": "metapod",
+      "name": "Metapod",
+      "number_base": 54,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/metapod-54"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Metapod #54 (Unlimited)",
+        "counts": {
+          "1": 2,
+          "2": 1,
+          "3": 4,
+          "4": 13,
+          "5": 21,
+          "6": 39,
+          "7": 71,
+          "8": 197,
+          "9": 486,
+          "10": 283
+        },
+        "total": 1117
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/metapod-54-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 190,
+          "9": 394,
+          "8": 320,
+          "7": 140,
+          "6": 83,
+          "5": 43,
+          "4": 14,
+          "3": 6,
+          "2": 0,
+          "1": 1
+        },
+        "total": 1191,
+        "excluded_grade_0": 8,
+        "excluded_perfect": 0,
+        "unexplained_gap": 0,
+        "rarealert_reported_total": 1199,
+        "rarealert_psa_10": 283
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Metapod #54 (Unlimited)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/metapod-54 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/metapod-54-unlimited）。卡頁 PSA 10＝283。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 8 張未計入（本表只到 1–10）。"
+      }
+    },
+    {
+      "card_id": "nidoran",
+      "name": "Nidoran",
+      "number_base": 55,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/nidoran-55"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Nidoran♂ #55 (Unlimited)",
+        "counts": {
+          "1": 2,
+          "2": 1,
+          "3": 7,
+          "4": 13,
+          "5": 27,
+          "6": 45,
+          "7": 100,
+          "8": 249,
+          "9": 624,
+          "10": 444
+        },
+        "total": 1512
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/nidoran-55-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 215,
+          "9": 516,
+          "8": 495,
+          "7": 241,
+          "6": 172,
+          "5": 84,
+          "4": 24,
+          "3": 10,
+          "2": 0,
+          "1": 1
+        },
+        "total": 1758,
+        "excluded_grade_0": 6,
+        "excluded_perfect": 0,
+        "unexplained_gap": 0,
+        "rarealert_reported_total": 1764,
+        "rarealert_psa_10": 444
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Nidoran♂ #55 (Unlimited)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/nidoran-55 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/nidoran-55-unlimited）。卡頁 PSA 10＝444。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 6 張未計入（本表只到 1–10）。"
+      }
+    },
+    {
+      "card_id": "onix",
+      "name": "Onix",
+      "number_base": 56,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/onix-56"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Onix #56 (Unlimited)",
+        "counts": {
+          "1": 2,
+          "2": 4,
+          "3": 10,
+          "4": 23,
+          "5": 37,
+          "6": 74,
+          "7": 129,
+          "8": 334,
+          "9": 782,
+          "10": 571
+        },
+        "total": 1966
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/onix-56-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 281,
+          "9": 464,
+          "8": 479,
+          "7": 248,
+          "6": 112,
+          "5": 68,
+          "4": 24,
+          "3": 5,
+          "2": 1,
+          "1": 0
+        },
+        "total": 1682,
+        "excluded_grade_0": 9,
+        "excluded_perfect": 0,
+        "unexplained_gap": 0,
+        "rarealert_reported_total": 1691,
+        "rarealert_psa_10": 571
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Onix #56 (Unlimited)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/onix-56 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/onix-56-unlimited）。卡頁 PSA 10＝571。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 9 張未計入（本表只到 1–10）。"
+      }
+    },
+    {
+      "card_id": "pidgey",
+      "name": "Pidgey",
+      "number_base": 57,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/pidgey-57"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Pidgey #57 (Unlimited)",
+        "counts": {
+          "1": 2,
+          "2": 1,
+          "3": 4,
+          "4": 17,
+          "5": 22,
+          "6": 49,
+          "7": 77,
+          "8": 251,
+          "9": 501,
+          "10": 306
+        },
+        "total": 1230
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/pidgey-57-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 150,
+          "9": 412,
+          "8": 400,
+          "7": 162,
+          "6": 97,
+          "5": 46,
+          "4": 19,
+          "3": 3,
+          "2": 1,
+          "1": 0
+        },
+        "total": 1290,
+        "excluded_grade_0": 6,
+        "excluded_perfect": 0,
+        "unexplained_gap": 0,
+        "rarealert_reported_total": 1296,
+        "rarealert_psa_10": 306
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Pidgey #57 (Unlimited)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/pidgey-57 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/pidgey-57-unlimited）。卡頁 PSA 10＝306。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 6 張未計入（本表只到 1–10）。"
+      }
+    },
+    {
+      "card_id": "pikachu",
+      "name": "Pikachu",
+      "number_base": 58,
+      "print": "1st",
+      "lock": false,
+      "note_only": true,
+      "applies_to_slugs": [
+        "pokemon-base-set/pikachu-1st-edition-58"
+      ],
+      "psa": {
+        "action": "keep"
+      },
+      "cgc": {
+        "action": "keep"
+      },
+      "prices": {
+        "action": "keep"
+      },
+      "census": {
+        "tag": "需核對",
+        "note": "1st Edition：數字仍是 PriceCharting 2026-12-01，沒有改。TCGBerg 2026-11-29 有三列 1st Edition Pikachu #58（4,065／PSA 10＝549、3,943／260、4,533／550），臉頰或印章標籤在表上脫落。這欄 PSA 4,065／10＝549 正好對上其中一列，是真人口，但還不能當成「全部 1st Pikachu」。"
+      }
+    },
+    {
+      "card_id": "pikachu",
+      "name": "Pikachu",
+      "number_base": 58,
+      "print": "shadowless",
+      "lock": false,
+      "note_only": true,
+      "applies_to_slugs": [
+        "pokemon-base-set/pikachu-shadowless-58"
+      ],
+      "psa": {
+        "action": "keep"
+      },
+      "cgc": {
+        "action": "keep"
+      },
+      "prices": {
+        "action": "keep"
+      },
+      "census": {
+        "tag": "需核對",
+        "note": "Shadowless：數字仍是 PriceCharting 2026-12-01，沒有改。TCGBerg 2026-11-29 有三列 Shadowless Pikachu #58。這欄 PSA 5,603／10＝1,076 最接近最小那列 6,365／1,120，不是短頁，但臉頰／印章未核實。"
+      }
+    },
+    {
+      "card_id": "pikachu",
+      "name": "Pikachu",
+      "number_base": 58,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/pikachu-58"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Pikachu #58 (Normal)",
+        "counts": {
+          "1": 163,
+          "2": 79,
+          "3": 166,
+          "4": 389,
+          "5": 939,
+          "6": 1581,
+          "7": 2454,
+          "8": 4398,
+          "9": 6566,
+          "10": 3106
+        },
+        "total": 19841
+      },
+      "cgc": {
+        "action": "withhold",
+        "reason": "no exact PSA 10=3106; nearby: 8 Unlimited /intelligence/pokemon/sets/base-set/pikachu-58-unlimited"
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg PSA · CGC空白",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Pikachu #58 (Normal)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/pikachu-58 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。PriceCharting pikachu-58 的 PSA 333／10＝5 是變體，不是主 Unlimited（TCGBerg 19,841／10＝3,106）。頁上的 CGC 5,526 不跟那組 PSA 混在一起。RareAlert 標成 Unlimited 的 Pikachu #58 只有 PSA 10＝8，是小列，不是主人口 PSA 10＝3,106。沒有另一份對得上的官方或 RareAlert CGC，所以 CGC 留空。沒有把 PriceCharting 上的 CGC 留在這欄。"
+      }
+    },
+    {
+      "card_id": "poliwag",
+      "name": "Poliwag",
+      "number_base": 59,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/poliwag-59"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Poliwag #59 (Unlimited)",
+        "counts": {
+          "1": 3,
+          "2": 5,
+          "3": 8,
+          "4": 22,
+          "5": 39,
+          "6": 72,
+          "7": 130,
+          "8": 331,
+          "9": 704,
+          "10": 485
+        },
+        "total": 1799
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/poliwag-59-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 289,
+          "9": 592,
+          "8": 500,
+          "7": 255,
+          "6": 151,
+          "5": 79,
+          "4": 32,
+          "3": 8,
+          "2": 0,
+          "1": 2
+        },
+        "total": 1908,
+        "excluded_grade_0": 10,
+        "excluded_perfect": 0,
+        "unexplained_gap": 0,
+        "rarealert_reported_total": 1918,
+        "rarealert_psa_10": 485
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Poliwag #59 (Unlimited)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/poliwag-59 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/poliwag-59-unlimited）。卡頁 PSA 10＝485。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 10 張未計入（本表只到 1–10）。"
+      }
+    },
+    {
+      "card_id": "ponyta",
+      "name": "Ponyta",
+      "number_base": 60,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/ponyta-60"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Ponyta #60 (Unlimited)",
+        "counts": {
+          "1": 5,
+          "2": 4,
+          "3": 9,
+          "4": 17,
+          "5": 56,
+          "6": 110,
+          "7": 149,
+          "8": 463,
+          "9": 1060,
+          "10": 827
+        },
+        "total": 2700
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/ponyta-60-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 384,
+          "9": 740,
+          "8": 676,
+          "7": 350,
+          "6": 253,
+          "5": 151,
+          "4": 57,
+          "3": 4,
+          "2": 2,
+          "1": 0
+        },
+        "total": 2617,
+        "excluded_grade_0": 10,
+        "excluded_perfect": 0,
+        "unexplained_gap": 0,
+        "rarealert_reported_total": 2627,
+        "rarealert_psa_10": 827
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Ponyta #60 (Unlimited)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/ponyta-60 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/ponyta-60-unlimited）。卡頁 PSA 10＝827。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 10 張未計入（本表只到 1–10）。"
+      }
+    },
+    {
+      "card_id": "rattata",
+      "name": "Rattata",
+      "number_base": 61,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/rattata-61"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Rattata #61 (Unlimited)",
+        "counts": {
+          "1": 2,
+          "2": 2,
+          "3": 7,
+          "4": 13,
+          "5": 26,
+          "6": 46,
+          "7": 105,
+          "8": 273,
+          "9": 692,
+          "10": 397
+        },
+        "total": 1563
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/rattata-61-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 305,
+          "9": 599,
+          "8": 500,
+          "7": 248,
+          "6": 123,
+          "5": 58,
+          "4": 20,
+          "3": 11,
+          "2": 1,
+          "1": 0
+        },
+        "total": 1865,
+        "excluded_grade_0": 7,
+        "excluded_perfect": 0,
+        "unexplained_gap": 0,
+        "rarealert_reported_total": 1872,
+        "rarealert_psa_10": 397
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Rattata #61 (Unlimited)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/rattata-61 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/rattata-61-unlimited）。卡頁 PSA 10＝397。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 7 張未計入（本表只到 1–10）。"
+      }
+    },
+    {
+      "card_id": "squirtle",
+      "name": "Squirtle",
+      "number_base": 63,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/squirtle-63"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Squirtle #63 (Unlimited)",
+        "counts": {
+          "1": 61,
+          "2": 41,
+          "3": 126,
+          "4": 244,
+          "5": 648,
+          "6": 941,
+          "7": 1341,
+          "8": 2811,
+          "9": 4572,
+          "10": 2135
+        },
+        "total": 12920
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/squirtle-63-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 274,
+          "9": 876,
+          "8": 1551,
+          "7": 754,
+          "6": 421,
+          "5": 197,
+          "4": 67,
+          "3": 28,
+          "2": 5,
+          "1": 1
+        },
+        "total": 4174,
+        "excluded_grade_0": 60,
+        "excluded_perfect": 0,
+        "unexplained_gap": 0,
+        "rarealert_reported_total": 4234,
+        "rarealert_psa_10": 2136
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Squirtle #63 (Unlimited)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/squirtle-63 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/squirtle-63-unlimited）。卡頁 PSA 10＝2136。與 TCGBerg 差 1–2 張（plain title Unlimited PSA 10=2136 vs TCGBerg 2135 (delta +1); PSA grades stay on TCGBerg）。PSA 各級仍用 TCGBerg，不用這頁的 PSA。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 60 張未計入（本表只到 1–10）。"
+      }
+    },
+    {
+      "card_id": "starmie",
+      "name": "Starmie",
+      "number_base": 64,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/starmie-64"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Starmie #64 (Unlimited)",
+        "counts": {
+          "1": 5,
+          "2": 3,
+          "3": 4,
+          "4": 18,
+          "5": 34,
+          "6": 83,
+          "7": 127,
+          "8": 300,
+          "9": 549,
+          "10": 398
+        },
+        "total": 1521
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/starmie-64-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 181,
+          "9": 411,
+          "8": 438,
+          "7": 312,
+          "6": 133,
+          "5": 59,
+          "4": 23,
+          "3": 7,
+          "2": 1,
+          "1": 2
+        },
+        "total": 1567,
+        "excluded_grade_0": 8,
+        "excluded_perfect": 0,
+        "unexplained_gap": 0,
+        "rarealert_reported_total": 1575,
+        "rarealert_psa_10": 398
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Starmie #64 (Unlimited)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/starmie-64 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/starmie-64-unlimited）。卡頁 PSA 10＝398。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 8 張未計入（本表只到 1–10）。"
+      }
+    },
+    {
+      "card_id": "staryu",
+      "name": "Staryu",
+      "number_base": 65,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/staryu-65"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Staryu #65 (Unlimited)",
+        "counts": {
+          "1": 1,
+          "2": 3,
+          "3": 6,
+          "4": 8,
+          "5": 28,
+          "6": 51,
+          "7": 84,
+          "8": 248,
+          "9": 761,
+          "10": 572
+        },
+        "total": 1762
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/staryu-65-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 280,
+          "9": 613,
+          "8": 466,
+          "7": 257,
+          "6": 177,
+          "5": 87,
+          "4": 29,
+          "3": 8,
+          "2": 5,
+          "1": 1
+        },
+        "total": 1923,
+        "excluded_grade_0": 10,
+        "excluded_perfect": 0,
+        "unexplained_gap": 0,
+        "rarealert_reported_total": 1933,
+        "rarealert_psa_10": 572
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Staryu #65 (Unlimited)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/staryu-65 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/staryu-65-unlimited）。卡頁 PSA 10＝572。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 10 張未計入（本表只到 1–10）。"
+      }
+    },
+    {
+      "card_id": "tangela",
+      "name": "Tangela",
+      "number_base": 66,
+      "print": "unlimited",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/tangela-66"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Tangela #66 (Unlimited)",
+        "counts": {
+          "1": 1,
+          "2": 3,
+          "3": 6,
+          "4": 11,
+          "5": 29,
+          "6": 46,
+          "7": 84,
+          "8": 232,
+          "9": 527,
+          "10": 365
+        },
+        "total": 1304
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/tangela-66-unlimited",
+        "as_of": "2026-11-27",
+        "href_title": "Unlimited",
+        "counts": {
+          "10": 184,
+          "9": 460,
+          "8": 429,
+          "7": 214,
+          "6": 125,
+          "5": 56,
+          "4": 18,
+          "3": 6,
+          "2": 4,
+          "1": 1
+        },
+        "total": 1497,
+        "excluded_grade_0": 8,
+        "excluded_perfect": 0,
+        "unexplained_gap": 0,
+        "rarealert_reported_total": 1505,
+        "rarealert_psa_10": 365
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Unlimited：PSA 來自 TCGBerg 2026-11-29（Tangela #66 (Unlimited)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/tangela-66 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Unlimited，https://rarealert.io/intelligence/pokemon/sets/base-set/tangela-66-unlimited）。卡頁 PSA 10＝365。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 8 張未計入（本表只到 1–10）。"
+      }
+    },
+    {
+      "card_id": "imposter-professor-oak",
+      "name": "Imposter Professor Oak",
+      "number_base": 73,
+      "print": "1st",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/imposter-professor-oak-1st-edition-73"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Impostor Professor Oak #73 (1st Edition)",
+        "counts": {
+          "1": 4,
+          "2": 3,
+          "3": 2,
+          "4": 11,
+          "5": 48,
+          "6": 62,
+          "7": 101,
+          "8": 213,
+          "9": 553,
+          "10": 167
+        },
+        "total": 1164
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/impostor-professor-oak-73-1st-edition",
+        "as_of": "2026-11-27",
+        "href_title": "1st Edition",
+        "counts": {
+          "10": 9,
+          "9": 44,
+          "8": 69,
+          "7": 33,
+          "6": 14,
+          "5": 10,
+          "4": 4,
+          "3": 0,
+          "2": 0,
+          "1": 0
+        },
+        "total": 183,
+        "excluded_grade_0": 2,
+        "excluded_perfect": 0,
+        "unexplained_gap": 0,
+        "rarealert_reported_total": 185,
+        "rarealert_psa_10": 167
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "1st Edition：PSA 來自 TCGBerg 2026-11-29（Impostor Professor Oak #73 (1st Edition)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/imposter-professor-oak-1st-edition-73 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（1st Edition，https://rarealert.io/intelligence/pokemon/sets/base-set/impostor-professor-oak-73-1st-edition）。卡頁 PSA 10＝167。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 2 張未計入（本表只到 1–10）。"
+      }
+    },
+    {
+      "card_id": "imposter-professor-oak",
+      "name": "Imposter Professor Oak",
+      "number_base": 73,
+      "print": "shadowless",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set/imposter-professor-oak-shadowless-73"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Impostor Professor Oak #73 (Shadowless)",
+        "counts": {
+          "1": 1,
+          "2": 1,
+          "3": 2,
+          "4": 13,
+          "5": 18,
+          "6": 32,
+          "7": 53,
+          "8": 77,
+          "9": 143,
+          "10": 88
+        },
+        "total": 428
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set/impostor-professor-oak-73-shadowless",
+        "as_of": "2026-11-27",
+        "href_title": "Shadowless",
+        "counts": {
+          "10": 12,
+          "9": 24,
+          "8": 37,
+          "7": 25,
+          "6": 7,
+          "5": 5,
+          "4": 1,
+          "3": 0,
+          "2": 0,
+          "1": 0
+        },
+        "total": 111,
+        "excluded_grade_0": 1,
+        "excluded_perfect": 0,
+        "unexplained_gap": 0,
+        "rarealert_reported_total": 112,
+        "rarealert_psa_10": 88
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Shadowless：PSA 來自 TCGBerg 2026-11-29（Impostor Professor Oak #73 (Shadowless)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set/imposter-professor-oak-shadowless-73 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（Shadowless，https://rarealert.io/intelligence/pokemon/sets/base-set/impostor-professor-oak-73-shadowless）。卡頁 PSA 10＝88。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 1 張未計入（本表只到 1–10）。"
+      }
+    },
+    {
+      "card_id": "professor-oak",
+      "name": "Professor Oak",
+      "number_base": 88,
+      "print": "shadowless",
+      "lock": false,
+      "note_only": true,
+      "applies_to_slugs": [
+        "pokemon-base-set/professor-oak-shadowless-88"
+      ],
+      "psa": {
+        "action": "keep"
+      },
+      "cgc": {
+        "action": "keep"
+      },
+      "prices": {
+        "action": "keep"
+      },
+      "census": {
+        "tag": "需核對",
+        "note": "Shadowless：數字仍是 PriceCharting 2026-12-01，沒有改。對 TCGBerg 2026-11-29 Professor Oak #88 Shadowless 605／PSA 10＝156，這欄是 404／87，同一數量級但 PSA 10 差距大於一般延遲，變體或是否整頁尚未核實。"
+      }
+    },
+    {
+      "card_id": "grass-energy",
+      "name": "Grass Energy",
+      "number_base": 99,
+      "print": "base2",
+      "lock": true,
+      "note_only": false,
+      "applies_to_slugs": [
+        "pokemon-base-set-2/grass-energy-127"
+      ],
+      "psa": {
+        "action": "replace",
+        "source_name": "TCGBerg pop report",
+        "source_url": "https://www.tcgberg.com/sets/base-set-2/pop-report",
+        "as_of": "2026-11-29",
+        "label": "Grass Energy #127 (Normal)",
+        "counts": {
+          "1": 0,
+          "2": 0,
+          "3": 1,
+          "4": 0,
+          "5": 3,
+          "6": 9,
+          "7": 10,
+          "8": 30,
+          "9": 61,
+          "10": 29
+        },
+        "total": 143
+      },
+      "cgc": {
+        "action": "replace",
+        "source_name": "RareAlert",
+        "source_url": "https://rarealert.io/intelligence/pokemon/sets/base-set-2/grass-energy-127",
+        "as_of": "2026-11-27",
+        "href_title": "",
+        "counts": {
+          "10": 92,
+          "9": 162,
+          "8": 100,
+          "7": 35,
+          "6": 20,
+          "5": 8,
+          "4": 4,
+          "3": 1,
+          "2": 2,
+          "1": 0
+        },
+        "total": 424,
+        "excluded_grade_0": 2,
+        "excluded_perfect": 0,
+        "unexplained_gap": 0,
+        "rarealert_reported_total": 426,
+        "rarealert_psa_10": 29
+      },
+      "prices": {
+        "action": "omit",
+        "note": "PriceCharting prices on the rejected slug are not main-print prices."
+      },
+      "census": {
+        "tag": "TCGBerg＋RareAlert",
+        "note": "Base Set 2：PSA 來自 TCGBerg 2026-11-29（Grass Energy #127 (Normal)）。半級已併入較低整數級（8.5→8、7.5→7、6.5→6），與本站顯示規則相同。這不是 PSA 官方人口報告（官方全級表要 Collectors 登入，這裡沒有）。PriceCharting slug pokemon-base-set-2/grass-energy-127 不是這個印刷的主人口頁，該頁的 PSA、CGC 與指示價都不當這欄的人口。CGC 用 RareAlert 2026-11-27（未標變體，https://rarealert.io/intelligence/pokemon/sets/base-set-2/grass-energy-127）。卡頁 PSA 10＝29。與 TCGBerg PSA 10 相同，才當成同一印刷。半級併入較低整數級；Pristine 10 併入 10；不含 BGS。CGC 0 級 2 張未計入（本表只到 1–10）。"
+      }
+    }
+  ]
+}

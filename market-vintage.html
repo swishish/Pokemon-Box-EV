@@ -1075,6 +1075,14 @@
   }
   .print-head { text-align: center; }
   .print-head a { color: inherit; font-weight: 800; }
+  .print-src {
+    display: block;
+    margin-top: 2px;
+    font-size: .58rem;
+    font-weight: 750;
+    line-height: 1.25;
+    color: var(--muted);
+  }
   .print-raw a { font-weight: 700; color: var(--muted); text-decoration: underline; text-underline-offset: 2px; }
   .grade-col { width: 3.4rem; font-weight: 800; }
   tr.is-gem td { background: #fff8d6; font-weight: 750; }
@@ -1412,7 +1420,7 @@
   <section class="card">
     <div class="kicker">人口 · Base Set POP</div>
     <h2 class="hero-title">Base Set POP 比較</h2>
-    <p class="tiny" id="popheroPitch">比較同一張英文 Base Set 卡在 <b>1st Edition</b>、<b>Shadowless</b>、<b>Unlimited</b>、<b>Base Set 2</b> 的評級 POP。預設各欄 <b>pop</b>／<b>%</b> 為該印刷版的 <b>PSA＋CGC</b> 合計（來源無 CGC 則僅計 PSA）。開啟「分開 PSA 與 CGC」後分列兩家公司。</p>
+    <p class="tiny" id="popheroPitch">比較同一張英文 Base Set 卡在 <b>1st Edition</b>、<b>Shadowless</b>、<b>Unlimited</b>、<b>Base Set 2</b> 的評級 POP。預設各欄 <b>pop</b>／<b>%</b> 為該印刷版的 <b>PSA＋CGC</b> 合計（沒有 CGC 則只計 PSA，留空不是 0）。欄頭標了來源的，是 TCGBerg、官方 CGC 或 RareAlert，不是 PriceCharting 短頁。開啟「分開 PSA 與 CGC」後分列兩家公司。</p>
     <div class="field">
       <label class="head" for="popcardFilter">搜尋卡片</label>
       <input type="search" id="popcardFilter" placeholder="卡名或編號，例如 Pikachu、#58" autocomplete="off" />
@@ -1462,14 +1470,15 @@
       <li><b>下拉</b>列出英文 Base Set #1–102，標籤以編號開頭（例如 <b>#1 Alakazam</b>）。可用搜尋框篩選。選卡後才載入該張圖。</li>
       <li><b>手機表</b>同一張表並列 <b>1st Edition</b>、<b>Shadowless</b> 與 <b>Unlimited</b>。桌面另列 Base Set 2（無對應則為「—」）。</li>
       <li><b>編號對照</b>：Base Set 2 重編部分卡號（例如 Venusaur Base #15 → Base Set 2 #18）。Machamp #8 無 Unlimited／Base Set 2 頁（1st／Shadowless 有則照列）。變體（error、Red Cheeks 等）不列入。</li>
-      <li><b>來源厚薄不一</b>：部分 Unlimited 頁在 PriceCharting 上 POP 極少，本站照實顯示、不補數。請以各欄連到的 POP 頁為準。</li>
-      <li><b>PriceCharting 指示價</b>：同一印刷版的公開 game 頁欄位，不是 POP 表、也不是即時成交。對照：Ungraded（used）＝raw；Grade 7（complete）；Grade 8（new）；Grade 9（graded）；PSA 10（manual_only）。缺欄顯示「—」，不臆造。畫面以港元顯示（USD × 7.80，與開盒 EV／Chase 同一固定匯率）。</li>
-      <li><b>來源</b>：公開 <a href="https://www.pricecharting.com/" target="_blank" rel="noopener">PriceCharting</a> POP 頁（PSA、CGC；對方約每月更新）與同一 slug 的 game 頁指示價。本站以 GitHub Actions 每週抓取並寫入靜態 JSON。解析失敗會讓週更作業失敗，<b>不會</b>填入臆造 POP；指示價缺漏則保留上次或留空。</li>
+      <li><b>校正欄</b>：PriceCharting 上不少 Unlimited slug（以及 Machamp 1st、Ninetales Shadowless、Imposter Professor Oak 1st／Shadowless、Grass Energy Base Set 2）指到 1999-2000、變體或空白頁。那些短頁不再當成人口。PSA 改用 <a href="https://www.tcgberg.com/sets/base-set/pop-report" target="_blank" rel="noopener">TCGBerg</a> 2026-11-29（半級併入較低整數級；<b>不是</b> PSA 官方人口報告）。CGC 只在有日期的來源時才填：妙蛙花 Unlimited 用官方 CGC 報告 2026-12-01；其餘對得上同一印刷的用 RareAlert 2026-11-27。對不上的 CGC 留空，顯示「—」，不當成 0。欄頭標來源。Pikachu 1st、Pikachu Shadowless、Professor Oak Shadowless 標「需核對」，數字沒改。</li>
+      <li><b>週更不會蓋掉校正</b>：<code>data/base-psa-pop/overrides.json</code> 在每次 PriceCharting 抓取之後重新套上。要改回 PriceCharting，得先確認 slug 真的是該印刷的主頁，再刪掉該筆 override。</li>
+      <li><b>PriceCharting 指示價</b>：只留在已確認是該印刷的欄（含 Charizard／Magneton／Raichu／Zapdos Unlimited 的 PSA 頁）。被校正的欄不顯示那條 slug 的變體價。對照：Ungraded（used）＝raw；Grade 7（complete）；Grade 8（new）；Grade 9（graded）；PSA 10（manual_only）。缺欄顯示「—」，不臆造。畫面以港元顯示（USD × 7.80）。</li>
+      <li><b>其餘欄</b>仍是公開 <a href="https://www.pricecharting.com/" target="_blank" rel="noopener">PriceCharting</a> POP（PSA、CGC；不含 Beckett）。週更解析失敗就不會寫入，<b>不會</b>填入臆造 POP。</li>
     </ul>
   </section>
 
   <div class="disclaimer" id="popdisclaimer">
-    <p><b>資料來源：</b>PriceCharting 公開 POP 報告。這頁是 GitHub Pages 靜態 JSON，瀏覽器不會替你送評或下單。數字可能延遲或不準；<b>不是</b>投資建議。</p>
+    <p><b>資料來源：</b>未校正欄是 PriceCharting 公開 POP（快照 2026-12-01）。校正欄的 PSA 是 TCGBerg 2026-11-29（不是 PSA 官方全表）；CGC 是官方報告 2026-12-01（只限妙蛙花 Unlimited）或 RareAlert 2026-11-27。這頁是 GitHub Pages 靜態 JSON。數字可能延遲或不準；<b>不是</b>投資建議。</p>
     <p>Pokémon 與相關名稱為其權利人商標。本頁為獨立粉絲工具，與 Nintendo／The Pokémon Company／PriceCharting／PSA／CGC 無關。</p>
   </div>
 
@@ -1843,6 +1852,8 @@
     if (pc) pc.hidden = state.view !== 'pc';
     if (pop) pop.hidden = state.view !== 'pop';
     if (tabs) tabs.hidden = state.view === 'pc' || state.view === 'pop';
+    const indexFresh = $('dataFreshness');
+    if (indexFresh) indexFresh.hidden = state.view === 'pop';
     const vintageMethod = $('vintageMethod');
     if (vintageMethod) vintageMethod.hidden = state.view === 'pop';
     document.querySelectorAll('#viewSwitch .view-btn').forEach((btn) => {
@@ -2981,11 +2992,11 @@
 </script>
 <!-- Cloudflare Web Analytics -->
 <script src="./js/jp-psa10-ui.js?v=1.33.0"></script>
-<script src="./data/base-psa-pop/latest.js?v=1.33.0"></script>
+<script src="./data/base-psa-pop/latest.js?v=1.34.1"></script>
 <script>
 
 (async function () {
-  const VERSION = '1.33.0';
+  const VERSION = '1.34.1';
   const FX_USD_HKD = 7.80;
   const PRINTS = [
     { id: '1st', label: '1st Edition' },
@@ -3070,20 +3081,19 @@
     }
     const el = $('dataFreshness');
     const asOfDate = parseAsOfDate(DATA.asOfDate);
-    const src = (DATA.source && DATA.source.name) ? DATA.source.name : 'PriceCharting';
     if (!asOfDate) {
       el.className = 'data-freshness stale';
-      el.textContent = '數字可能過期（資料日期無法確認）— 引用前請核對 PriceCharting 現況';
+      el.textContent = '數字可能過期（資料日期無法確認）— 引用前請核對欄頭標的來源';
       return;
     }
     const age = ageDays(asOfDate, new Date());
     const ymd = ymdLocal(asOfDate);
     if (age > (DATA.staleDays || 14)) {
       el.className = 'data-freshness stale';
-      el.textContent = '數字可能過期（POP 快照：' + ymd + ' · 已過 ' + age + ' 日）— 引用前請核對現況';
+      el.textContent = '數字可能過期（POP 快照：' + ymd + ' · 已過 ' + age + ' 日）— 未校正欄是 PriceCharting；校正欄見表註';
     } else {
       el.className = 'data-freshness';
-      el.textContent = src + ' 快照 ' + ymd + ' · 週更 JSON · 預設 PSA＋CGC 合計 POP';
+      el.textContent = 'POP 快照 ' + ymd + ' · 未校正欄來自 PriceCharting · 校正欄見表註（TCGBerg／官方 CGC／RareAlert）';
     }
   }
 
@@ -3100,23 +3110,40 @@
     return (isNarrow() ? PRINT_LABEL_SHORT[p.id] : p.label) || p.label;
   }
   function combinePrint(rec) {
-    const psa = (rec && rec.graders && rec.graders.psa) || null;
-    const cgc = (rec && rec.graders && rec.graders.cgc) || null;
-    const parts = [psa, cgc].filter((g) => g && g.available);
+    const psaG = (rec && rec.graders && rec.graders.psa) || null;
+    const cgcG = (rec && rec.graders && rec.graders.cgc) || null;
+    const parts = [psaG, cgcG].filter((g) => g && g.available).map((g) => ({
+      counts: bucketLower(g.counts || {}),
+      total: g.total
+    }));
     if (!parts.length) {
       return { available: false, counts: {}, total: null, pop_url: rec && rec.pop_url };
     }
+    if (parts.length === 1) {
+      return { available: true, counts: parts[0].counts, total: parts[0].total, pop_url: rec && rec.pop_url };
+    }
     const counts = {};
-    let total = 0;
-    parts.forEach((g) => {
-      Object.keys(g.counts || {}).forEach((key) => {
-        const n = Number(g.counts[key]);
-        if (!Number.isFinite(n) || n < 0) return;
-        counts[key] = (counts[key] || 0) + n;
-      });
-      total += Number(g.total || 0);
+    const seen = {};
+    parts.forEach((part) => {
+      Object.keys(part.counts).forEach((key) => { seen[key] = true; });
     });
-    return { available: true, counts: counts, total: total, pop_url: rec && rec.pop_url };
+    Object.keys(seen).forEach((key) => {
+      if (parts.every((part) => Object.prototype.hasOwnProperty.call(part.counts, key))) {
+        counts[key] = parts.reduce((sum, part) => sum + Number(part.counts[key] || 0), 0);
+      }
+    });
+    let total = 0;
+    let haveTotal = true;
+    parts.forEach((part) => {
+      if (part.total == null || part.total === '') haveTotal = false;
+      else total += Number(part.total);
+    });
+    return {
+      available: true,
+      counts: counts,
+      total: haveTotal ? total : null,
+      pop_url: rec && rec.pop_url
+    };
   }
   function gradeKeys() {
     return WHOLE.map(String);
@@ -3126,16 +3153,18 @@
   }
   function bucketLower(counts) {
     const out = {};
-    WHOLE.forEach((g) => { out[String(g)] = 0; });
     Object.keys(counts || {}).forEach((key) => {
       const num = Number(key);
       const n = Number(counts[key]);
       if (!Number.isFinite(num) || !Number.isFinite(n) || n < 0) return;
-      if (num > 10) out['10'] += n;
-      else if (WHOLE.indexOf(num) >= 0) out[String(num)] += n;
+      let dest = null;
+      if (num > 10) dest = '10';
+      else if (WHOLE.indexOf(num) >= 0) dest = String(num);
       else if (Math.abs(num * 2 - Math.round(num * 2)) < 1e-9 && num !== Math.floor(num)) {
-        out[String(Math.floor(num))] += n;
+        dest = String(Math.floor(num));
       }
+      if (!dest) return;
+      out[dest] = (out[dest] || 0) + n;
     });
     return out;
   }
@@ -3247,23 +3276,26 @@
       return { count: '—', pct: '—', pctCls: 'col-pct' };
     }
     if (isTotal) {
+      if (grader.total == null) return { count: '—', pct: '—', pctCls: 'col-pct' };
       return { count: fmtInt(grader.total), pct: '100.0%', pctCls: 'col-pct' };
     }
     const counts = displayCounts(grader);
     const keys = gradeKeys();
     const total = grader.total;
-    const count = Object.prototype.hasOwnProperty.call(counts, grade) ? counts[grade] : null;
-    if (count == null) {
+    if (!Object.prototype.hasOwnProperty.call(counts, grade)) {
       return { count: '—', pct: '—', pctCls: 'col-pct' };
     }
+    const count = counts[grade];
     let pct;
     if (state.cum) {
       let acc = 0;
+      let gap = false;
       for (let i = 0; i < keys.length; i++) {
-        acc += Number(counts[keys[i]] || 0);
+        if (!Object.prototype.hasOwnProperty.call(counts, keys[i])) gap = true;
+        else acc += Number(counts[keys[i]] || 0);
         if (keys[i] === grade) break;
       }
-      pct = (total > 0) ? acc / total : null;
+      pct = (!gap && total > 0) ? acc / total : null;
     } else {
       pct = (total > 0) ? count / total : null;
     }
@@ -3332,9 +3364,13 @@
     if (state.cum) parts.push('百分比為「此級或以上」累積佔比。');
     else parts.push('百分比為該列數量 ÷ 該欄總量。');
     parts.push('半級已併入較低整數級。');
-    parts.push('7／8／9／PSA10 旁為 PriceCharting 指示價（港元，USD×7.80）；表頭 raw 為 Ungraded。');
-    const srcDate = DATA.asOfDate ? ('快照 ' + DATA.asOfDate) : '快照日期未標';
+    parts.push('7／8／9／PSA10 旁為 PriceCharting 指示價（港元，USD×7.80）；沒有核到主印刷的欄不顯示變體價。');
+    const srcDate = DATA.asOfDate ? ('PriceCharting 快照 ' + DATA.asOfDate) : '快照日期未標';
     parts.push(srcDate + '。');
+    PRINTS.forEach((p) => {
+      const rec = (card.prints || {})[p.id];
+      if (rec && rec.census && rec.census.note) parts.push(rec.census.note);
+    });
     $('tableNote').textContent = parts.join(' ');
     $('tableTitle').textContent = optionLabel(card) + ' · POP table';
   }
@@ -3358,6 +3394,9 @@
       const href = rec.pop_url
         ? '<a href="' + escapeHtml(rec.pop_url) + '" target="_blank" rel="noopener" title="' + escapeHtml(p.label) + '">' + escapeHtml(label) + '</a>'
         : escapeHtml(label);
+      const tag = rec.census && rec.census.tag
+        ? '<span class="print-src" title="' + escapeHtml(rec.census.note || '') + '">' + escapeHtml(rec.census.tag) + '</span>'
+        : '';
       const rawUsd = printPriceUsd(rec, 'raw');
       const gameHref = rec.game_url || (rec.slug ? ('https://www.pricecharting.com/game/' + rec.slug) : '');
       const rawBit = rawUsd != null
@@ -3365,7 +3404,7 @@
           ? '<a href="' + escapeHtml(gameHref) + '" target="_blank" rel="noopener" title="' + escapeHtml(fmtHkdFull(rawUsd)) + '">raw ' + escapeHtml(fmtHkdCompact(rawUsd)) + '</a>'
           : 'raw ' + escapeHtml(fmtHkdCompact(rawUsd))) + '</span>'
         : '';
-      head1 += '<th class="print-head print-split" colspan="' + (cols.length * colsPerCompany) + '">' + href + rawBit + '</th>';
+      head1 += '<th class="print-head print-split" colspan="' + (cols.length * colsPerCompany) + '">' + href + tag + rawBit + '</th>';
     });
     let extraHeads = '';
     if (state.split) {

@@ -4,6 +4,13 @@
 Uses public console JSON only. Writes slugs that already exist as products.
 Does not invent names, numbers, or pop counts. Variants (error / Red Cheeks /
 Ghost Stamp / sealed) are excluded. Base Set 2 is matched by card name.
+
+The Unlimited picker keeps the first unbracketed product whose name/URI lacks
+1st and shadowless. On PriceCharting that URI is often the 1999-2000 copyright
+page, a tiny unlabeled page, or an empty page, not main Unlimited. Do not treat
+a rebuilt slug as the census. data/base-psa-pop/overrides.json wins for the
+prints it locks, and a slug should change only after its pop page is verified
+as the main print. This script does not write population counts.
 """
 from __future__ import annotations
 

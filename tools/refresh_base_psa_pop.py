@@ -2,9 +2,15 @@
 """Refresh English Base Set PSA / CGC population snapshots.
 
 Reads data/base-psa-pop/catalog.json (PriceCharting pop/item slugs) and writes
-data/base-psa-pop/latest.json + latest.js for market-base-psa-pop.html.
+data/base-psa-pop/latest.json + latest.js for the 人口 view on
+market-vintage.html. market-base-psa-pop.html only redirects there.
 
 Public PriceCharting HTML only. No API key. No invented pops or prices.
+After a scrape, data/base-psa-pop/overrides.json is applied again. Locked
+entries replace stub or wrong-join columns (TCGBerg PSA, official CGC or
+RareAlert CGC) and drop prices from a rejected slug. A later scrape of the
+same slug cannot put those stub numbers back. Delete an override entry only
+after a verified main-print PriceCharting page is the catalog slug.
 
   python3 tools/refresh_base_psa_pop.py --self-test
   python3 tools/refresh_base_psa_pop.py --root .
@@ -377,6 +383,139 @@ def empty_grader() -> dict:
     return {"available": False, "counts": {}, "total": None, "resolution": None}
 
 
+def overrides_path(root: Path) -> Path:
+    return root / "data" / "base-psa-pop" / "overrides.json"
+
+
+def load_overrides(root: Path) -> dict:
+    path = overrides_path(root)
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError) as err:
+        raise ParseError(f"cannot read census overrides {path}: {err}") from err
+    entries = data.get("entries")
+    if not isinstance(entries, list) or not entries:
+        raise ParseError(f"{path} has no entries")
+    seen: set[tuple[str, str]] = set()
+    for entry in entries:
+        key = (entry.get("card_id"), entry.get("print"))
+        if not key[0] or key[1] not in PRINT_IDS:
+            raise ParseError(f"override missing card_id/print: {entry!r}")
+        if key in seen:
+            raise ParseError(f"duplicate override {key}")
+        seen.add(key)
+    return data
+
+
+def _grade_counts_ok(counts: dict, total: int, *, allow_short: bool) -> None:
+    if not isinstance(counts, dict) or not counts:
+        raise ParseError("override counts are empty")
+    summed = 0
+    for raw, val in counts.items():
+        if str(raw) not in {str(g) for g in WHOLE_GRADES}:
+            raise ParseError(f"override grade {raw} is not a whole grade 1–10")
+        n = int(val)
+        if n < 0:
+            raise ParseError(f"override grade {raw} is negative")
+        summed += n
+    if allow_short:
+        if summed > int(total):
+            raise ParseError(f"itemized {summed} exceeds total {total}")
+        return
+    if summed != int(total):
+        raise ParseError(f"override sum {summed} != total {total}")
+
+
+def _grader_replaced(counts: dict, total: int) -> dict:
+    return {
+        "available": True,
+        "counts": {str(k): int(v) for k, v in counts.items()},
+        "total": int(total),
+        "resolution": "whole",
+    }
+
+
+def apply_census_entry(rec: dict, entry: dict) -> None:
+    """Replace stub census fields. Does not invent counts; the entry must already hold them."""
+    if entry.get("note_only"):
+        rec["census"] = dict(entry.get("census") or {})
+        return
+    psa = entry.get("psa") or {}
+    cgc = entry.get("cgc") or {}
+    prices = entry.get("prices") or {}
+    graders = rec.setdefault("graders", {})
+    if psa.get("action") == "replace":
+        _grade_counts_ok(psa["counts"], int(psa["total"]), allow_short=False)
+        graders["psa"] = _grader_replaced(psa["counts"], int(psa["total"]))
+        if psa.get("source_url"):
+            rec["pop_url"] = psa["source_url"]
+        rec["half_grades_bucketed_by_source"] = False
+        rec["grades_reported"] = [str(g) for g in WHOLE_GRADES if str(g) in psa["counts"]]
+    elif psa.get("action") != "keep":
+        raise ParseError(f"bad psa action on {entry.get('card_id')}: {psa.get('action')}")
+    if cgc.get("action") == "replace":
+        _grade_counts_ok(
+            cgc["counts"],
+            int(cgc["total"]),
+            allow_short=bool(cgc.get("unitemized_below")),
+        )
+        graders["cgc"] = _grader_replaced(cgc["counts"], int(cgc["total"]))
+    elif cgc.get("action") == "withhold":
+        graders["cgc"] = {
+            "available": False,
+            "counts": {},
+            "total": None,
+            "resolution": None,
+            "withheld": True,
+        }
+    elif cgc.get("action") != "keep":
+        raise ParseError(f"bad cgc action on {entry.get('card_id')}: {cgc.get('action')}")
+    if prices.get("action") == "omit":
+        rec.pop("pc_prices", None)
+        rec["game_url"] = None
+    elif prices.get("action") != "keep":
+        raise ParseError(f"bad prices action on {entry.get('card_id')}: {prices.get('action')}")
+    rec["census"] = dict(entry.get("census") or {})
+    rec["census_lock"] = bool(entry.get("lock"))
+
+
+def apply_census_overrides(prints_by_card: dict[str, dict], overrides: dict) -> int:
+    index = {(e["card_id"], e["print"]): e for e in overrides["entries"]}
+    applied = 0
+    for cid, prints in prints_by_card.items():
+        for pid, rec in (prints or {}).items():
+            entry = index.get((cid, pid))
+            if not entry or not isinstance(rec, dict):
+                continue
+            apply_census_entry(rec, entry)
+            applied += 1
+    return applied
+
+
+def require_locked_prints(prints_by_card: dict[str, dict], overrides: dict, wanted: tuple[str, ...] | None) -> None:
+    missing = []
+    for entry in overrides["entries"]:
+        if not entry.get("lock"):
+            continue
+        pid = entry["print"]
+        if wanted and pid not in wanted:
+            continue
+        if pid not in (prints_by_card.get(entry["card_id"]) or {}):
+            missing.append(f"{entry['card_id']}/{pid}")
+    if missing:
+        raise SystemExit(
+            "locked census override missing after scrape (no write): " + ", ".join(missing)
+        )
+
+
+CENSUS_SOURCE_NOTE = (
+    "data/base-psa-pop/overrides.json is applied after every PriceCharting scrape "
+    "and after --prices-only. Locked columns keep their TCGBerg / official CGC / "
+    "RareAlert figures and do not take prices from a rejected slug. Remove an entry "
+    "only after a verified main-print PriceCharting page is the catalog slug."
+)
+
+
 def attach_print(card: dict, print_id: str, slug: str, parsed: dict, html: str) -> dict:
     title = ""
     hm = re.search(r"<h1[^>]*>(.*?)</h1>", html, re.I | re.S)
@@ -544,8 +683,10 @@ def build_payload(catalog: dict, fetched: dict[str, dict], *, names_zh: dict[str
             "prices": (
                 "Indicative USD from the PriceCharting game page (not the POP table). "
                 "used=raw, complete=Grade 7, new=Grade 8, graded=Grade 9, manual_only=PSA 10. "
-                "Missing cells omitted, never invented. UI converts USD→HKD ×7.80."
+                "Missing cells omitted, never invented. UI converts USD→HKD ×7.80. "
+                "Columns whose slug is a 1999-2000, variant, or empty page omit these prices."
             ),
+            "census_overrides": CENSUS_SOURCE_NOTE,
         },
         "prints": catalog.get("prints") or [],
         "graders": [
@@ -624,6 +765,10 @@ def refresh(
     if errors:
         raise SystemExit("PARSE/FETCH FAILED (no write, no invented pops):\n  " + "\n  ".join(errors))
 
+    overrides = load_overrides(root)
+    require_locked_prints(fetched, overrides, wanted)
+    apply_census_overrides(fetched, overrides)
+
     if not print_ids and (
         "charizard" not in fetched or not fetched["charizard"].get("unlimited")
     ):
@@ -661,11 +806,16 @@ def refresh_prices_only(
     payload = json.loads(path.read_text(encoding="utf-8"))
     previous = load_previous_prices(root)
     catalog = {c["id"]: c for c in load_catalog(root)["cards"]}
+    overrides = load_overrides(root)
+    override_index = {(e["card_id"], e["print"]): e for e in overrides["entries"]}
     updated = 0
     kept = 0
     for card in payload.get("cards") or []:
         spec = catalog.get(card["id"]) or {"id": card["id"], "prints": {}}
         for pid, rec in (card.get("prints") or {}).items():
+            entry = override_index.get((card["id"], pid))
+            if entry and (entry.get("prices") or {}).get("action") == "omit":
+                continue
             slug = rec.get("slug") or (spec.get("prints") or {}).get(pid)
             if not slug:
                 continue
@@ -680,12 +830,23 @@ def refresh_prices_only(
                 kept += 1
             if sleeper:
                 sleeper()
+    apply_census_overrides(
+        {card["id"]: card.get("prints") or {} for card in payload.get("cards") or []},
+        overrides,
+    )
+    names_zh = load_names_zh(root)
+    locked = {(e["card_id"], e["print"]) for e in overrides["entries"]}
+    for card in payload.get("cards") or []:
+        if any((card["id"], pid) in locked for pid in (card.get("prints") or {})):
+            card["option_label"] = option_label(card, names_zh)
     notes = payload.setdefault("source", {})
     notes["prices"] = (
         "Indicative USD from the PriceCharting game page (not the POP table). "
         "used=raw, complete=Grade 7, new=Grade 8, graded=Grade 9, manual_only=PSA 10. "
-        "Missing cells omitted, never invented. UI converts USD→HKD ×7.80."
+        "Missing cells omitted, never invented. UI converts USD→HKD ×7.80. "
+        "Columns whose slug is a 1999-2000, variant, or empty page omit these prices."
     )
+    notes["census_overrides"] = CENSUS_SOURCE_NOTE
     if not dry_run:
         write_outputs(root, payload)
     print(f"prices-only updated={updated} kept={kept} cards={len(payload.get('cards') or [])}")
@@ -827,7 +988,113 @@ def self_test() -> None:
     _assert(parse_pc_prices("") == {}, "blank")
     _assert(game_url("pokemon-base-set/charizard-4").endswith("/game/pokemon-base-set/charizard-4"), "game url")
 
+    overrides = load_overrides(ROOT_DEFAULT)
+    by_key = {(e["card_id"], e["print"]): e for e in overrides["entries"]}
+    _assert(len(by_key) == 73, len(by_key))
+    _assert(("alakazam", "1st") not in by_key, "OK columns are not overrides")
+    _assert(by_key[("pikachu", "1st")]["note_only"] is True, "Pikachu 1st is review-only")
+    _assert(by_key[("pikachu", "shadowless")]["psa"]["action"] == "keep", "Pikachu shadowless numbers stay")
+    _assert(by_key[("professor-oak", "shadowless")]["cgc"]["action"] == "keep", "Professor Oak shadowless stays")
+    ven = by_key[("venusaur", "unlimited")]
+    _assert(ven["psa"]["counts"]["10"] == 583, ven["psa"]["counts"])
+    _assert(ven["psa"]["counts"]["9"] == 5794, ven["psa"]["counts"])
+    _assert(ven["psa"]["total"] == 48302, ven["psa"]["total"])
+    _assert(sum(ven["psa"]["counts"].values()) == 48302, ven["psa"])
+    _assert(ven["cgc"]["counts"]["10"] == 166, ven["cgc"]["counts"])
+    _assert(ven["cgc"]["counts"]["9"] == 849, ven["cgc"])
+    _assert(ven["cgc"]["total"] == 8738, ven["cgc"])
+    _assert("5" not in ven["cgc"]["counts"], "Venusaur CGC below 6 stays blank")
+    _assert(sum(ven["cgc"]["counts"].values()) == 6652, ven["cgc"])
+    _assert(ven["prices"]["action"] == "omit", ven["prices"])
+    _assert(by_key[("pikachu", "unlimited")]["cgc"]["action"] == "withhold", "Pikachu Unlimited CGC has no matching print")
+    _assert(by_key[("pikachu", "unlimited")]["psa"]["counts"]["10"] == 3106, "main Pikachu Unlimited")
+    _assert(by_key[("machamp", "1st")]["psa"]["counts"]["10"] == 428, "main Machamp 1st")
+    _assert(by_key[("machamp", "1st")]["psa"]["total"] == 37726, "main Machamp 1st total")
+    _assert(by_key[("machamp", "shadowless")]["psa"]["counts"]["10"] == 19, "Machamp shadowless")
+    _assert(by_key[("charizard", "unlimited")]["psa"]["action"] == "keep", "Charizard PSA stays on PriceCharting")
+    _assert(by_key[("charizard", "unlimited")]["cgc"]["total"] > 1000, by_key[("charizard", "unlimited")]["cgc"])
+    for entry in overrides["entries"]:
+        if entry.get("note_only"):
+            continue
+        if entry["psa"]["action"] == "replace":
+            _grade_counts_ok(entry["psa"]["counts"], entry["psa"]["total"], allow_short=False)
+        if entry["cgc"]["action"] == "replace":
+            _grade_counts_ok(
+                entry["cgc"]["counts"],
+                entry["cgc"]["total"],
+                allow_short=bool(entry["cgc"].get("unitemized_below")),
+            )
+
+    stub = {
+        "id": "unlimited",
+        "slug": "pokemon-base-set/venusaur-15",
+        "pop_url": "https://www.pricecharting.com/pop/item/pokemon-base-set/venusaur-15",
+        "game_url": "https://www.pricecharting.com/game/pokemon-base-set/venusaur-15",
+        "pc_prices": {"raw": 73.0, "10": 3724.13},
+        "graders": {
+            "psa": {"available": True, "counts": {"10": 0, "8": 2}, "total": 4, "resolution": "whole"},
+            "cgc": {"available": True, "counts": {"10": 3, "8": 2}, "total": 8, "resolution": "whole"},
+        },
+    }
+    apply_census_entry(stub, ven)
+    _assert(stub["graders"]["psa"]["counts"]["10"] == 583, stub["graders"]["psa"])
+    _assert(stub["graders"]["psa"]["total"] == 48302, stub)
+    _assert(stub["graders"]["cgc"]["counts"]["10"] == 166, stub["graders"]["cgc"])
+    _assert(stub["graders"]["cgc"]["total"] == 8738, stub)
+    _assert("pc_prices" not in stub, stub)
+    _assert(stub["game_url"] is None, stub)
+    _assert("tcgberg.com" in stub["pop_url"], stub["pop_url"])
+    apply_census_entry(stub, ven)
+    _assert(stub["graders"]["psa"]["total"] == 48302, "apply is idempotent")
+
+    zard = {
+        "graders": {
+            "psa": {"available": True, "counts": {"10": 486, "9": 8455}, "total": 99246, "resolution": "whole"},
+            "cgc": {"available": True, "counts": {"10": 4}, "total": 9, "resolution": "whole"},
+        },
+        "pc_prices": {"raw": 353.12, "10": 32600.0},
+        "pop_url": "https://www.pricecharting.com/pop/item/pokemon-base-set/charizard-4",
+    }
+    apply_census_entry(zard, by_key[("charizard", "unlimited")])
+    _assert(zard["graders"]["psa"]["counts"]["10"] == 486, "Charizard PSA must stay")
+    _assert(zard["graders"]["psa"]["total"] == 99246, zard["graders"]["psa"])
+    _assert(zard["graders"]["cgc"]["total"] != 9, zard["graders"]["cgc"])
+    _assert(zard["pc_prices"]["10"] == 32600.0, "Charizard prices stay")
+    _assert("pricecharting.com" in zard["pop_url"], zard["pop_url"])
+
+    review = {
+        "graders": {
+            "psa": {"available": True, "counts": {"10": 549}, "total": 4065, "resolution": "whole"},
+            "cgc": {"available": True, "counts": {"10": 1}, "total": 689, "resolution": "whole"},
+        },
+        "pc_prices": {"raw": 1},
+    }
+    apply_census_entry(review, by_key[("pikachu", "1st")])
+    _assert(review["graders"]["psa"]["total"] == 4065, "needs-review numbers stay")
+    _assert(review["pc_prices"]["raw"] == 1, "needs-review prices stay")
+    _assert(review["census"]["tag"] == "需核對", review["census"])
+
     print("refresh_base_psa_pop self-test OK")
+
+
+def apply_saved_snapshot(root: Path) -> dict:
+    """Stamp overrides onto the current latest.json without refetching or bumping asOf."""
+    path = root / "data" / "base-psa-pop" / "latest.json"
+    payload = json.loads(path.read_text(encoding="utf-8"))
+    overrides = load_overrides(root)
+    names_zh = load_names_zh(root)
+    apply_census_overrides(
+        {card["id"]: card.get("prints") or {} for card in payload.get("cards") or []},
+        overrides,
+    )
+    locked = {(e["card_id"], e["print"]) for e in overrides["entries"]}
+    for card in payload.get("cards") or []:
+        if any((card["id"], pid) in locked for pid in (card.get("prints") or {})):
+            card["option_label"] = option_label(card, names_zh)
+    notes = payload.setdefault("source", {})
+    notes["census_overrides"] = CENSUS_SOURCE_NOTE
+    write_outputs(root, payload)
+    return payload
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -839,6 +1106,11 @@ def main(argv: list[str] | None = None) -> int:
         "--prices-only",
         action="store_true",
         help="Fetch PriceCharting game-page prices onto the existing latest.json; do not re-fetch POP",
+    )
+    ap.add_argument(
+        "--apply-overrides",
+        action="store_true",
+        help="Apply census overrides onto latest.json. Does not refetch and does not change asOf.",
     )
     ap.add_argument(
         "--from-html-dir",
@@ -853,6 +1125,10 @@ def main(argv: list[str] | None = None) -> int:
     args = ap.parse_args(argv)
     if args.self_test:
         self_test()
+        return 0
+    if args.apply_overrides:
+        payload = apply_saved_snapshot(Path(args.root))
+        print("applied overrides", "as_of", payload["asOf"], "cards", len(payload["cards"]))
         return 0
     print_ids = tuple(p.strip() for p in args.prints.split(",") if p.strip()) or None
     if args.prices_only:
