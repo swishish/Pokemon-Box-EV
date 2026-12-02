@@ -6,7 +6,7 @@
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
 <meta http-equiv="Pragma" content="no-cache" />
 <meta http-equiv="Expires" content="0" />
-<title>英文 Base · 1st / Shadowless / Unlimited / Base Set 2</title>
+<title>英文 Base v1.35.0 · 1st / Shadowless / Unlimited / Base Set 2</title>
 <meta name="description" content="Base Set 1st / Shadowless / Unlimited / Base Set 2 英文裸卡日線（TCGPlayer / TickerMint，2024-02-08＝1000）與卡冊，另有 PriceCharting 月線（2023-01-01＝1000）。靜態快照，非正式投資建議。" />
 <meta property="og:site_name" content="日盒開盒值不值？" />
 <meta property="og:title" content="英文 Base · 1st / Shadowless / Unlimited / Base Set 2" />
@@ -23,7 +23,7 @@
 <meta name="twitter:image" content="https://swishish.github.io/Pokemon-Box-EV/og.png" />
 <link rel="canonical" href="https://swishish.github.io/Pokemon-Box-EV/market-vintage.html" />
 <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-<link rel="stylesheet" href="./css/freshness-badge.css?v=1.33.0" />
+<link rel="stylesheet" href="./css/freshness-badge.css?v=1.35.0" />
 <style>
   :root {
     --bg: #faf6ef;
@@ -342,27 +342,19 @@
     color: var(--muted);
     min-width: 0;
   }
-  .range-form input[type="date"] {
+  .range-form input.iso-date {
     font: inherit;
     font-size: .72rem;
     font-weight: 700;
     border: var(--bw) solid var(--ink);
     border-radius: 8px;
-    padding: 4px 1.6rem 4px 6px;
+    padding: 4px 6px;
     background: var(--card);
     color: var(--ink);
     position: relative;
     width: 9.4rem;
     min-width: 0;
     max-width: 11.5rem;
-  }
-  .range-form input[type="date"]::-webkit-calendar-picker-indicator {
-    position: absolute;
-    right: 4px;
-    top: 0;
-    bottom: 0;
-    margin: auto;
-    cursor: pointer;
   }
   .kicker { font-size: .72rem; color: var(--muted); font-weight: 650; }
   .metrics {
@@ -1104,6 +1096,19 @@
   th.col-pct, td.col-pct { min-width: 3.2rem; padding-left: 6px; padding-right: 12px; }
   .print-split { border-left: 1px solid #d4c9b4; }
   .desk-table { display: block; }
+  #popPrintSwitch { margin: 0 0 8px; }
+  @media (max-width: 720px) {
+    #popdeskTableWrap table { width: 100%; max-width: 100%; }
+    #popdeskTableWrap .grade-col {
+      position: sticky;
+      left: 0;
+      z-index: 1;
+      background: var(--card);
+    }
+    #popdeskTableWrap tr.is-gem .grade-col { background: #fff8d6; }
+    #popdeskTableWrap tr.is-total .grade-col { background: var(--bg-2); }
+    #popdeskTableWrap th.col-pct, #popdeskTableWrap td.col-pct { min-width: 3.6rem; }
+  }
   .picked-row {
     display: flex;
     align-items: flex-start;
@@ -1164,15 +1169,15 @@
 .sister-link a { color: var(--ink); font-weight: 800; }
 
 </style>
-<link rel="stylesheet" href="./css/site-nav.css?v=1.34.0" />
+<link rel="stylesheet" href="./css/site-nav.css?v=1.35.0" />
 </head>
 <body>
 <header>
   <div class="header-inner">
     <div class="header-top">
-      <h1><a class="home-title" href="./index.html" title="返回首頁" aria-label="返回首頁 日盒開盒值不值？"><span class="poke-mark" aria-hidden="true"></span> 日盒開盒值不值？</a> <span class="pill">v1.33.0</span></h1>
+      <h1><a class="home-title" href="./index.html" title="返回首頁 日盒開盒值不值？" aria-label="英文 Base，返回首頁"><span class="poke-mark" aria-hidden="true"></span> 英文 Base</a> <span class="pill">v1.35.0</span></h1>
       <nav class="header-nav" data-site-nav aria-label="站內導覽"></nav>
-<script src="./js/site-nav.js?v=1.34.0"></script>
+<script src="./js/site-nav.js?v=1.35.0"></script>
     </div>
     <p>英文 Base · 日線（2024-02-08＝1000）· PC 月線 · 人口 · 靜態快照</p>
     <div class="fresh-badge" id="freshBadge" role="status" aria-live="polite">
@@ -1209,10 +1214,10 @@
         <button type="button" class="period-btn" data-period="YTD" disabled aria-selected="false">YTD</button>
         <button type="button" class="period-btn" data-period="ALL" disabled aria-selected="false" title="全部已有日期 All available dates">All</button>
       </div>
-      <form class="range-form" id="rangeForm">
-        <label>由 <input type="date" id="rangeFrom" name="from" /></label>
+      <form class="range-form" id="rangeForm" aria-label="圖表期間">
+        <label>圖表由 <input type="text" class="iso-date" inputmode="numeric" placeholder="YYYY-MM-DD" autocomplete="off" spellcheck="false" maxlength="10" id="rangeFrom" name="from" aria-label="圖表起始日 YYYY-MM-DD" /></label>
         <span class="range-end">
-          <label>至 <input type="date" id="rangeTo" name="to" /></label>
+          <label>至 <input type="text" class="iso-date" inputmode="numeric" placeholder="YYYY-MM-DD" autocomplete="off" spellcheck="false" maxlength="10" id="rangeTo" name="to" aria-label="圖表結束日 YYYY-MM-DD" /></label>
           <button type="submit" class="period-btn" id="rangeApply">自訂</button>
         </span>
       </form>
@@ -1228,9 +1233,10 @@
   </div>
 
   <div class="movers-period">
+    <p class="tiny">漲跌榜期間同上面圖表期間係兩組掣，唔會跟住圖表自動改。日期用 YYYY-MM-DD。</p>
     <div class="movers-period-row">
       <div class="movers-period-main">
-        <span class="kicker">期間 Period</span>
+        <span class="kicker">漲跌榜期間</span>
         <div class="period-picker" id="periodPicker" role="group" aria-label="Breadth and top gainers / losers period">
           <button type="button" class="period-btn" data-period="1D" aria-pressed="true">1D</button>
           <button type="button" class="period-btn" data-period="5D" aria-pressed="false">5D</button>
@@ -1239,10 +1245,10 @@
           <button type="button" class="period-btn" data-period="YTD" aria-pressed="false">YTD</button>
         </div>
       </div>
-      <form class="range-form" id="moversRangeForm">
-        <label>由 <input type="date" id="moversRangeFrom" name="movers-from" /></label>
+      <form class="range-form" id="moversRangeForm" aria-label="漲跌榜自訂期間">
+        <label>漲跌榜由 <input type="text" class="iso-date" inputmode="numeric" placeholder="YYYY-MM-DD" autocomplete="off" spellcheck="false" maxlength="10" id="moversRangeFrom" name="movers-from" aria-label="漲跌榜起始日 YYYY-MM-DD" /></label>
         <span class="range-end">
-          <label>至 <input type="date" id="moversRangeTo" name="movers-to" /></label>
+          <label>至 <input type="text" class="iso-date" inputmode="numeric" placeholder="YYYY-MM-DD" autocomplete="off" spellcheck="false" maxlength="10" id="moversRangeTo" name="movers-to" /></label>
           <button type="submit" class="period-btn" id="moversRangeApply">自訂</button>
         </span>
       </form>
@@ -1376,10 +1382,10 @@
           <button type="button" class="period-btn" data-pc-period="YTD">YTD</button>
           <button type="button" class="period-btn is-active" data-pc-period="ALL" aria-selected="true">All</button>
         </div>
-        <form class="range-form" id="pcRangeForm">
-          <label>由 <input type="date" id="pcFrom" name="from" /></label>
+        <form class="range-form" id="pcRangeForm" aria-label="PC 月線圖表期間">
+          <label>圖表由 <input type="text" class="iso-date" inputmode="numeric" placeholder="YYYY-MM-DD" autocomplete="off" spellcheck="false" maxlength="10" id="pcFrom" name="from" aria-label="圖表起始日 YYYY-MM-DD" /></label>
           <span class="range-end">
-            <label>至 <input type="date" id="pcTo" name="to" /></label>
+            <label>至 <input type="text" class="iso-date" inputmode="numeric" placeholder="YYYY-MM-DD" autocomplete="off" spellcheck="false" maxlength="10" id="pcTo" name="to" /></label>
             <button type="submit" class="period-btn">自訂</button>
           </span>
         </form>
@@ -1457,6 +1463,7 @@
       </label>
     </div>
     <p class="tiny" id="poptableNote" style="margin:0 0 8px"></p>
+    <div class="period-btns" id="popPrintSwitch" hidden aria-label="選擇印刷版"></div>
     <div class="table-wrap desk-table" id="popdeskTableWrap"></div>
   </section>
 
@@ -1468,7 +1475,7 @@
       <li><b>累積百分比</b>回答「此級或以上佔多少」：自 10 向 1 累加。</li>
       <li><b>半級</b>固定併入較低整數級，與 PriceCharting 公開說明一致（8.5 計入 8）。本頁不再提供半級分列。</li>
       <li><b>下拉</b>列出英文 Base Set #1–102，標籤以編號開頭（例如 <b>#1 Alakazam</b>）。可用搜尋框篩選。選卡後才載入該張圖。</li>
-      <li><b>手機表</b>同一張表並列 <b>1st Edition</b>、<b>Shadowless</b> 與 <b>Unlimited</b>。桌面另列 Base Set 2（無對應則為「—」）。</li>
+      <li><b>手機表</b>一次顯示一個印刷版（1st Edition、Shadowless、Unlimited、Base Set 2），欄頭用全名。桌面四欄並列（無對應則為「—」）。</li>
       <li><b>編號對照</b>：Base Set 2 重編部分卡號（例如 Venusaur Base #15 → Base Set 2 #18）。Machamp #8 無 Unlimited／Base Set 2 頁（1st／Shadowless 有則照列）。變體（error、Red Cheeks 等）不列入。</li>
       <li><b>校正欄</b>：PriceCharting 上不少 Unlimited slug（以及 Machamp 1st、Ninetales Shadowless、Imposter Professor Oak 1st／Shadowless、Grass Energy Base Set 2）指到 1999-2000、變體或空白頁。那些短頁不再當成人口。PSA 改用 <a href="https://www.tcgberg.com/sets/base-set/pop-report" target="_blank" rel="noopener">TCGBerg</a> 2026-11-29（半級併入較低整數級；<b>不是</b> PSA 官方人口報告）。CGC 只在有日期的來源時才填：妙蛙花 Unlimited 用官方 CGC 報告 2026-12-01；其餘對得上同一印刷的用 RareAlert 2026-11-27。對不上的 CGC 留空，顯示「—」，不當成 0。欄頭標來源。Pikachu 1st、Pikachu Shadowless、Professor Oak Shadowless 標「需核對」，數字沒改。</li>
       <li><b>週更不會蓋掉校正</b>：<code>data/base-psa-pop/overrides.json</code> 在每次 PriceCharting 抓取之後重新套上。要改回 PriceCharting，得先確認 slug 真的是該印刷的主頁，再刪掉該筆 override。</li>
@@ -1478,8 +1485,7 @@
   </section>
 
   <div class="disclaimer" id="popdisclaimer">
-    <p><b>資料來源：</b>未校正欄是 PriceCharting 公開 POP（快照 2026-12-01）。校正欄的 PSA 是 TCGBerg 2026-11-29（不是 PSA 官方全表）；CGC 是官方報告 2026-12-01（只限妙蛙花 Unlimited）或 RareAlert 2026-11-27。這頁是 GitHub Pages 靜態 JSON。數字可能延遲或不準；<b>不是</b>投資建議。</p>
-    <p>Pokémon 與相關名稱為其權利人商標。本頁為獨立粉絲工具，與 Nintendo／The Pokémon Company／PriceCharting／PSA／CGC 無關。</p>
+    <p>資料來源：未校正欄 PriceCharting；校正欄見方法（TCGBerg／官方 CGC／RareAlert）。靜態快照，非正式投資建議。</p>
   </div>
 
 </div>
@@ -1501,22 +1507,21 @@
   </div>
 
   <div class="disclaimer" id="disclaimer">
-    <p><b>資料來源：</b>TCGPlayer Market Price。每日現況經免費 <a href="https://tcgcsv.com" target="_blank" rel="noopener">TCGCSV</a> Pokemon dump（category 3）；多日歷史經免費 <a href="https://tickermint.cards/developers/pokemon" target="_blank" rel="noopener">TickerMint</a>（卡頁例如 <a href="https://tickermint.cards/card/106999" target="_blank" rel="noopener">tickermint.cards/card/106999</a>）。僅 <b>英文 Base Set 裸卡</b>。對照名單見姊妹站 <a href="https://swishish.github.io/Base-Set-Unlimited-Cheatsheet/">Base Unlimited cheatsheet</a>（本站另提供精簡價 <a href="./data/market-vintage/cheatsheet.json">cheatsheet.json</a>，Holo／Rare 有市價才有數字，不虛構）。<b>不是</b>投資建議。</p>
-    <p>數字為第三方市場估計，可能延遲或不準；1st Edition 成交偏薄，缺市價的卡當天不進指數。Pokémon 與相關名稱為其權利人商標。本頁為獨立粉絲工具，與 Nintendo／The Pokémon Company／TCGPlayer／S&amp;P Global 無關。</p>
+    <p>資料來源：TCGPlayer Market（每日 TCGCSV，歷史 TickerMint）；PC 月線是 PriceCharting used。靜態快照，非正式投資建議。</p>
   </div>
 </main>
-<footer>日盒 EV 小算盤 · Base vintage pulse · Snapshot 靜態資料 · 非正式投資建議 · 歷史價 <a href="https://tickermint.cards/developers/pokemon" target="_blank" rel="noopener">TickerMint</a> · <a href="./index.html">首頁</a> · <a href="./market-en.html">英文市況</a> · <a href="./market-jp-psa10-bench.html">日版 PSA10</a> · <a href="./chase-fit.html">Chase 公允值</a> · <a href="https://swishish.github.io/Base-Set-Unlimited-Cheatsheet/">Base Unlimited</a></footer>
+<footer>日盒 EV 小算盤 <b>v1.35.0</b> · Base vintage pulse · Snapshot 靜態資料 · 非正式投資建議 · Pokémon 與相關名稱為其權利人商標。本頁為獨立粉絲工具，與 Nintendo／The Pokémon Company／TCGPlayer／PriceCharting／PSA／CGC 無關。 · 歷史價 <a href="https://tickermint.cards/developers/pokemon" target="_blank" rel="noopener">TickerMint</a> · <a href="./index.html">首頁</a> · <a href="./market-en.html">英文市況</a> · <a href="./market-jp-psa10-bench.html">日版 PSA10</a> · <a href="./chase-fit.html">Chase 公允值</a> · <a href="https://swishish.github.io/Base-Set-Unlimited-Cheatsheet/">Base Unlimited</a></footer>
 
-<script src="./js/freshness-badge.js?v=1.33.0"></script>
-<script src="./js/spark-tip.js?v=1.33.0"></script>
-<script src="./js/movers-range.js?v=1.33.0"></script>
-<script src="./data/market-vintage/latest.js?v=1.33.0"></script>
-<script src="./data/market-vintage/history.js?v=1.33.0"></script>
-<script src="./data/market-vintage-pc/latest.js?v=1.33.0"></script>
-<script src="./data/market-vintage-pc/history.js?v=1.33.0"></script>
+<script src="./js/freshness-badge.js?v=1.35.0"></script>
+<script src="./js/spark-tip.js?v=1.35.0"></script>
+<script src="./js/movers-range.js?v=1.35.0"></script>
+<script src="./data/market-vintage/latest.js?v=1.35.0"></script>
+<script src="./data/market-vintage/history.js?v=1.35.0"></script>
+<script src="./data/market-vintage-pc/latest.js?v=1.35.0"></script>
+<script src="./data/market-vintage-pc/history.js?v=1.35.0"></script>
 <script>
 (async function () {
-  const VERSION = '1.33.0';
+  const VERSION = '1.35.0';
   const PERIODS = ['1D', '5D', '30D', '1Y', 'YTD'];
   const INDEX_PERIODS = ['1D', '5D', '30D', '1Y', 'YTD', 'ALL'];
   const LAG_PERIODS = ['30D', 'YTD'];
@@ -2339,7 +2344,13 @@
     const grid = $('binderGrid');
     if (!grid) return;
     const pockets = binderPockets(DATA_ONE);
-    if ($('binderCountPill')) $('binderCountPill').textContent = String(pockets.length);
+    const gapN = pockets.filter((c) => c.gap).length;
+    const listedShown = pockets.length - gapN;
+    if ($('binderCountPill')) {
+      $('binderCountPill').textContent = gapN
+        ? (listedShown + '＋' + gapN + ' 缺口')
+        : String(listedShown);
+    }
     const listed = DATA_ONE.listedCount || (DATA_ONE.basket || []).length;
     const priced = DATA_ONE.pricedToday || 0;
     if ($('binderNote')) {
@@ -2483,6 +2494,12 @@
       $('pcFrom').max = pts[pts.length - 1].date;
       $('pcTo').min = pts[0].date;
       $('pcTo').max = pts[pts.length - 1].date;
+      if (state.pcPeriod !== 'CUSTOM') {
+        const from = (ret && ret.from) || pts[0].date;
+        const to = (ret && ret.to) || pts[pts.length - 1].date;
+        if (from) $('pcFrom').value = from;
+        if (to) $('pcTo').value = to;
+      }
     }
     const spark = $('pcSpark');
     if (spark && typeof SparkTip !== 'undefined') {
@@ -2592,10 +2609,19 @@
       if (p === 'CUSTOM') return !!(state.customFrom && state.customTo && state.customFrom <= state.customTo);
       return state.overlay ? seriesHasIndexPeriod(p) : !!(RETURNS[p] && RETURNS[p].available);
     }
+    function paintChartDates(period, ret) {
+      if (period === 'CUSTOM') return;
+      const fromEl = $('rangeFrom');
+      const toEl = $('rangeTo');
+      if (!fromEl || !toEl || !ret || !ret.from || !ret.to) return;
+      fromEl.value = ret.from;
+      toEl.value = ret.to;
+    }
     function renderPeriod(period) {
       const chgEl = $('indexChg');
       const note = $('indexPeriodNote');
       const ret = returnFor(RETURNS, points, period);
+      paintChartDates(period, ret);
       document.querySelectorAll('.period-btns .period-btn').forEach((btn) => {
         const p = btn.getAttribute('data-period');
         const avail = periodAvailable(p);
@@ -2669,10 +2695,10 @@
       toEl.min = first;
       fromEl.max = last;
       toEl.max = last;
-      if (state.customFrom) fromEl.value = state.customFrom;
-      else if (!fromEl.value) fromEl.value = first;
-      if (state.customTo) toEl.value = state.customTo;
-      else if (!toEl.value) toEl.value = last;
+      if (state.period === 'CUSTOM') {
+        if (state.customFrom) fromEl.value = state.customFrom;
+        if (state.customTo) toEl.value = state.customTo;
+      }
     }
     const mFrom = $('moversRangeFrom');
     const mTo = $('moversRangeTo');
@@ -2991,12 +3017,12 @@
 })();
 </script>
 <!-- Cloudflare Web Analytics -->
-<script src="./js/jp-psa10-ui.js?v=1.33.0"></script>
-<script src="./data/base-psa-pop/latest.js?v=1.34.1"></script>
+<script src="./js/jp-psa10-ui.js?v=1.35.0"></script>
+<script src="./data/base-psa-pop/latest.js?v=1.35.0"></script>
 <script>
 
 (async function () {
-  const VERSION = '1.34.1';
+  const VERSION = '1.35.0';
   const FX_USD_HKD = 7.80;
   const PRINTS = [
     { id: '1st', label: '1st Edition' },
@@ -3049,7 +3075,8 @@
     card: params.get('card') || DATA.defaultCardId || 'charizard',
     cum: params.get('cum') === '1',
     split: params.get('split') === '1',
-    filter: ''
+    filter: '',
+    print: '1st'
   };
   let thumbArmed = false;
   let thumbsById = null;
@@ -3104,10 +3131,28 @@
     return narrowMq.matches;
   }
   function visiblePrints() {
-    return isNarrow() ? PRINTS.filter((p) => p.id !== 'base2') : PRINTS;
+    if (!isNarrow()) return PRINTS;
+    const id = state.print || '1st';
+    const one = PRINTS.filter((p) => p.id === id);
+    return one.length ? one : PRINTS.slice(0, 1);
   }
   function printLabel(p) {
-    return (isNarrow() ? PRINT_LABEL_SHORT[p.id] : p.label) || p.label;
+    return p.label;
+  }
+  function renderPrintSwitch() {
+    const host = document.getElementById('popPrintSwitch');
+    if (!host) return;
+    if (!isNarrow()) {
+      host.hidden = true;
+      host.innerHTML = '';
+      return;
+    }
+    host.hidden = false;
+    host.innerHTML = PRINTS.map((p) => {
+      const on = p.id === (state.print || '1st');
+      return '<button type="button" class="period-btn' + (on ? ' is-active' : '') + '" data-print="' +
+        p.id + '" aria-pressed="' + (on ? 'true' : 'false') + '">' + escapeHtml(p.label) + '</button>';
+    }).join('');
   }
   function combinePrint(rec) {
     const psaG = (rec && rec.graders && rec.graders.psa) || null;
@@ -3360,7 +3405,7 @@
     const parts = [];
     if (state.split) parts.push('各欄分列 PSA 與 CGC 的 pop／%。');
     else parts.push('各欄 pop 為該印刷版的 PSA＋CGC 合計。');
-    if (isNarrow()) parts.push('手機表並列 1st Edition、Shadowless 與 Unlimited。');
+    if (isNarrow()) parts.push('手機一次顯示一個印刷版，用全名。');
     if (state.cum) parts.push('百分比為「此級或以上」累積佔比。');
     else parts.push('百分比為該列數量 ÷ 該欄總量。');
     parts.push('半級已併入較低整數級。');
@@ -3460,6 +3505,7 @@
     renderMeta(card);
     tableNote(card);
     renderSelect();
+    renderPrintSwitch();
     renderDesk(card);
     showThumb(card);
     writeParams();
@@ -3481,6 +3527,15 @@
   });
   $('cumToggle').addEventListener('change', () => { state.cum = $('cumToggle').checked; render(); });
   $('splitToggle').addEventListener('change', () => { state.split = $('splitToggle').checked; render(); });
+  const printSwitch = $('PrintSwitch');
+  if (printSwitch) {
+    printSwitch.addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-print]');
+      if (!btn) return;
+      state.print = btn.getAttribute('data-print');
+      render();
+    });
+  }
   if (narrowMq.addEventListener) narrowMq.addEventListener('change', render);
   else if (narrowMq.addListener) narrowMq.addListener(render);
   render();

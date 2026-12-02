@@ -2,11 +2,20 @@
 <html lang="zh-Hant">
 <head>
 <meta charset="utf-8" />
+<script>
+(function () {
+  try {
+    var params = new URLSearchParams(location.search);
+    if (!params.has('set') && !params.has('denom')) return;
+    location.replace('./calc.html' + location.search + location.hash);
+  } catch (e) {}
+})();
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
 <meta http-equiv="Pragma" content="no-cache" />
 <meta http-equiv="Expires" content="0" />
-<title>日盒開盒值不值？ v1.33.6 · 首頁</title>
+<title>日盒開盒值不值？ v1.35.0 · 首頁</title>
 <meta name="description" content="五道門：開盒 EV、Chase 公允值、日版 PSA10、英文市況、英文 Base。靜態快照，非正式投資建議。" />
 <meta property="og:site_name" content="日盒開盒值不值？" />
 <meta property="og:title" content="日盒開盒值不值？ · 開盒 EV" />
@@ -23,7 +32,7 @@
 <meta name="twitter:image" content="https://swishish.github.io/Pokemon-Box-EV/og.png" />
 <link rel="canonical" href="https://swishish.github.io/Pokemon-Box-EV/" />
 <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-<link rel="stylesheet" href="./css/freshness-badge.css?v=1.33.6" />
+<link rel="stylesheet" href="./css/freshness-badge.css?v=1.35.0" />
 <style>
   :root {
     --bg: #faf6ef;
@@ -655,15 +664,15 @@
     .chip { font-size: .78rem; }
   }
 </style>
-<link rel="stylesheet" href="./css/site-nav.css?v=1.34.0" />
+<link rel="stylesheet" href="./css/site-nav.css?v=1.35.0" />
 </head>
 <body>
 <header>
   <div class="header-inner">
     <div class="header-top">
-      <h1><a class="home-title" href="./index.html" title="返回首頁" aria-label="返回首頁 日盒開盒值不值？"><span class="poke-mark" aria-hidden="true"></span> 日盒開盒值不值？</a> <span class="pill">v1.33.6</span></h1>
+      <h1><a class="home-title" href="./index.html" title="返回首頁" aria-label="返回首頁 日盒開盒值不值？"><span class="poke-mark" aria-hidden="true"></span> 日盒開盒值不值？</a> <span class="pill">v1.35.0</span></h1>
       <nav class="header-nav" data-site-nav aria-label="站內導覽"></nav>
-<script src="./js/site-nav.js?v=1.34.0"></script>
+<script src="./js/site-nav.js?v=1.35.0"></script>
     </div>
     <p><img class="mon mon-sm" src="./img/accents/eevee.svg" alt="" width="20" height="20" aria-hidden="true" />給朋友看的簡易日盒 EV 小算盤 · 無登入 · 非即時行情</p>
     <div class="fresh-badge" id="freshBadge" role="status" aria-live="polite">
@@ -760,7 +769,7 @@
             <div class="how-copy">
               <div class="how-kicker"><span class="step-n">2</span> 睇四件套／紅綠燈</div>
               <h3>主判斷用「100% Grade A（買入價）」</h3>
-              <p>頂欄一次過睇實付盒價、預期回收額、差額（回收−盒價）、預期回收比例。100% 先係打和；綠 ≥55% 係回收比例較高（娛樂開盒參考），唔係賺到 55%。黃 40–55% 普通、紅 &lt;40% 偏貴。有膜／無膜只改分母，唔改抽出率。Grade A（打折）同 PSA／CGC 收在「其他假设方法」。</p>
+              <p>頂欄一次過睇實付盒價、預期回收額、差額（回收−盒價）、預期回收比例。100% 先係打和；綠 ≥55% 係回收比例較高（娛樂開盒參考），唔係賺到 55%。黃 40–55% 普通、紅 &lt;40% 偏貴。有膜／無膜只改分母，唔改抽出率。Grade A（打折）同 PSA／CGC 收在「其他假設方法」。</p>
             </div>
             <figure class="how-fig">
               <svg viewBox="0 0 320 160" role="img" aria-label="sticky 四件套示意：實付盒價、預期回收額、差額、回收比例">
@@ -880,16 +889,16 @@
   </section>
 
   <section class="card-note" aria-label="注意">
-    <p class="note">模型估計 ≠ 保證可以換成現金，亦<b>非正式投資建議</b>。市價會變。資料係靜態 snapshot，分享時請連同頂欄快照日期。首頁唔會自動跳去算盤。</p>
+    <p class="note">模型估計 ≠ 保證可以換成現金，亦<b>非正式投資建議</b>。市價會變。資料係靜態 snapshot，分享時請連同頂欄快照日期。沒有 <code>?set=</code> 時，首頁唔會自動跳去算盤；帶系列參數的連結會開計算頁。</p>
   </section>
 </main>
 
 <footer>
   <img class="mon" src="./img/accents/sobble.svg" alt="" width="36" height="36" title="Sobble" aria-hidden="true" />
-  <span>日盒 EV 小算盤 <b>v1.33.6</b> · Snapshot 靜態資料 · <a href="./calc.html">開盒 EV</a> · <a href="./chase-fit.html">Chase 公允值</a> · <a href="./market-en.html">英文市況</a> · <a href="./market-vintage.html">英文 Base</a> · <a href="./market-jp-psa10-bench.html">日版 PSA10</a></span>
+  <span>日盒 EV 小算盤 <b>v1.35.0</b> · Snapshot 靜態資料 · <a href="./calc.html">開盒 EV</a> · <a href="./chase-fit.html">Chase 公允值</a> · <a href="./market-en.html">英文市況</a> · <a href="./market-vintage.html">英文 Base</a> · <a href="./market-jp-psa10-bench.html">日版 PSA10</a></span>
 </footer>
 <!-- Cloudflare Web Analytics -->
-<script src="./js/freshness-badge.js?v=1.33.6"></script>
+<script src="./js/freshness-badge.js?v=1.35.0"></script>
 <script>
 FreshBadge.mountHome();
 </script>
