@@ -6,7 +6,7 @@
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
 <meta http-equiv="Pragma" content="no-cache" />
 <meta http-equiv="Expires" content="0" />
-<title>Chase 公允值 v1.33.0 · PSA10 回歸</title>
+<title>Chase 公允值 v1.35.0 · PSA10 回歸</title>
 <meta name="description" content="Chase PSA10 公允值：便宜過模型買入清單、殘差散點、Strong Buy 四關。靜態快照，非正式投資建議。" />
 <meta property="og:site_name" content="日盒開盒值不值？" />
 <meta property="og:title" content="Chase 公允值 · 便宜過模型" />
@@ -23,7 +23,7 @@
 <meta name="twitter:image" content="https://swishish.github.io/Pokemon-Box-EV/og.png" />
 <link rel="canonical" href="https://swishish.github.io/Pokemon-Box-EV/chase-fit.html" />
 <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-<link rel="stylesheet" href="./css/freshness-badge.css?v=1.33.0" />
+<link rel="stylesheet" href="./css/freshness-badge.css?v=1.35.0" />
 <style>
   :root {
     --bg: #faf6ef;
@@ -1158,20 +1158,20 @@
     .kv { grid-template-columns: minmax(6.5em, 36%) minmax(0, 1fr); }
   }
 </style>
-<link rel="stylesheet" href="./css/site-nav.css?v=1.34.0" />
+<link rel="stylesheet" href="./css/site-nav.css?v=1.35.0" />
 </head>
 <body>
 <header>
   <div class="header-inner">
     <div class="header-top">
       <h1>
-        <a class="home-title" href="./index.html" title="返回首頁" aria-label="返回首頁 日盒開盒值不值？">
-          <span class="poke-mark" aria-hidden="true"></span> 日盒開盒值不值？
+        <a class="home-title" href="./index.html" title="返回首頁 日盒開盒值不值？" aria-label="Chase 公允值，返回首頁">
+          <span class="poke-mark" aria-hidden="true"></span> Chase 公允值
         </a>
-        <span class="pill">v1.33.0</span>
+        <span class="pill">v1.35.0</span>
       </h1>
       <nav class="header-nav" data-site-nav aria-label="站內導覽"></nav>
-<script src="./js/site-nav.js?v=1.34.0"></script>
+<script src="./js/site-nav.js?v=1.35.0"></script>
     </div>
     <p><img class="mon mon-sm" src="./img/accents/eevee.svg" alt="" width="20" height="20" aria-hidden="true" />PSA10 回歸散點 · 預測 vs 實際 · 點擊看卡片</p>
     <div class="fresh-badge" id="freshBadge" role="status" aria-live="polite">
@@ -1327,7 +1327,7 @@
       <summary>方法</summary>
       <div class="fit-formula" id="fitFormula" aria-label="Chase_Fit 回歸公式"></div>
       <ul class="tiny">
-        <li>公式：<code>log_psa10 ~ gem_rate + log_pop + log_raw + C(language) + promo_flag</code>；<code>log_pop</code> 用 <code>ln(pop+1)</code>。匯率 US$1＝HK$7.8。</li>
+        <li>公式：<code>log(PSA10) ~ 寶石率（gem_rate） + log(人口) + log(裸卡價) + 語言（language） + 特典（promo_flag）</code>。人口用 <code>ln(pop+1)</code>。匯率 US$1＝HK$7.8。</li>
         <li>workbook Strong Buy 另有「成交薄」等關卡，所以四勾全過不等於標籤一定是 Strong Buy。</li>
         <li>不熱鏈 Rarebox 或第三方卡圖；PC 圖 CDN 雜湊無法由網址推導。</li>
       </ul>
@@ -1337,15 +1337,15 @@
 
 <footer>
   <img class="mon" src="./img/accents/sobble.svg" alt="" width="36" height="36" title="Sobble" aria-hidden="true" />
-  <span>日盒 EV 小算盤 <b>v1.33.0</b> · Chase_Fit 靜態快照 · 非正式投資建議 · <a href="./index.html">首頁</a> · <a href="./calc.html">開盒 EV</a> · <a href="./market-en.html">英文市況</a> · <a href="./market-vintage.html">英文 Base</a> · <a href="./market-jp-psa10-bench.html">日版 PSA10</a></span>
+  <span>日盒 EV 小算盤 <b>v1.35.0</b> · Chase_Fit 靜態快照 · 非正式投資建議 · <a href="./index.html">首頁</a> · <a href="./calc.html">開盒 EV</a> · <a href="./market-en.html">英文市況</a> · <a href="./market-vintage.html">英文 Base</a> · <a href="./market-jp-psa10-bench.html">日版 PSA10</a></span>
 </footer>
 
-<script src="./js/freshness-badge.js?v=1.33.0"></script>
-<script src="./js/movers-range.js?v=1.33.0"></script>
-<script src="./data/chase-fit/latest.js?v=1.33.0"></script>
+<script src="./js/freshness-badge.js?v=1.35.0"></script>
+<script src="./js/movers-range.js?v=1.35.0"></script>
+<script src="./data/chase-fit/latest.js?v=1.35.0"></script>
 <script>
 (async function () {
-  const VERSION = '1.33.0';
+  const VERSION = '1.35.0';
   const $ = (id) => document.getElementById(id);
   function escapeHtml(s) {
     return String(s).replace(/[&<>"']/g, (ch) => ({
@@ -1712,13 +1712,20 @@
   renderWeeklyChanges();
 
   function coefTermLabel(term) {
-    if (term === 'C(language)[T.JP]') return 'JP';
-    return term;
+    const labels = {
+      'Intercept': '截距（Intercept）',
+      'C(language)[T.JP]': '日文（language＝JP）',
+      'gem_rate': '寶石率（gem_rate）',
+      'log_pop': 'log(人口)',
+      'log_raw': 'log(裸卡價)',
+      'promo_flag': '特典（promo）'
+    };
+    return labels[term] || term;
   }
   function renderFormula() {
     const el = $('fitFormula');
     if (!el) return;
-    const formula = META.formula || 'log_psa10 ~ gem_rate + log_pop + log_raw + C(language) + promo_flag';
+    const formula = 'log(PSA10) ~ 寶石率（gem_rate） + log(人口) + log(裸卡價) + 語言 + 特典（promo）';
     const r2 = META.r2 == null ? '—' : Number(META.r2).toFixed(3);
     const n = META.n != null ? META.n : CARDS.length;
     const coefs = DATA.coefficients || [];
@@ -1958,12 +1965,12 @@
     const promo = Number(card.promo_flag) ? 1 : 0;
     const gem = Number(card.gem_rate);
     const rows = [
-      { term: 'Intercept', x: 1, beta: COEF['Intercept'] },
-      { term: 'C(language)[T.JP]', x: jp, beta: COEF['C(language)[T.JP]'] },
-      { term: 'gem_rate', x: gem, beta: COEF['gem_rate'] },
-      { term: 'log_pop = ln(pop+1)', x: logPop, beta: COEF['log_pop'] },
-      { term: 'log_raw', x: logRaw, beta: COEF['log_raw'] },
-      { term: 'promo_flag', x: promo, beta: COEF['promo_flag'] }
+      { term: '截距（Intercept）', x: 1, beta: COEF['Intercept'] },
+      { term: '日文（language＝JP）', x: jp, beta: COEF['C(language)[T.JP]'] },
+      { term: '寶石率（gem_rate）', x: gem, beta: COEF['gem_rate'] },
+      { term: 'log(人口)＝ln(pop+1)', x: logPop, beta: COEF['log_pop'] },
+      { term: 'log(裸卡價)', x: logRaw, beta: COEF['log_raw'] },
+      { term: '特典（promo）', x: promo, beta: COEF['promo_flag'] }
     ];
     rows.forEach((r) => { r.contrib = (r.beta || 0) * r.x; });
     return rows;
@@ -2532,8 +2539,8 @@
         (card.psa10_raw_multiple == null ? '—' : fmtNum(card.psa10_raw_multiple, 2) + '×') + '</td>';
       html += '<td data-label="四關"><span class="buy-ticks">' +
         tickHtml(g.resid, '殘差 ≤ −40%') +
-        tickHtml(g.volume, '成交每週+（sales_per_year ≥ 52）') +
-        tickHtml(g.pop, 'PSA10 pop < 4000') +
+        tickHtml(g.volume, '成交每週或以上（一年至少 52 筆）') +
+        tickHtml(g.pop, 'PSA10 人口少於 4,000') +
         tickHtml(g.multiple, 'PSA10/raw ≥ 2×') +
         '</span></td>';
       html += '<td data-label="workbook">' +
@@ -2633,9 +2640,9 @@
       '<dt>殘差 %</dt><dd class="' + residClass(card.residual_pct) + '">' + fmtPct(card.residual_pct) + '</dd>' +
       '<dt>殘差 HKD</dt><dd class="' + residClass(card.residual_pct) + '">' + fmtHkd(card.residual_hkd) + '</dd>' +
       '<dt>PSA10 / raw</dt><dd>' + fmtNum(card.psa10_raw_multiple, 2) + '×</dd>' +
-      '<dt>gem_rate</dt><dd>' + (card.gem_rate == null ? '—' : (Number(card.gem_rate) * 100).toFixed(2) + '%') + '</dd>' +
+      '<dt>寶石率（gem_rate）</dt><dd>' + (card.gem_rate == null ? '—' : (Number(card.gem_rate) * 100).toFixed(2) + '%') + '</dd>' +
       '<dt>pop PSA10</dt><dd>' + fmtNum(card.pop_psa10, 0) + '</dd>' +
-      '<dt>成交註記</dt><dd>' + escapeHtml(card.n_sold_note || '—') + '</dd>' +
+      '<dt>成交</dt><dd>' + escapeHtml(fmtVolume(card)) + '</dd>' +
       '<dt>標籤</dt><dd>' + escapeHtml(card.label || '未標記') + '</dd>' +
       '</dl>' +
       '<details class="method-fold"><summary>公式組成</summary>' + contrib + '</details>';

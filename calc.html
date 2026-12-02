@@ -6,7 +6,7 @@
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
 <meta http-equiv="Pragma" content="no-cache" />
 <meta http-equiv="Expires" content="0" />
-<title>日盒 EV 小算盤 v1.33.6 · JP Mega Sealed</title>
+<title>日盒 EV 小算盤 v1.35.0 · JP Mega Sealed</title>
 <meta name="description" content="日盒開盒 EV 小算盤：選系列睇實付盒價、預期回收額、差額同預期回收比例。靜態快照，模型估計≠保證現金，非正式投資建議。" />
 <meta property="og:site_name" content="日盒開盒值不值？" />
 <meta property="og:title" content="日盒 EV 小算盤 · JP Mega Sealed" />
@@ -23,7 +23,7 @@
 <meta name="twitter:image" content="https://swishish.github.io/Pokemon-Box-EV/og.png" />
 <link rel="canonical" href="https://swishish.github.io/Pokemon-Box-EV/calc.html" />
 <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-<link rel="stylesheet" href="./css/freshness-badge.css?v=1.33.6" />
+<link rel="stylesheet" href="./css/freshness-badge.css?v=1.35.0" />
 <style>
   :root {
     --bg: #faf6ef;
@@ -237,7 +237,7 @@
     min-width: 0;
     text-align: left;
     border: var(--bw) solid var(--ink);
-    background: var(--accent-fill);
+    background: var(--card);
     color: var(--ink);
     font: inherit;
     border-radius: 10px;
@@ -247,13 +247,13 @@
     transition: box-shadow .1s ease, transform .1s ease, background .15s;
     touch-action: manipulation;
   }
-  .all-ev-toggle:hover { background: var(--accent-hover); }
+  .all-ev-toggle:hover { background: var(--bg-2); }
   .all-ev-toggle:active {
     box-shadow: var(--shadow-pressed);
     transform: translate(1px, 1px);
   }
   .all-ev-toggle[aria-expanded="true"] {
-    background: var(--card);
+    background: var(--accent-fill);
   }
   .all-ev-toggle .mon {
     width: 22px;
@@ -329,6 +329,7 @@
   .toc-meta { min-width: 0; flex: 1; display: flex; flex-direction: column; gap: 1px; }
   @media (min-width: 900px) {
     .toc-art { display: block; }
+    .toc-art.art-fallback { display: inline-flex; }
     .toc-item:hover {
       background: var(--card);
       border-color: var(--ink);
@@ -376,15 +377,12 @@
     min-width: 0;
   }
 
-  /* Sticky strip: box art + 100% Grade A（買入價）四件套 */
+  /* Desktop pins only .sticky-pin. Controls, fees, and alt methods scroll away. */
   .sticky-ev {
-    position: sticky;
-    top: 0;
-    z-index: 20;
-    margin: 0 -14px 12px;
-    padding: 8px 14px 8px;
-    padding-top: calc(8px + env(safe-area-inset-top, 0px));
-    background: linear-gradient(180deg, var(--bg) 0%, var(--bg) 78%, rgba(250,246,239,0));
+    position: static;
+    margin: 0 0 12px;
+    padding: 0;
+    background: transparent;
   }
   .sticky-ev .card {
     margin-bottom: 0;
@@ -572,9 +570,18 @@
     background: var(--accent-fill);
     color: var(--on-accent);
   }
-  .denom-toggle .tog:disabled {
-    opacity: .45;
+  .denom-toggle .tog:disabled,
+  .denom-toggle .tog.is-unavailable {
+    opacity: 1;
+    background: repeating-linear-gradient(-45deg, var(--bg-2), var(--bg-2) 4px, #efe8da 4px, #efe8da 8px);
+    color: var(--muted);
+    text-decoration: line-through;
     cursor: not-allowed;
+  }
+  .denom-toggle .tog:disabled.active,
+  .denom-toggle .tog.is-unavailable.active {
+    background: var(--bg-2);
+    color: var(--muted);
   }
   .lot-tip {
     display: flex;
@@ -774,14 +781,20 @@
     background: var(--bg-2);
     flex-shrink: 0;
   }
-  .all-ev-head-text { min-width: 0; }
+  .all-ev-head-text { min-width: 0; flex: 1 1 auto; }
   .all-ev-head h2 {
     margin: 0;
     font-size: 1rem;
     font-weight: 800;
     letter-spacing: -0.02em;
   }
-  .all-ev-head .tiny { margin: 4px 0 0; }
+  .all-ev-head .tiny {
+    margin: 4px 0 0;
+    white-space: normal;
+    overflow: visible;
+    text-overflow: unset;
+    line-height: 1.45;
+  }
   .all-ev-head-actions {
     display: flex;
     align-items: center;
@@ -842,6 +855,9 @@
     white-space: nowrap;
     vertical-align: middle;
   }
+  .all-ev-table thead th { white-space: normal; }
+  .all-ev-table th:nth-child(n+2),
+  .all-ev-table td:nth-child(n+2) { min-width: 4.8rem; }
   .all-ev-table thead th {
     position: sticky;
     top: 0;
@@ -860,6 +876,10 @@
     left: 0;
     z-index: 1;
     background: var(--card);
+    width: 11rem;
+    max-width: 13rem;
+    overflow: hidden;
+    white-space: normal;
   }
   .all-ev-table thead th:first-child {
     z-index: 3;
@@ -1166,7 +1186,38 @@
     font-size: .7rem;
     color: var(--muted);
   }
-  .method-card { scroll-margin-top: 12px; }
+  .method-card { scroll-margin-top: var(--sticky-pin-h, 12px); }
+  .method-lead { margin: 0 0 10px; font-size: .92rem; line-height: 1.55; color: var(--text); }
+  .art-fallback {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 2.6rem;
+    padding: 4px 6px;
+    border-radius: 6px;
+    background: var(--bg-2);
+    border: 1.5px solid var(--ink);
+    color: var(--ink);
+    font-size: .68rem;
+    font-weight: 800;
+    line-height: 1.2;
+    text-align: center;
+  }
+  .chase-art.is-fallback {
+    aspect-ratio: auto;
+    min-height: 0;
+    padding: 14px 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .chase-art.is-fallback .art-fallback { font-size: .82rem; }
+  .toc-art.art-fallback {
+    box-sizing: border-box;
+    padding: 2px;
+    font-size: .62rem;
+    line-height: 1.15;
+  }
   .method-card a { color: var(--accent); }
   .method-card ul { margin: 0; padding-left: 1.1rem; color: var(--muted); }
   .method-card li { margin: 0.35em 0; }
@@ -1634,6 +1685,25 @@
     }
   }
 
+  @media (min-width: 900px) {
+    .sticky-ev { display: contents; }
+    .sticky-pin {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: var(--bg);
+      padding: 6px 0 8px;
+    }
+    .sticky-pin .sticky-box { display: none; }
+    .sticky-pin .sticky-metric { padding: 6px 8px; }
+    .sticky-pin .sticky-metric .k { min-height: 0; }
+    .sticky-pin .break-even { margin-top: 6px; font-size: .68rem; }
+    #method.method-card,
+    #chaseCard {
+      scroll-margin-top: var(--sticky-pin-h, 8.5rem);
+    }
+  }
+
   /* Stale / freshness banner (near sticky top) */
   .data-freshness {
     margin: 0 0 8px;
@@ -1669,15 +1739,15 @@
     box-shadow: var(--shadow-xs);
   }
 </style>
-<link rel="stylesheet" href="./css/site-nav.css?v=1.34.0" />
+<link rel="stylesheet" href="./css/site-nav.css?v=1.35.0" />
 </head>
 <body>
 <header>
   <div class="header-inner">
     <div class="header-top">
-      <h1><a class="home-title" href="./index.html" title="返回首頁" aria-label="返回首頁 日盒開盒值不值？"><span class="poke-mark" aria-hidden="true"></span> 日盒開盒值不值？</a> <span class="pill">v1.33.6</span></h1>
+      <h1><a class="home-title" href="./index.html" title="返回首頁" aria-label="返回首頁 日盒開盒值不值？"><span class="poke-mark" aria-hidden="true"></span> 日盒開盒值不值？</a> <span class="pill">v1.35.0</span></h1>
       <nav class="header-nav" data-site-nav aria-label="站內導覽"></nav>
-<script src="./js/site-nav.js?v=1.34.0"></script>
+<script src="./js/site-nav.js?v=1.35.0"></script>
     </div>
     <p><img class="mon mon-sm" src="./img/accents/eevee.svg" alt="" width="20" height="20" aria-hidden="true" />給朋友看的簡易 EV 小算盤 · 無登入、非即時行情</p>
     <div class="fresh-badge" id="freshBadge" role="status" aria-live="polite">
@@ -1708,8 +1778,7 @@
 
   <main>
     <div class="sticky-ev" id="stickyEv">
-      <div id="dataFreshness" class="data-freshness" role="status" aria-live="polite"></div>
-      <div class="card sticky-card">
+      <div class="card ev-controls" id="evControls">
         <div class="sticky-head" id="stickyBar">
           <h2>
             <span class="sticky-kicker">預期回收比例</span>
@@ -1738,23 +1807,28 @@
           </div>
         </div>
         <p class="lot-tip" id="lotTip" hidden></p>
-        <div class="sticky-drawer" id="stickyDrawer">
+      </div>
+      <div class="sticky-pin" id="stickyPin">
+        <div id="dataFreshness" class="data-freshness" role="status" aria-live="polite"></div>
+        <div class="card sticky-card">
           <div class="sticky-row">
-            <img class="sticky-box" id="stickyBox" alt="" width="64" height="64" loading="lazy" decoding="async" />
+            <img class="sticky-box js-art" id="stickyBox" alt="" width="64" height="64" loading="lazy" decoding="async" data-fallback="" />
             <div class="sticky-primary">
               <p class="sticky-path">主結果 · 100% Grade A（買入價）</p>
               <div class="sticky-metrics" id="stickyMetrics" aria-label="實付盒價（落地／買入價）、預期回收額、差額、回收比例"></div>
               <p class="break-even" id="breakEvenNote">100% 先係呢個估價定義下打和。回收比例 55% 唔等於賺 55%（未計其他成本，淨額約 −45%）。</p>
             </div>
           </div>
-          <section class="sticky-alt" id="stickyAlt" aria-label="其他假设方法">
-            <h3 class="sticky-alt-title">其他假设方法</h3>
-            <div class="sticky-alt-body">
-              <div class="sticky-metrics sticky-metrics-alt" id="stickyAltMetrics"></div>
-              <p class="tiny" id="stickyGradeNote" hidden></p>
-            </div>
-          </section>
         </div>
+      </div>
+      <div class="sticky-drawer" id="stickyDrawer">
+        <section class="sticky-alt" id="stickyAlt" aria-label="其他假設方法">
+          <h3 class="sticky-alt-title">其他假設方法</h3>
+          <div class="sticky-alt-body">
+            <div class="sticky-metrics sticky-metrics-alt" id="stickyAltMetrics"></div>
+            <p class="tiny" id="stickyGradeNote" hidden></p>
+          </div>
+        </section>
       </div>
     </div>
 
@@ -1805,34 +1879,35 @@
     </details>
     </div>
 
-    <details class="advanced method-card" id="method">
-      <summary>
-        <img class="mon" src="./img/accents/eevee.svg" alt="" width="28" height="28" aria-hidden="true" />
-        方法論 · 回收比例與資料來源
-        <span class="open-hint closed">點擊展開</span>
-        <span class="open-hint opened">點擊收起</span>
-      </summary>
-      <div class="adv-body">
-      <ul class="tiny">
-        <li><b>100% Grade A（買入價）</b>＝ 各稀有度池 Grade A 均價 × 抽出率加總 ÷ 落地盒價（<b>不做</b>稀有度折扣）。主判斷／紅綠燈／頂欄四件套（實付盒價、預期回收額、差額、回收比例）用這個。系列清單有膜／無膜 % 係同一條：分子用 100% Grade A，分母用該側落地／買入價。頂欄會跟滑桿一齊更新。</li>
-        <li><b>Grade A（打折）</b>＝ 同上，但先把每張 Grade A 打一個稀有度折扣再平均。放在「其他假设方法」，唔係主結果。</li>
-        <li><b>A+PSA（打折）</b>＝ 可送評嘅 SAR／MUR／SR：用 PSA10／9 掛牌＋gem 率估「送評期望」；<b>只有送評期望高過打折 Grade A 先當送評，否則當賣裸卡</b>。其餘稀有度仍用打折 Grade A。資料太少（少過 3 張有 PSA10+gem）就顯示「—」，唔會假装等於打折分數。</li>
-        <li><b>A+CGC（打折）</b>＝ 結構同 PSA；CGC10 價來自 <a href="https://www.pricecharting.com/" target="_blank" rel="noopener">PriceCharting</a>（USD），費用用 USD 再換算。缺資料同樣「—」。</li>
-        <li><b>有膜／無膜</b>只改分母（落地盒價），分子不變。</li>
-        <li><b>紅綠燈</b>：回收比例較高（娛樂開盒參考）≥ 55% · 普通 40%–55% · 偏貴 &lt; 40%（睇 100% Grade A 買入價）。綠色唔係正數賺幅。</li>
-        <li><b>打和</b>：回收比例 <b>100%</b> 先係呢個估價定義下打和（預期回收額＝實付盒價）。<b>55% 唔等於賺 55%</b>；未計其他成本，淨額約 −45%。模型估計，唔等於保證可以換成現金。</li>
-        <li><b>匯率</b>：日圓 → <b>HK$ = ¥ ÷ 20.3</b>；美元 → <b>HK$ = USD × 7.80</b>。頁面以 HK$ 為主；PSA／CGC 費用用 USD 編輯。</li>
-        <li><b>落地／買入價</b>：各系列依 <a href="https://snkrdunk.com/en" target="_blank" rel="noopener">SNKRDUNK</a> 公開掛牌快照，分別計算有膜／無膜 1–4 盒各檔的落地單盒成本＝單盒價 × 1.035 +（運費 HK$173 × 20.3）÷ 該次購買盒數。運費按該筆訂單盒數攤提（買 1 盒時，單盒運費約為買 4 盒的四倍），再取該側最低落地單盒，換成 HK$（¥ ÷ 20.3，四捨五入）作為實付盒價同回收比例分母。頂欄「落地最優」顯示此快照下最便宜的購買盒數，並非即時行情。未含稅／關稅。頂部「落地／買入價」可以改成你實際入手的 HK$，四件套同紅綠燈會一齊更新。</li>
-        <li><b>來源連結</b>：系列名旁可開 <a href="https://www.pricecharting.com/category/pokemon-cards" target="_blank" rel="noopener">PriceCharting</a> 盒頁同 <a href="https://snkrdunk.com/en" target="_blank" rel="noopener">SNKRDUNK</a> 有膜產品頁。「回到默認」還原折扣、費用同盒價。</li>
-        <li><b>Gem 折扣</b>（進階，預設 <b>20%</b>）：送評路徑嘅有效 gem = 公佈 gem × (1 − 折扣)，留少少挑選偏差。</li>
-        <li><b>抽出率</b>（社群估計，非正式）：每盒先計保底張數，再加「多一格 chase」（額外 SR <i>或</i> SAR，唔加兩次）。MEGA 盒大致 AR×3 + 道具 SR×1 + 1 格 chase；SV 盒大致 AR×3 + 1 格 SR／SAR／UR。同一稀有度用均價（好貴嘅一張會拉高）。來源：<a href="https://pokemon-infomation.com/" target="_blank" rel="noopener">Pokegto</a>、<a href="https://pokeka-atari.jp/" target="_blank" rel="noopener">pokeka-atari</a>、<a href="https://axstex01.com/" target="_blank" rel="noopener">axstex</a>。</li>
-        <li><b>SR／AR 單卡價</b>：兩邊都有就取較低者——<a href="https://www.pricecharting.com/category/pokemon-cards" target="_blank" rel="noopener">PriceCharting</a> 未評成交（換成日圓）同 <a href="https://snkrdunk.com/en" target="_blank" rel="noopener">SNKRDUNK</a> Grade A；缺一邊就用另一邊，唔虛構。更高稀有度仍用 SNKRDUNK Grade A。</li>
-        <li><b>未入單卡嘅系列</b>：有膜／無膜落地價可以先選，但冇 Grade A 卡列時回收比例同其他假设方法顯示 —，唔會當成 0%。抽出率可以先記低，待 PriceCharting 卡表同 SNKRDUNK Grade A 補上先計數。</li>
-        <li><b>稀有度折扣（Haircut）</b>：滑桿係「打幾多 % 折」，10%＝×0.9。預設：MUR／SAR／支援 SAR <b>10%</b>；寶可夢／道具 SR <b>25%</b>；SSR／復刻 S <b>20%</b>；AR／UR／ACE <b>50%</b>；MA <b>25%</b>；BWR <b>0%</b>。可喺進階假設改。</li>
-        <li><b>行情／抽出率來源</b>：日版裸卡同盒價 → <a href="https://snkrdunk.com/en" target="_blank" rel="noopener">SNKRDUNK</a> Grade A；美元成交同 CGC10 → <a href="https://www.pricecharting.com/category/pokemon-cards" target="_blank" rel="noopener">PriceCharting</a>；抽出率 → <a href="https://pokemon-infomation.com/" target="_blank" rel="noopener">Pokegto</a>／<a href="https://pokeka-atari.jp/" target="_blank" rel="noopener">pokeka-atari</a>／<a href="https://axstex01.com/" target="_blank" rel="noopener">axstex</a>。日版ポケカ相場參考 → <a href="https://xn--pok500-dva.com/" target="_blank" rel="noopener">SC / Rarebox</a>。冇可靠 Grade A 價嘅卡（例如部分 Master Ball 鏡）唔會發明價格。</li>
-      </ul>
-      </div>
-    </details>
+    <section class="card method-card" id="method">
+      <h2 class="sec-h"><img class="mon" src="./img/accents/eevee.svg" alt="" width="28" height="28" aria-hidden="true" />方法論</h2>
+      <p class="method-lead">100% 先係呢個定義下打和（預期回收額＝實付盒價）。55% 唔係賺到 55%，未計其他成本，淨額約 −45%。有膜／無膜只改分母（落地盒價），唔改抽出率。呢頁係靜態快照，模型估計唔等於可以換成現金。</p>
+      <details class="advanced method-tech" id="methodTech">
+        <summary>
+          技術細節
+          <span class="open-hint closed">點擊展開</span>
+          <span class="open-hint opened">點擊收起</span>
+        </summary>
+        <div class="adv-body">
+        <ul class="tiny">
+          <li><b>100% Grade A（買入價）</b>＝ 各稀有度池 Grade A 均價 × 抽出率加總 ÷ 落地盒價（<b>不做</b>稀有度折扣）。主判斷／紅綠燈／頂欄四件套（實付盒價、預期回收額、差額、回收比例）用這個。系列清單有膜／無膜 % 係同一條：分子用 100% Grade A，分母用該側落地／買入價。頂欄會跟滑桿一齊更新。</li>
+          <li><b>紅綠燈</b>：回收比例較高（娛樂開盒參考）≥ 55% · 普通 40%–55% · 偏貴 &lt; 40%（睇 100% Grade A 買入價）。綠色唔係正數賺幅。</li>
+          <li><b>Grade A（打折）</b>＝ 同上，但先把每張 Grade A 打一個稀有度折扣再平均。放在「其他假設方法」，唔係主結果。</li>
+          <li><b>A+PSA（打折）</b>＝ 可送評嘅 SAR／MUR／SR：用 PSA10／9 掛牌＋gem 率估「送評期望」；<b>只有送評期望高過打折 Grade A 先當送評，否則當賣裸卡</b>。其餘稀有度仍用打折 Grade A。資料太少（少過 3 張有 PSA10+gem）就顯示「—」，唔會假裝等於打折分數。</li>
+          <li><b>A+CGC（打折）</b>＝ 結構同 PSA；CGC10 價來自 <a href="https://www.pricecharting.com/" target="_blank" rel="noopener">PriceCharting</a>（USD），費用用 USD 再換算。缺資料同樣「—」。</li>
+          <li><b>匯率</b>：日圓 → <b>HK$ = ¥ ÷ 20.3</b>；美元 → <b>HK$ = USD × 7.80</b>。頁面以 HK$ 為主；PSA／CGC 費用用 USD 編輯。</li>
+          <li><b>落地／買入價</b>：各系列依 <a href="https://snkrdunk.com/en" target="_blank" rel="noopener">SNKRDUNK</a> 公開掛牌快照，分別計算有膜／無膜 1–4 盒各檔的落地單盒成本＝單盒價 × 1.035 +（運費 HK$173 × 20.3）÷ 該次購買盒數。運費按該筆訂單盒數攤提（買 1 盒時，單盒運費約為買 4 盒的四倍），再取該側最低落地單盒，換成 HK$（¥ ÷ 20.3，四捨五入）作為實付盒價同回收比例分母。頂欄「落地最優」顯示此快照下最便宜的購買盒數，並非即時行情。未含稅／關稅。頂部「落地／買入價」可以改成你實際入手的 HK$，四件套同紅綠燈會一齊更新。</li>
+          <li><b>Gem 折扣</b>（進階，預設 <b>20%</b>）：送評路徑嘅有效 gem = 公佈 gem × (1 − 折扣)，留少少挑選偏差。</li>
+          <li><b>稀有度折扣（Haircut）</b>：滑桿係「打幾多 % 折」，10%＝×0.9。預設：MUR／SAR／支援 SAR <b>10%</b>；寶可夢／道具 SR <b>25%</b>；SSR／復刻 S <b>20%</b>；AR／UR／ACE <b>50%</b>；MA <b>25%</b>；BWR <b>0%</b>。可喺進階假設改。</li>
+          <li><b>抽出率</b>（社群估計，非正式）：每盒先計保底張數，再加「多一格 chase」（額外 SR <i>或</i> SAR，唔加兩次）。MEGA 盒大致 AR×3 + 道具 SR×1 + 1 格 chase；SV 盒大致 AR×3 + 1 格 SR／SAR／UR。同一稀有度用均價（好貴嘅一張會拉高）。來源：<a href="https://pokemon-infomation.com/" target="_blank" rel="noopener">Pokegto</a>、<a href="https://pokeka-atari.jp/" target="_blank" rel="noopener">pokeka-atari</a>、<a href="https://axstex01.com/" target="_blank" rel="noopener">axstex</a>。</li>
+          <li><b>來源連結</b>：系列名旁可開 <a href="https://www.pricecharting.com/category/pokemon-cards" target="_blank" rel="noopener">PriceCharting</a> 盒頁同 <a href="https://snkrdunk.com/en" target="_blank" rel="noopener">SNKRDUNK</a> 有膜產品頁。「回到默認」還原折扣、費用同盒價。</li>
+          <li><b>SR／AR 單卡價</b>：兩邊都有就取較低者——<a href="https://www.pricecharting.com/category/pokemon-cards" target="_blank" rel="noopener">PriceCharting</a> 未評成交（換成日圓）同 <a href="https://snkrdunk.com/en" target="_blank" rel="noopener">SNKRDUNK</a> Grade A；缺一邊就用另一邊，唔虛構。更高稀有度仍用 SNKRDUNK Grade A。</li>
+          <li><b>未入單卡嘅系列</b>：有膜／無膜落地價可以先選，但冇 Grade A 卡列時回收比例同其他假設方法顯示 —，唔會當成 0%。抽出率可以先記低，待 PriceCharting 卡表同 SNKRDUNK Grade A 補上先計數。</li>
+          <li><b>行情／抽出率來源</b>：日版裸卡同盒價 → <a href="https://snkrdunk.com/en" target="_blank" rel="noopener">SNKRDUNK</a> Grade A；美元成交同 CGC10 → <a href="https://www.pricecharting.com/category/pokemon-cards" target="_blank" rel="noopener">PriceCharting</a>；抽出率 → <a href="https://pokemon-infomation.com/" target="_blank" rel="noopener">Pokegto</a>／<a href="https://pokeka-atari.jp/" target="_blank" rel="noopener">pokeka-atari</a>／<a href="https://axstex01.com/" target="_blank" rel="noopener">axstex</a>。日版ポケカ相場參考 → <a href="https://xn--pok500-dva.com/" target="_blank" rel="noopener">SC / Rarebox</a>。冇可靠 Grade A 價嘅卡（例如部分 Master Ball 鏡）唔會發明價格。</li>
+        </ul>
+        </div>
+      </details>
+    </section>
 
     <div class="card" id="chaseCard">
       <h2 class="sec-h"><img class="mon mon-starters" src="./img/accents/starters.svg" alt="" width="72" height="24" aria-hidden="true" />Chase card 一覽</h2>
@@ -1873,14 +1948,14 @@
     </div>
   </div>
 </div>
-<footer><img class="mon" src="./img/accents/sobble.svg" alt="" width="36" height="36" title="Sobble" aria-hidden="true" /><span>日盒 EV 小算盤 <b>v1.33.6</b> · Snapshot 靜態資料 · 非正式投資建議 · 分享時請連同資料日期 · <a href="./index.html">首頁</a> · <a href="./chase-fit.html">Chase 公允值</a> · <a href="./market-en.html">英文市況</a> · <a href="./market-vintage.html">英文 Base</a> · <a href="./market-jp-psa10-bench.html">日版 PSA10</a></span></footer>
+<footer><img class="mon" src="./img/accents/sobble.svg" alt="" width="36" height="36" title="Sobble" aria-hidden="true" /><span>日盒 EV 小算盤 <b>v1.35.0</b> · Snapshot 靜態資料 · 非正式投資建議 · 分享時請連同資料日期 · <a href="./index.html">首頁</a> · <a href="./chase-fit.html">Chase 公允值</a> · <a href="./market-en.html">英文市況</a> · <a href="./market-vintage.html">英文 Base</a> · <a href="./market-jp-psa10-bench.html">日版 PSA10</a></span></footer>
 
-<script src="./js/freshness-badge.js?v=1.33.6"></script>
-<script src="./data.js?v=1.33.6"></script>
+<script src="./js/freshness-badge.js?v=1.35.0"></script>
+<script src="./data.js?v=1.35.0"></script>
 <script>
 (async function () {
   // Keep in sync with the data.js?v= query above.
-  const VERSION = '1.33.6';
+  const VERSION = '1.35.0';
   async function loadJson(rel) {
     const url = new URL(rel, document.baseURI || window.location.href);
     url.searchParams.set('v', VERSION);
@@ -2195,8 +2270,32 @@
     const sign = hkd < 0 ? '-' : '';
     return sign + 'HK$' + Math.abs(Math.round(hkd)).toLocaleString('en-US');
   }
+  // Official Traditional Chinese names for M6 cards whose snapshot name_zh is still Japanese.
+  // Source: Pokémon Taiwan card list (綠寶石風暴), not nicknames. Rarity suffix stays from the row.
+  const M6_OFFICIAL_ZH = {
+    '90': '加熱洛托姆ex',
+    '97': '冒險提燈',
+    '98': '寶可夢捕捉器',
+    '99': '訂製背心',
+    '100': '主持人的帶動',
+    '101': '基利',
+    '102': '希嘉娜的信賴',
+    '103': '小楓與小南的修行',
+    '104': '增強【草】能量',
+    '105': '燃料【火】能量',
+    '106': '泡沫【水】能量',
+    '111': '基利',
+    '112': '希嘉娜的信賴'
+  };
   function displayCardName(c) {
-    return (c && (c.name_zh || c.name)) || '';
+    if (!c) return '';
+    const official = c.set === 'M6' ? M6_OFFICIAL_ZH[String(c.num)] : '';
+    if (official) {
+      const raw = String(c.name_zh || c.name || '');
+      const suf = raw.match(/\s+(SR|SAR|UR|AR|MUR|SSR)$/);
+      return suf ? (official + ' ' + suf[1]) : official;
+    }
+    return (c.name_zh || c.name) || '';
   }
   function displaySetName(set) {
     if (!set) return '';
@@ -2224,26 +2323,15 @@
   }
   function boxThumb(code) {
     const src = IMG.boxes && IMG.boxes[code];
-    if (src) return assetUrl(src);
-    // inline SVG placeholder
-    const svg = encodeURIComponent(
-      `<svg xmlns="http://www.w3.org/2000/svg" width="88" height="88"><rect width="88" height="88" rx="8" fill="#e8eef6"/><text x="44" y="48" text-anchor="middle" font-size="14" font-family="sans-serif" fill="#5c6570">${code}</text></svg>`
-    );
-    return 'data:image/svg+xml,' + svg;
+    return src ? assetUrl(src) : '';
   }
   function cardThumb(setc, num) {
     // JP chase thumbs stay local img/cards/*.webp (PC / SNKR image CDNs are not
-    // derivable). loading=lazy + decoding=async keep offscreen tiles off first paint.
+    // derivable). Missing art is a compact code, not a large empty frame.
     const key = setc + '|' + num;
     const src = IMG.cards && IMG.cards[key];
-    if (src) return assetUrl(src);
-    const label = String(num).padStart(3, '0');
-    const svg = encodeURIComponent(
-      `<svg xmlns="http://www.w3.org/2000/svg" width="80" height="112"><rect width="80" height="112" rx="6" fill="#eef2f6" stroke="#d0d5dd"/><text x="40" y="58" text-anchor="middle" font-size="13" font-family="sans-serif" fill="#5c6570">#${label}</text></svg>`
-    );
-    return 'data:image/svg+xml,' + svg;
+    return src ? assetUrl(src) : '';
   }
-
   /** discount fraction for pool (0.10 = 10% off). Missing → 0. */
   function haircutDiscOf(pool) {
     if (pool === 'sup_SAR') return hcState.sup_SAR ?? hcState.SAR ?? 0;
@@ -2393,35 +2481,39 @@
 
   function conclusion(r) {
     const set = r.set;
+    const active = activeRatios(r);
+    const side = active.label;
     if (r.noCards) {
       const code = escapeHtml(set.code);
       return '<p>' + code + ' 已可切換有膜／無膜落地價。單卡 Grade A 尚未入庫，開盒 EV 顯示 —，不會用 0% 充數。抽出率已記低，待 PriceCharting 卡表與 SNKRDUNK Grade A 補上後才會計百分比。</p>';
     }
-    const hs = r.ratiosS ? r.ratiosS.GA : null;
-    const hn = r.ratiosNS ? r.ratiosNS.GA : null;
-    const best = hn != null && (hs == null || hn >= hs) ? { name: '無膜 (no-shrink)', r: hn } : { name: '有膜 (shrink)', r: hs };
-    const b = band(best.r);
+    const ratio = active.ratios ? active.ratios.GA : null;
+    if (ratio == null || Number.isNaN(ratio)) {
+      return '<p>' + escapeHtml(set.code) + ' ' + side + ' 沒有落地價，回收比例顯示 —。請改選有落地價的一側。</p>';
+    }
+    const b = band(ratio);
     const chase = r.chase[0];
+    const landRef = active.land;
     let line2 = '';
-    if (chase && r.landS) {
+    if (chase && landRef) {
       const chaseYen = evRawYen(chase);
-      const share = chaseYen != null ? chaseYen / r.landS : 0;
+      const share = chaseYen != null ? chaseYen / landRef : 0;
       if (share >= 0.45) {
         const cname = escapeHtml(displayCardName(chase));
-        line2 = `<p>若你主要想要「${cname}」，單卡約 ${fmtHkdFromYen(chaseYen)}（約落地盒的 ${(share * 100).toFixed(0)}%），可優先比較買單卡。</p>`;
+        line2 = `<p>若你主要想要「${cname}」，單卡約 ${fmtHkdFromYen(chaseYen)}（約${side}落地盒的 ${(share * 100).toFixed(0)}%），可優先比較買單卡。</p>`;
       }
     }
     const code = escapeHtml(set.code);
-    const bestName = escapeHtml(best.name);
+    const pct = fmtPct(ratio);
     let body;
     if (b.cls === 'good') {
-      body = `${code} ${bestName} 的 100% Grade A（買入價）回收比例 ${fmtPct(best.r)}（${b.label}）。100% 先係呢個估價定義下打和，呢個比例唔係賺到嘅金額。開盒當娛樂參考，唔係保證可以換成現金。`;
+      body = `${code} ${side} 的 100% Grade A（買入價）回收比例 ${pct}（${b.label}）。100% 先係呢個估價定義下打和，呢個比例唔係賺到嘅金額。開盒當娛樂參考，唔係保證可以換成現金。`;
     } else if (b.cls === 'ok') {
-      body = `${code} ${bestName} 的 100% Grade A（買入價）回收比例 ${fmtPct(best.r)}（${b.label}）。可以當興趣開；回收仍然低過盒價，chase 熱門卡也值得對照單卡價。`;
+      body = `${code} ${side} 的 100% Grade A（買入價）回收比例 ${pct}（${b.label}）。可以當興趣開；回收仍然低過盒價，chase 熱門卡也值得對照單卡價。`;
     } else {
-      body = `${code} ${bestName} 的 100% Grade A（買入價）回收比例 ${fmtPct(best.r)}（${b.label}）。盒價相對回收偏高；若只追一兩張大卡，買單卡通常更單純。`;
+      body = `${code} ${side} 的 100% Grade A（買入價）回收比例 ${pct}（${b.label}）。盒價相對回收偏高；若只追一兩張大卡，買單卡通常更單純。`;
     }
-    return `<p>根據預設假設，${body}</p>${line2}`;
+    return `<p>根據目前選擇的${side}，${body}</p>${line2}`;
   }
 
 
@@ -2463,9 +2555,12 @@
       const tip = '回收比例（100% Grade A／買入價）。有膜 ' + fmtPct(gaS) + '，無膜 ' + nsTxt +
         '。分母係該側落地／買入價。100%＝打和。';
       const aria = s.code + ' ' + (s.zh || s.ja || '') + '。' + tip;
+      const artHtml = art
+        ? ('<img class="toc-art js-art" src="' + art + '" alt="" width="40" height="40" loading="lazy" decoding="async" data-fallback="' + escapeHtml(s.code) + '" />')
+        : ('<span class="toc-art art-fallback">' + escapeHtml(s.code) + '</span>');
       parts.push(
         `<button type="button" class="toc-item${active}" data-set="${s.code}" title="${escapeHtml(tip)}" aria-label="${escapeHtml(aria)}">` +
-        `<img class="toc-art" src="${art}" alt="" width="40" height="40" loading="lazy" decoding="async" />` +
+        artHtml +
         `<span class="toc-meta">` +
         `<span class="toc-title"><span class="code">${escapeHtml(s.code)}</span><span class="ja">${escapeHtml(s.zh || s.ja)}</span></span>` +
         `<span class="ev-line" title="${escapeHtml(tip)}">有膜 <span class="ev ${bS.cls}">${fmtPct(gaS)}</span> · 無膜 <span class="ev ${bNS.cls}">${nsTxt}</span></span>` +
@@ -2483,6 +2578,21 @@
         render();
       });
     });
+    scrollTocCurrent();
+  }
+
+  function scrollTocCurrent() {
+    if (mqMobile.matches) return;
+    const toc = $('toc');
+    const active = toc && toc.querySelector('.toc-item.active');
+    if (!toc || !active) return;
+    const top = active.offsetTop;
+    const bottom = top + active.offsetHeight;
+    const viewTop = toc.scrollTop;
+    const viewBottom = viewTop + toc.clientHeight;
+    if (top < viewTop + 8 || bottom > viewBottom - 8) {
+      toc.scrollTop = Math.max(0, top - Math.max(8, (toc.clientHeight - active.offsetHeight) / 2));
+    }
   }
 
   function activeRatios(r) {
@@ -2513,8 +2623,8 @@
     if (!body) return;
     const denomLabel = landDenom === 'ns' ? '無膜' : '有膜';
     if (note) {
-      note.textContent = '系列清單的有膜／無膜 % 係 100% Grade A（買入價），同頂欄紅綠燈。分母係該側落地／買入價，目前對照「' +
-        denomLabel + '」。100%＝打和。此側無落地價顯示 —。其餘三欄係其他假设方法。';
+      note.innerHTML = '「100% Grade A（買入價）」跟系列清單同一條。分母是目前的「' +
+        denomLabel + '」。100%＝打和。<br>此側沒有落地價會顯示 —。其餘三欄是其他假設方法。';
     }
     const rows = setList.map((s) => {
       const r = calcSet(s.code, true);
@@ -2524,13 +2634,16 @@
       const psaMissing = missing || !r.hasPsa || ratios.PSA == null;
       const cgcMissing = missing || !r.hasCgc || ratios.CGC == null;
       const art = boxThumb(s.code);
+      const artHtml = art
+        ? ('<img class="all-ev-art js-art" src="' + art + '" alt="" width="36" height="36" decoding="async" data-fallback="' + escapeHtml(s.code) + '" />')
+        : ('<span class="art-fallback">' + escapeHtml(s.code) + '</span>');
       const zh = s.zh || s.ja || '';
       const activeCls = s.code === currentSet ? ' active' : '';
       const naCls = missing ? ' is-na' : '';
       return '<tr class="all-ev-row' + activeCls + naCls + '" data-set="' + escapeHtml(s.code) +
         '" tabindex="0" role="button">' +
         '<td><span class="all-ev-set">' +
-        '<img class="all-ev-art" src="' + art + '" alt="" width="36" height="36" decoding="async" />' +
+        artHtml +
         '<span class="all-ev-set-text">' +
         '<span class="all-ev-code">' + escapeHtml(s.code) + '</span>' +
         '<span class="all-ev-zh">' + escapeHtml(zh) + '</span>' +
@@ -2613,10 +2726,20 @@
     }
     const boxSrc = boxThumb(r.set.code);
     const boxEl = $('stickyBox');
-    boxEl.src = boxSrc;
-    boxEl.alt = setLabel + ' 盒圖';
-    boxEl.setAttribute('data-full', boxSrc);
-    boxEl.title = '點擊放大';
+    if (boxEl) {
+      boxEl.setAttribute('data-fallback', r.set.code);
+      if (boxSrc) {
+        boxEl.src = boxSrc;
+        boxEl.alt = setLabel + ' 盒圖';
+        boxEl.setAttribute('data-full', boxSrc);
+        boxEl.title = '點擊放大';
+        boxEl.hidden = false;
+      } else {
+        boxEl.removeAttribute('src');
+        boxEl.alt = r.set.code;
+        boxEl.hidden = true;
+      }
+    }
 
     // Toggle buttons
     const togS = $('togShrink');
@@ -2624,7 +2747,15 @@
     togS.classList.toggle('active', landDenom === 'shrink');
     togN.classList.toggle('active', landDenom === 'ns');
     const hasNS = setHasNsLanded(r.set);
+    const hasS = !!(r.set && r.set.landed && r.set.landed.shrink && Number(r.set.landed.shrink.landed_yen) > 0);
     togN.disabled = !hasNS;
+    togS.disabled = !hasS;
+    togN.classList.toggle('is-unavailable', !hasNS);
+    togS.classList.toggle('is-unavailable', !hasS);
+    togN.textContent = hasNS ? '無膜' : '無膜 —';
+    togS.textContent = hasS ? '有膜' : '有膜 —';
+    togN.title = hasNS ? '用無膜落地價做分母' : '此系列沒有無膜落地價，不能選';
+    togS.title = hasS ? '用有膜落地價做分母' : '此系列沒有有膜落地價，不能選';
     renderLotTip(r.set);
 
     function metricHTML(label, ratio, yen, missingNote) {
@@ -2715,7 +2846,7 @@
     }
 
     const gemAskNote = r.noCards
-      ? '此系列有有膜／無膜落地價，但尚未入單卡 Grade A，回收比例同其他假设方法顯示 —。'
+      ? '此系列有有膜／無膜落地價，但尚未入單卡 Grade A，回收比例同其他假設方法顯示 —。'
       : (psaMissing && cgcMissing)
       ? '此系列尚無足夠 PSA／CGC 掛牌＋gem 資料（grade 池 &lt;3 張），A+PSA／A+CGC 顯示 —；Gem 折扣／Ask 乘數目前無作用。'
       : (psaMissing
@@ -2743,10 +2874,14 @@
         const pct = yen != null ? ((yen / landRef) * 100).toFixed(0) : '—';
         const thumb = cardThumb(c.set, c.num);
         const dname = displayCardName(c);
+        const fallback = c.set + ' #' + c.num;
+        const artInner = thumb
+          ? ('<img class="card-thumb js-art" src="' + thumb + '" alt="' + escapeHtml(dname) + '" width="80" height="112" loading="lazy" decoding="async" fetchpriority="low" data-full="' + thumb + '" data-fallback="' + escapeHtml(fallback) + '" />')
+          : ('<span class="art-fallback">' + escapeHtml(fallback) + '</span>');
         return `<article class="chase-tile">
-          <div class="chase-art">
+          <div class="chase-art${thumb ? '' : ' is-fallback'}">
             <span class="chase-rank">${i + 1}</span>
-            <img class="card-thumb" src="${thumb}" alt="${escapeHtml(dname)}" width="80" height="112" loading="lazy" decoding="async" fetchpriority="low" data-full="${thumb}" />
+            ${artInner}
           </div>
           <div class="chase-name">${escapeHtml(dname)} <span class="tiny">#${c.num}</span></div>
           <div class="chase-meta">
@@ -2765,9 +2900,11 @@
     } else {
       const topName = displayCardName(top);
       const topYen = evRawYen(top);
-      const ripBetter = (r.ratiosS && r.ratiosS.GA >= traffic.good) || (r.ratiosNS && r.ratiosNS.GA >= traffic.good);
+      const activeHint = activeRatios(r);
+      const ripBetter = activeHint.ratios && activeHint.ratios.GA >= traffic.good;
+      const hintLand = activeHint.land || landRef;
       if (ripBetter) {
-        hint = `粗略參考：100% Grade A（買入價）回收比例到綠色帶（≥55%），仍然低過打和嘅 100%。喜歡開包可以當娛樂開。若只鎖定「${topName}」一張，仍可先比單卡 ${fmtHkdFromYen(topYen)} vs 落地盒 ${fmtHkdFromYen(landRef)}。`;
+        hint = `粗略參考：目前${activeHint.label}的 100% Grade A（買入價）回收比例到綠色帶（≥55%），仍然低過打和嘅 100%。喜歡開包可以當娛樂開。若只鎖定「${topName}」一張，仍可先比單卡 ${fmtHkdFromYen(topYen)} vs ${activeHint.label}落地盒 ${fmtHkdFromYen(hintLand)}。`;
       } else if (topYen != null && topYen / landRef >= 0.4) {
         hint = `粗略建議：大頭卡「${topName}」單卡已約落地盒的 ${((topYen / landRef) * 100).toFixed(0)}%。只追該卡 → 優先考慮買單卡；想開一盒碰運氣再開盒。`;
       } else {
@@ -2782,6 +2919,7 @@
     renderToc();
     renderMain();
     if (isAllEvOpen()) renderAllEvTable();
+    syncStickyOffset();
   }
 
   ['gemDisc', 'askDisc'].forEach((id) => {
@@ -2901,7 +3039,7 @@
       '預期回收比例 ' + fmtPct(gaRatio),
       '100%＝打和；55% 唔等於賺 55%（未計其他成本，淨額約 −45%）',
       '有膜 ' + gaS + ' · 無膜 ' + gaNS,
-      '其他假设方法：Grade A（打折） ' + hair + ' · A+PSA ' + psa + ' · A+CGC ' + cgc,
+      '其他假設方法：Grade A（打折） ' + hair + ' · A+PSA ' + psa + ' · A+CGC ' + cgc,
     ];
     const ymd = asOfYmd();
     if (ymd) lines.push('資料 ' + ymd);
@@ -3039,8 +3177,8 @@
     if (mqMobile.matches) {
       if (price.parentNode !== drawer) drawer.insertBefore(price, drawer.firstChild);
       if (actions.parentNode !== drawer) {
-        const row = drawer.querySelector('.sticky-row');
-        drawer.insertBefore(actions, row || null);
+        const alt = drawer.querySelector('.sticky-alt');
+        drawer.insertBefore(actions, alt || null);
       }
       if (adv && adv.parentNode !== drawer) drawer.appendChild(adv);
       setStickyOpen(true);
@@ -3118,14 +3256,34 @@
   updateSetUrl(currentSet);
   placeChrome();
   render();
+  function syncStickyOffset() {
+    const pin = $('stickyPin');
+    const h = (!pin || (typeof mqMobile !== 'undefined' && mqMobile.matches))
+      ? 0
+      : Math.ceil(pin.getBoundingClientRect().height + 16);
+    document.documentElement.style.setProperty('--sticky-pin-h', h + 'px');
+  }
+  document.addEventListener('error', (e) => {
+    const img = e.target;
+    if (!img || img.tagName !== 'IMG' || !img.classList || !img.classList.contains('js-art')) return;
+    const label = img.getAttribute('data-fallback') || '';
+    const span = document.createElement('span');
+    span.className = 'art-fallback';
+    span.textContent = label;
+    const art = img.closest ? img.closest('.chase-art') : null;
+    if (art) art.classList.add('is-fallback');
+    if (img.parentNode) img.replaceWith(span);
+  }, true);
+  window.addEventListener('resize', syncStickyOffset);
   const methodPanel = document.getElementById('method');
   function openMethodIfHash() {
     if (!methodPanel || location.hash !== '#method') return;
-    methodPanel.open = true;
+    syncStickyOffset();
     requestAnimationFrame(() => {
       methodPanel.scrollIntoView({ block: 'start', behavior: 'auto' });
     });
   }
+  syncStickyOffset();
   openMethodIfHash();
   window.addEventListener('hashchange', openMethodIfHash);
 })();

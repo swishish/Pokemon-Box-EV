@@ -6,14 +6,14 @@
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
 <meta http-equiv="Pragma" content="no-cache" />
 <meta http-equiv="Expires" content="0" />
-<title>日版 PSA10</title>
+<title>日版 PSA10 v1.35.0</title>
 <meta name="description" content="日版寶可夢 TCG PSA10 廣度基準：復古／中世代／現行 N 隨流動性篩選浮動，另加特典與 Tag Team 姊妹籃子。等權／流動性／價格／無 cap 疊加。靜態快照，非正式投資建議。" />
 <meta property="og:site_name" content="日版 PSA10 基準" />
 <meta property="og:title" content="日版 PSA10" />
 <meta property="og:description" content="日版 PSA10 廣度基準：復古／中世代／現行。EN Base 是同頁監察／旁路。靜態快照，非正式投資建議。" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://swishish.github.io/Pokemon-Box-EV/market-jp-psa10-bench.html" />
-<meta property="og:image" content="https://swishish.github.io/Pokemon-Box-EV/og-psa10-bench-v2.png?v=1.32.2" />
+<meta property="og:image" content="https://swishish.github.io/Pokemon-Box-EV/og-psa10-bench-v2.png?v=1.35.0" />
 <meta property="og:image:alt" content="日版 PSA10" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
@@ -21,11 +21,11 @@
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="日版 PSA10" />
 <meta name="twitter:description" content="日版 PSA10。英文 Base 只作同圖對照，完整四條在英文 Base。" />
-<meta name="twitter:image" content="https://swishish.github.io/Pokemon-Box-EV/og-psa10-bench-v2.png?v=1.32.2" />
+<meta name="twitter:image" content="https://swishish.github.io/Pokemon-Box-EV/og-psa10-bench-v2.png?v=1.35.0" />
 <meta name="twitter:image:alt" content="日版 PSA10" />
 <link rel="canonical" href="https://swishish.github.io/Pokemon-Box-EV/market-jp-psa10-bench.html" />
 <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-<link rel="stylesheet" href="./css/freshness-badge.css?v=1.33.3" />
+<link rel="stylesheet" href="./css/freshness-badge.css?v=1.35.0" />
 <style>
   :root {
     --bg: #faf6ef;
@@ -283,27 +283,19 @@
     color: var(--muted);
     min-width: 0;
   }
-  .range-form input[type="date"] {
+  .range-form input.iso-date {
     font: inherit;
     font-size: .72rem;
     font-weight: 700;
     border: var(--bw) solid var(--ink);
     border-radius: 8px;
-    padding: 4px 1.6rem 4px 6px;
+    padding: 4px 6px;
     background: var(--card);
     color: var(--ink);
     min-width: 0;
     width: 9.4rem;
     max-width: 11.5rem;
     position: relative;
-  }
-  .range-form input[type="date"]::-webkit-calendar-picker-indicator {
-    position: absolute;
-    right: 4px;
-    top: 0;
-    bottom: 0;
-    margin: auto;
-    cursor: pointer;
   }
   .kicker { font-size: .72rem; color: var(--muted); font-weight: 650; }
   .metrics {
@@ -552,6 +544,83 @@
     touch-action: pan-x pan-y pinch-zoom;
   }
   .table-wrap table { width: 100%; min-width: 42rem; }
+  .art-fallback {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 2.4rem;
+    max-width: 4.2rem;
+    padding: 2px 4px;
+    border-radius: 4px;
+    border: 1.5px solid var(--ink);
+    background: var(--bg-2);
+    color: var(--ink);
+    font-size: .62rem;
+    font-weight: 800;
+    line-height: 1.15;
+    text-align: center;
+  }
+  @media (max-width: 720px) {
+    .basket-table-wrap {
+      overflow: hidden;
+      width: 100%;
+      max-width: calc(100vw - 28px);
+    }
+    .basket-table-wrap table,
+    .basket-table-wrap tbody,
+    .basket-table-wrap tr,
+    .basket-table-wrap td {
+      display: block;
+      width: 100% !important;
+      max-width: 100% !important;
+      min-width: 0 !important;
+      box-sizing: border-box;
+    }
+    .basket-table-wrap td { display: flex; }
+    .basket-table-wrap thead { display: none; }
+    .basket-table-wrap tr {
+      display: block;
+      width: auto;
+      max-width: 100%;
+      min-width: 0;
+      border: var(--bw) solid var(--ink);
+      border-radius: 10px;
+      margin: 0 0 8px;
+      padding: 8px 10px 6px;
+      background: var(--card);
+      box-sizing: border-box;
+    }
+    .basket-table-wrap td {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      border: 0;
+      padding: 3px 0;
+      min-width: 0;
+      max-width: 100%;
+      white-space: normal;
+      text-align: left;
+    }
+    .basket-table-wrap td.num::before {
+      content: attr(data-label);
+      flex: 1 1 auto;
+      font-weight: 700;
+      color: var(--muted);
+    }
+    .basket-table-wrap td.num b {
+      flex: 0 0 auto;
+      margin-left: auto;
+      font-weight: 800;
+      font-variant-numeric: tabular-nums;
+    }
+    .basket-table-wrap td.name-cell,
+    .basket-table-wrap .name-cell {
+      display: block;
+      min-width: 0;
+      text-align: left;
+    }
+  }
   .movers .table-wrap table { min-width: 22rem; }
   .spark-wrap { position: relative; margin-top: 8px; min-width: 0; overflow: visible; }
   .spark { width: 100%; height: 100px; display: block; cursor: crosshair; touch-action: none; }
@@ -677,15 +746,15 @@
     .en-base-wrap .series-tabs { grid-template-columns: 1fr 1fr; }
   }
 </style>
-<link rel="stylesheet" href="./css/site-nav.css?v=1.34.0" />
+<link rel="stylesheet" href="./css/site-nav.css?v=1.35.0" />
 </head>
 <body>
 <header>
   <div class="header-inner">
     <div class="header-top">
-      <h1><a class="home-title" href="./index.html" title="返回首頁" aria-label="返回首頁 日盒開盒值不值？"><span class="poke-mark" aria-hidden="true"></span> 日盒開盒值不值？</a> <span class="pill">v1.33.3</span></h1>
+      <h1><a class="home-title" href="./index.html" title="返回首頁 日盒開盒值不值？" aria-label="日版 PSA10，返回首頁"><span class="poke-mark" aria-hidden="true"></span> 日版 PSA10</a> <span class="pill">v1.35.0</span></h1>
       <nav class="header-nav" data-site-nav aria-label="站內導覽"></nav>
-<script src="./js/site-nav.js?v=1.34.0"></script>
+<script src="./js/site-nav.js?v=1.35.0"></script>
     </div>
     <p>日版 PSA10 · 綜合／復古／日版 SM＋劍盾／現行 · 靜態快照</p>
     <div class="fresh-badge" id="freshBadge" role="status" aria-live="polite">
@@ -732,10 +801,10 @@
         <button type="button" class="period-btn" data-period="YTD" disabled aria-selected="false">YTD</button>
         <button type="button" class="period-btn" data-period="ALL" disabled aria-selected="false" title="全部已有日期">All</button>
       </div>
-      <form class="range-form" id="rangeForm">
-        <label>由 <input type="date" id="rangeFrom" name="from" /></label>
+      <form class="range-form" id="rangeForm" aria-label="圖表期間">
+        <label>圖表由 <input type="text" class="iso-date" inputmode="numeric" placeholder="YYYY-MM-DD" autocomplete="off" spellcheck="false" maxlength="10" id="rangeFrom" name="from" aria-label="圖表起始日 YYYY-MM-DD" /></label>
         <span class="range-end">
-          <label>至 <input type="date" id="rangeTo" name="to" /></label>
+          <label>至 <input type="text" class="iso-date" inputmode="numeric" placeholder="YYYY-MM-DD" autocomplete="off" spellcheck="false" maxlength="10" id="rangeTo" name="to" aria-label="圖表結束日 YYYY-MM-DD" /></label>
           <button type="submit" class="period-btn" id="rangeApply">自訂</button>
         </span>
       </form>
@@ -759,9 +828,10 @@
   <div class="movers-period" id="moversPeriod">
     <p class="tiny jp-mover-note" id="jpMoverNote" style="margin:0 0 8px">漲跌榜＝當日有 PSA10 刊價的原價變動（未 clip）；指數本身已對缺口重入與 ±25% 封頂。</p>
     <p class="tiny en-mover-note" id="enMoverNote" style="margin:0 0 8px" hidden>漲跌榜＝上一筆 TCGPlayer Market 日線（TickerMint）。不是 PSA10，也不是日圓。圖表期間可以更長，榜仍是 1D。</p>
+    <p class="tiny jp-movers-ui">漲跌榜期間與上方圖表期間是兩組按鈕，不會跟著圖表自動改。日期用 YYYY-MM-DD。</p>
     <div class="movers-period-row jp-movers-ui">
       <div class="movers-period-main">
-        <span class="kicker">期間 Period</span>
+        <span class="kicker">漲跌榜期間</span>
         <div class="period-picker" id="moverPicker" role="group" aria-label="漲跌榜期間">
           <button type="button" class="period-btn" data-mover="1D" aria-pressed="true">1D</button>
           <button type="button" class="period-btn" data-mover="5D" aria-pressed="false">5D</button>
@@ -770,10 +840,10 @@
           <button type="button" class="period-btn" data-mover="YTD" aria-pressed="false">YTD</button>
         </div>
       </div>
-      <form class="range-form" id="moversRangeForm">
-        <label>由 <input type="date" id="moversRangeFrom" name="movers-from" /></label>
+      <form class="range-form" id="moversRangeForm" aria-label="漲跌榜自訂期間">
+        <label>漲跌榜由 <input type="text" class="iso-date" inputmode="numeric" placeholder="YYYY-MM-DD" autocomplete="off" spellcheck="false" maxlength="10" id="moversRangeFrom" name="movers-from" aria-label="漲跌榜起始日 YYYY-MM-DD" /></label>
         <span class="range-end">
-          <label>至 <input type="date" id="moversRangeTo" name="movers-to" /></label>
+          <label>至 <input type="text" class="iso-date" inputmode="numeric" placeholder="YYYY-MM-DD" autocomplete="off" spellcheck="false" maxlength="10" id="moversRangeTo" name="movers-to" /></label>
           <button type="submit" class="period-btn" id="moversRangeApply">自訂</button>
         </span>
       </form>
@@ -858,24 +928,23 @@
   </div>
 
   <div class="disclaimer" id="disclaimer">
-    <p><b>資料來源：</b>日版六條（主指數）是 SNKRDUNK 日站公開 PSA10 成交圖價。英文 Base 四條只可選疊在同一張圖（完整指數在英文 Base）：TCGPlayer Market（每日 TCGCSV，歷史 <a href="https://tickermint.cards/developers/pokemon" target="_blank" rel="noopener">TickerMint</a>），可另疊 PriceCharting 月線。這頁是 GitHub Pages 靜態 JSON，瀏覽器<b>不會</b>替你下單／出價。數字可能延遲或不準；<b>不是</b>投資建議。</p>
-    <p>Pokémon 與相關名稱為其權利人商標。本頁為獨立粉絲工具，與 Nintendo／The Pokémon Company／SNKRDUNK／PSA 無關。請只瀏覽行情，不要用自動化去買／Bid／留言。</p>
+    <p>資料來源：SNKRDUNK 公開 PSA10 成交圖；英文 Base 對照是 TCGPlayer／TickerMint。靜態快照，非正式投資建議。</p>
   </div>
 </main>
-<footer>日盒 EV 小算盤 · JP PSA10 基準 · Snapshot 靜態資料 · 非正式投資建議 · 來源 <a href="https://snkrdunk.com/" target="_blank" rel="noopener">SNKRDUNK</a> · EN Base 歷史 <a href="https://tickermint.cards/developers/pokemon" target="_blank" rel="noopener">TickerMint</a> · <a href="./index.html">首頁</a> · <a href="./calc.html">開盒 EV</a> · <a href="./chase-fit.html">Chase 公允值</a> · <a href="./market-en.html">英文市況</a> · <a href="./market-vintage.html">英文 Base</a></footer>
+<footer>日盒 EV 小算盤 <b>v1.35.0</b> · JP PSA10 基準 · Snapshot 靜態資料 · 非正式投資建議 · Pokémon 與相關名稱為其權利人商標。本頁為獨立粉絲工具，與 Nintendo／The Pokémon Company／SNKRDUNK／PSA 無關。請只瀏覽行情，不要用自動化去買／Bid／留言。 · 來源 <a href="https://snkrdunk.com/" target="_blank" rel="noopener">SNKRDUNK</a> · EN Base 歷史 <a href="https://tickermint.cards/developers/pokemon" target="_blank" rel="noopener">TickerMint</a> · <a href="./index.html">首頁</a> · <a href="./calc.html">開盒 EV</a> · <a href="./chase-fit.html">Chase 公允值</a> · <a href="./market-en.html">英文市況</a> · <a href="./market-vintage.html">英文 Base</a></footer>
 
-<script src="./js/freshness-badge.js?v=1.33.3"></script>
-<script src="./js/spark-tip.js?v=1.33.3"></script>
-<script src="./js/jp-psa10-ui.js?v=1.34.1"></script>
-<script src="./data/market-jp-psa10-bench/latest.js?v=1.33.3"></script>
-<script src="./data/market-jp-psa10-bench/history.js?v=1.33.3"></script>
-<script src="./data/market-vintage/latest.js?v=1.33.3"></script>
-<script src="./data/market-vintage/history.js?v=1.33.3"></script>
-<script src="./data/market-vintage-pc/latest.js?v=1.33.3"></script>
-<script src="./data/market-vintage-pc/history.js?v=1.33.3"></script>
+<script src="./js/freshness-badge.js?v=1.35.0"></script>
+<script src="./js/spark-tip.js?v=1.35.0"></script>
+<script src="./js/jp-psa10-ui.js?v=1.35.0"></script>
+<script src="./data/market-jp-psa10-bench/latest.js?v=1.35.0"></script>
+<script src="./data/market-jp-psa10-bench/history.js?v=1.35.0"></script>
+<script src="./data/market-vintage/latest.js?v=1.35.0"></script>
+<script src="./data/market-vintage/history.js?v=1.35.0"></script>
+<script src="./data/market-vintage-pc/latest.js?v=1.35.0"></script>
+<script src="./data/market-vintage-pc/history.js?v=1.35.0"></script>
 <script>
 (async function () {
-  const VERSION = '1.33.3';
+  const VERSION = '1.35.0';
   const ORDER = ['composite', 'vintage', 'modern', 'current', 'promo', 'midera'];
   const SERIES = {
     equal: { id: 'equal', name: '等權', color: '#141414' },
@@ -1350,6 +1419,14 @@
     note.textContent = w.length
       ? ('圖 ' + w[0].date + ' → ' + w[w.length - 1].date + ' · ' + w.length + ' 日 · 柱＝當日有 PSA10 刊價張數')
       : '';
+    if (periodState.period !== 'CUSTOM') {
+      const fromEl = $('rangeFrom');
+      const toEl = $('rangeTo');
+      const from = (ret && ret.available && ret.from) || (w[0] && w[0].date) || '';
+      const to = (ret && ret.available && ret.to) || (w.length ? w[w.length - 1].date : '') || '';
+      if (fromEl && from) fromEl.value = from;
+      if (toEl && to) toEl.value = to;
+    }
   }
 
   function enablePeriods() {
@@ -1381,14 +1458,23 @@
     }
   }
 
+  function artLabel(row) {
+    const num = row && (row.number || row.num) ? String(row.number || row.num).replace(/^#/, '') : '';
+    const set = row && (row.setCode || row.set || '') || '';
+    const bits = [set, num ? ('#' + num) : ''].filter(Boolean);
+    return bits.join(' ') || '無圖';
+  }
+  function artHtml(row) {
+    const label = artLabel(row);
+    if (!row || !row.image) return '<span class="art-fallback">' + escapeHtml(label) + '</span>';
+    return '<img class="card-thumb js-art" src="' + escapeHtml(row.image) + '" alt="" width="32" height="44" loading="lazy" decoding="async" data-fallback="' + escapeHtml(label) + '" />';
+  }
   function moverRows(list) {
     if (!list || !list.length) {
       return '<tr><td colspan="4" class="tiny">N/A（要有上一交易日）</td></tr>';
     }
     return list.map((row) => {
-      const img = row.image
-        ? '<img class="card-thumb" src="' + escapeHtml(row.image) + '" alt="" width="32" height="44" loading="lazy" decoding="async" />'
-        : '';
+      const img = artHtml(row);
       const name = escapeHtml(cardLabel(row));
       const href = row.url ? '<a href="' + escapeHtml(row.url) + '" target="_blank" rel="noopener">' + name + '</a>' : name;
       return '<tr><td>' + img + '</td><td class="name-cell">' + href + '</td><td class="num">' +
@@ -1521,22 +1607,27 @@
     const blob = cur();
     const basket = blob.constituents || [];
     $('basketCountPill').textContent = String(basket.length);
+    function wgt(n) {
+      if (n == null || Number.isNaN(Number(n))) return '—';
+      const v = Number(n);
+      return Math.abs(v) >= 1000
+        ? v.toLocaleString('en-US', { maximumFractionDigits: 2 })
+        : v.toFixed(2);
+    }
     $('basketBody').innerHTML = basket.map((row, i) => {
-      const img = row.image
-        ? '<img class="card-thumb" src="' + escapeHtml(row.image) + '" alt="" width="32" height="44" loading="lazy" decoding="async" />'
-        : '';
+      const img = artHtml(row);
       const name = escapeHtml(cardLabel(row));
       const href = row.url ? '<a href="' + escapeHtml(row.url) + '" target="_blank" rel="noopener">' + name + '</a>' : name;
       const setBits = [row.setName || row.setCode, row.era, row.promo ? 'PROMO' : '', row.midera ? '日版 Tag Team' : '']
         .filter(Boolean).join(' · ');
-      return '<tr><td class="num">' + (i + 1) + '</td><td>' + img + '</td><td class="name-cell">' + href +
+      return '<tr><td class="num" data-label="#"><b>' + (i + 1) + '</b></td><td>' + img + '</td><td class="name-cell">' + href +
         (setBits ? '<div class="tiny">' + escapeHtml(setBits) + '</div>' : '') +
-        '</td><td class="num">' + fmtHkdFromYen(row.price) + '</td><td class="num">' +
-        (row.equalWeight != null ? Number(row.equalWeight).toFixed(2) : '—') +
-        '</td><td class="num">' + (row.liquidityWeight != null ? Number(row.liquidityWeight).toFixed(2) : '—') +
-        '</td><td class="num">' + (row.priceWeight != null ? Number(row.priceWeight).toFixed(2) : '—') +
-        '</td><td class="num">' + (row.priceNoCapWeight != null ? Number(row.priceNoCapWeight).toFixed(2) : '—') +
-        '</td><td class="num">' + (row.prints30 != null ? row.prints30 : '—') + '</td></tr>';
+        '</td><td class="num" data-label="HK$ PSA10"><b>' + fmtHkdFromYen(row.price) + '</b></td><td class="num" data-label="等權%"><b>' +
+        wgt(row.equalWeight) +
+        '</b></td><td class="num" data-label="流動%"><b>' + wgt(row.liquidityWeight) +
+        '</b></td><td class="num" data-label="價格%"><b>' + wgt(row.priceWeight) +
+        '</b></td><td class="num" data-label="無cap%"><b>' + wgt(row.priceNoCapWeight) +
+        '</b></td><td class="num" data-label="30D刊價"><b>' + (row.prints30 != null ? Number(row.prints30).toLocaleString('en-US') : '—') + '</b></td></tr>';
     }).join('') || '<tr><td colspan="9" class="tiny">籃子尚未建立</td></tr>';
   }
 
@@ -1939,6 +2030,14 @@
       paint();
     });
   }
+  document.addEventListener('error', (e) => {
+    const img = e.target;
+    if (!img || img.tagName !== 'IMG' || !img.classList || !img.classList.contains('js-art')) return;
+    const span = document.createElement('span');
+    span.className = 'art-fallback';
+    span.textContent = img.getAttribute('data-fallback') || '無圖';
+    if (img.parentNode) img.replaceWith(span);
+  }, true);
   window.addEventListener('hashchange', () => {
     const parsed = parseBenchHash(location.hash || '');
     if (parsed.en && (!VIN || !VIN.indexes || !VIN.indexes[parsed.en])) return;
