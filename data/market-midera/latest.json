@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-10T09:47:56.041394+00:00",
-  "sourceStamp": "2026-12-09T20:06:35+0000",
-  "asOfDate": "2026-12-09",
+  "generated": "2026-12-11T10:57:39.098957+00:00",
+  "sourceStamp": "2026-12-10T20:05:21+0000",
+  "asOfDate": "2026-12-10",
   "priceSource": "TCGplayer Market Price (TickerMint history + TCGCSV daily snap)",
   "universe": "English DP→SM raw / ungraded chase singles (TCGPlayer Market, NM)",
   "staleDays": 70,
@@ -9,58 +9,49 @@
   "name": "Mid-era Top 50",
   "nameZh": "中世代 Top 50",
   "era": "DP-SM",
-  "index": 5034.59,
-  "prevIndex": 5030.67,
-  "change": 3.92,
-  "changePct": 0.08,
+  "index": 5003.3,
+  "prevIndex": 5034.59,
+  "change": -31.29,
+  "changePct": -0.62,
   "changeLabel": "vs previous snapshot",
   "divisor": 8.79424742687378,
   "baseValue": 1000.0,
   "baseDate": "2024-02-08",
   "listedCount": 50,
   "constituentCount": 50,
-  "totalValue": 44275.43,
+  "totalValue": 44000.25,
   "pricedToday": 50,
   "listedUnpriced": [],
   "breadth": {
     "available": true,
-    "advancing": 3,
-    "declining": 0,
-    "unchanged": 47
+    "advancing": 1,
+    "declining": 1,
+    "unchanged": 48
   },
   "gainers": [
     {
-      "id": "183964",
-      "name": "Magikarp & Wailord GX (Alternate Full Art)",
-      "number": "161/181",
-      "image": "https://tcgplayer-cdn.tcgplayer.com/product/183964_200w.jpg",
-      "setName": "SM - Team Up",
-      "price": 984.38,
-      "prevPrice": 968.07,
-      "changePct": 1.68
-    },
-    {
-      "id": "98141",
-      "name": "M Rayquaza EX (105 Full Art)",
-      "number": "105/108",
-      "image": "https://tcgplayer-cdn.tcgplayer.com/product/98141_200w.jpg",
-      "setName": "XY - Roaring Skies",
-      "price": 718.47,
-      "prevPrice": 706.72,
-      "changePct": 1.66
-    },
-    {
-      "id": "201334",
-      "name": "Blastoise & Piplup GX (Alternate Full Art)",
-      "number": "215/236",
-      "image": "https://tcgplayer-cdn.tcgplayer.com/product/201334_200w.jpg",
-      "setName": "SM - Cosmic Eclipse",
-      "price": 517.67,
-      "prevPrice": 511.27,
-      "changePct": 1.25
+      "id": "84758",
+      "name": "Deoxys (Shiny)",
+      "number": "SL1",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84758_200w.jpg",
+      "setName": "Call of Legends",
+      "price": 1200.0,
+      "prevPrice": 850.0,
+      "changePct": 41.18
     }
   ],
-  "losers": [],
+  "losers": [
+    {
+      "id": "183899",
+      "name": "Latias & Latios GX (Alternate Full Art)",
+      "number": "170/181",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/183899_200w.jpg",
+      "setName": "SM - Team Up",
+      "price": 4141.06,
+      "prevPrice": 4766.24,
+      "changePct": -13.12
+    }
+  ],
   "top": [
     {
       "rank": 1,
@@ -69,7 +60,7 @@
       "number": "170/181",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/183899_200w.jpg",
       "setName": "SM - Team Up",
-      "price": 4766.24,
+      "price": 4141.06,
       "rarity": "Ultra Rare"
     },
     {
@@ -94,6 +85,16 @@
     },
     {
       "rank": 4,
+      "id": "84758",
+      "name": "Deoxys (Shiny)",
+      "number": "SL1",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84758_200w.jpg",
+      "setName": "Call of Legends",
+      "price": 1200.0,
+      "rarity": "Shiny Holo Rare"
+    },
+    {
+      "rank": 5,
       "id": "90135",
       "name": "Ultra Ball",
       "number": "122/116",
@@ -103,7 +104,7 @@
       "rarity": "Secret Rare"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "101520",
       "name": "M Rayquaza EX (Shiny Full Art)",
       "number": "98/98",
@@ -113,7 +114,7 @@
       "rarity": "Ultra Rare"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "83897",
       "name": "Blastoise",
       "number": "137/135",
@@ -123,7 +124,7 @@
       "rarity": "Secret Rare"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": "88628",
       "name": "Rayquaza",
       "number": "20/95",
@@ -133,7 +134,7 @@
       "rarity": "Holo Rare"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "94689",
       "name": "Dialga EX (122 Secret Rare)",
       "number": "122/119",
@@ -143,23 +144,13 @@
       "rarity": "Secret Rare"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "id": "89397",
       "name": "Snorlax Lv.X",
       "number": "111/111",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/89397_200w.jpg",
       "setName": "Rising Rivals",
       "price": 999.99,
-      "rarity": "Ultra Rare"
-    },
-    {
-      "rank": 10,
-      "id": "183964",
-      "name": "Magikarp & Wailord GX (Alternate Full Art)",
-      "number": "161/181",
-      "image": "https://tcgplayer-cdn.tcgplayer.com/product/183964_200w.jpg",
-      "setName": "SM - Team Up",
-      "price": 984.38,
       "rarity": "Ultra Rare"
     }
   ],
@@ -520,7 +511,7 @@
       "number": "170/181",
       "rarity": "Ultra Rare",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/183899_200w.jpg",
-      "price": 4766.24,
+      "price": 4141.06,
       "printing": "Holofoil",
       "carried": false
     },
@@ -590,7 +581,7 @@
       "number": "SL1",
       "rarity": "Shiny Holo Rare",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/84758_200w.jpg",
-      "price": 850.0,
+      "price": 1200.0,
       "printing": "Holofoil",
       "carried": false
     },
@@ -675,11 +666,11 @@
       "setName": "SM - Team Up",
       "setId": "2377",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/183899_200w.jpg",
-      "price": 4766.24,
+      "price": 4141.06,
       "prevPrice": 4766.24,
-      "changePct": 0.0,
+      "changePct": -13.12,
       "printing": "Holofoil",
-      "pricedAsOf": "2026-12-09",
+      "pricedAsOf": "2026-12-10",
       "carried": false
     },
     {
@@ -695,7 +686,7 @@
       "prevPrice": 3010.39,
       "changePct": 0.0,
       "printing": "Holofoil",
-      "pricedAsOf": "2026-12-09",
+      "pricedAsOf": "2026-12-10",
       "carried": false
     },
     {
@@ -711,11 +702,27 @@
       "prevPrice": 2658.06,
       "changePct": 0.0,
       "printing": "Holofoil",
-      "pricedAsOf": "2026-12-09",
+      "pricedAsOf": "2026-12-10",
       "carried": false
     },
     {
       "rank": 4,
+      "id": "84758",
+      "name": "Deoxys (Shiny)",
+      "number": "SL1",
+      "rarity": "Shiny Holo Rare",
+      "setName": "Call of Legends",
+      "setId": "1415",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84758_200w.jpg",
+      "price": 1200.0,
+      "prevPrice": 850.0,
+      "changePct": 41.18,
+      "printing": "Holofoil",
+      "pricedAsOf": "2026-12-10",
+      "carried": false
+    },
+    {
+      "rank": 5,
       "id": "90135",
       "name": "Ultra Ball",
       "number": "122/116",
@@ -727,11 +734,11 @@
       "prevPrice": 1199.51,
       "changePct": 0.0,
       "printing": "Holofoil",
-      "pricedAsOf": "2026-12-09",
+      "pricedAsOf": "2026-12-10",
       "carried": false
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "101520",
       "name": "M Rayquaza EX (Shiny Full Art)",
       "number": "98/98",
@@ -743,11 +750,11 @@
       "prevPrice": 1102.88,
       "changePct": 0.0,
       "printing": "Holofoil",
-      "pricedAsOf": "2026-12-09",
+      "pricedAsOf": "2026-12-10",
       "carried": false
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "83897",
       "name": "Blastoise",
       "number": "137/135",
@@ -759,11 +766,11 @@
       "prevPrice": 1099.98,
       "changePct": 0.0,
       "printing": "Holofoil",
-      "pricedAsOf": "2026-12-09",
+      "pricedAsOf": "2026-12-10",
       "carried": false
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": "88628",
       "name": "Rayquaza",
       "number": "20/95",
@@ -775,11 +782,11 @@
       "prevPrice": 1078.28,
       "changePct": 0.0,
       "printing": "Holofoil",
-      "pricedAsOf": "2026-12-09",
+      "pricedAsOf": "2026-12-10",
       "carried": false
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "94689",
       "name": "Dialga EX (122 Secret Rare)",
       "number": "122/119",
@@ -791,11 +798,11 @@
       "prevPrice": 1053.88,
       "changePct": 0.0,
       "printing": "Holofoil",
-      "pricedAsOf": "2026-12-09",
+      "pricedAsOf": "2026-12-10",
       "carried": false
     },
     {
-      "rank": 9,
+      "rank": 10,
       "id": "89397",
       "name": "Snorlax Lv.X",
       "number": "111/111",
@@ -807,11 +814,11 @@
       "prevPrice": 999.99,
       "changePct": 0.0,
       "printing": "Holofoil",
-      "pricedAsOf": "2026-12-09",
+      "pricedAsOf": "2026-12-10",
       "carried": false
     },
     {
-      "rank": 10,
+      "rank": 11,
       "id": "183964",
       "name": "Magikarp & Wailord GX (Alternate Full Art)",
       "number": "161/181",
@@ -820,14 +827,14 @@
       "setId": "2377",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/183964_200w.jpg",
       "price": 984.38,
-      "prevPrice": 968.07,
-      "changePct": 1.68,
+      "prevPrice": 984.38,
+      "changePct": 0.0,
       "printing": "Holofoil",
-      "pricedAsOf": "2026-12-09",
+      "pricedAsOf": "2026-12-10",
       "carried": false
     },
     {
-      "rank": 11,
+      "rank": 12,
       "id": "85638",
       "name": "Gardevoir",
       "number": "109/108",
@@ -839,11 +846,11 @@
       "prevPrice": 946.33,
       "changePct": 0.0,
       "printing": "Holofoil",
-      "pricedAsOf": "2026-12-09",
+      "pricedAsOf": "2026-12-10",
       "carried": false
     },
     {
-      "rank": 12,
+      "rank": 13,
       "id": "84777",
       "name": "Deoxys EX (Team Plasma) (Full Art)",
       "number": "111/116",
@@ -855,11 +862,11 @@
       "prevPrice": 903.82,
       "changePct": 0.0,
       "printing": "Holofoil",
-      "pricedAsOf": "2026-12-09",
+      "pricedAsOf": "2026-12-10",
       "carried": false
     },
     {
-      "rank": 13,
+      "rank": 14,
       "id": "83857",
       "name": "Black Kyurem EX (145 Full Art)",
       "number": "145/149",
@@ -871,23 +878,7 @@
       "prevPrice": 900.96,
       "changePct": 0.0,
       "printing": "Holofoil",
-      "pricedAsOf": "2026-12-09",
-      "carried": false
-    },
-    {
-      "rank": 14,
-      "id": "84758",
-      "name": "Deoxys (Shiny)",
-      "number": "SL1",
-      "rarity": "Shiny Holo Rare",
-      "setName": "Call of Legends",
-      "setId": "1415",
-      "image": "https://tcgplayer-cdn.tcgplayer.com/product/84758_200w.jpg",
-      "price": 850.0,
-      "prevPrice": 850.0,
-      "changePct": 0.0,
-      "printing": "Holofoil",
-      "pricedAsOf": "2026-12-09",
+      "pricedAsOf": "2026-12-10",
       "carried": false
     },
     {
@@ -903,7 +894,7 @@
       "prevPrice": 841.75,
       "changePct": 0.0,
       "printing": "Holofoil",
-      "pricedAsOf": "2026-12-09",
+      "pricedAsOf": "2026-12-10",
       "carried": false
     },
     {
@@ -919,7 +910,7 @@
       "prevPrice": 841.33,
       "changePct": 0.0,
       "printing": "Holofoil",
-      "pricedAsOf": "2026-12-09",
+      "pricedAsOf": "2026-12-10",
       "carried": false
     },
     {
@@ -935,7 +926,7 @@
       "prevPrice": 827.73,
       "changePct": 0.0,
       "printing": "Holofoil",
-      "pricedAsOf": "2026-12-09",
+      "pricedAsOf": "2026-12-10",
       "carried": false
     },
     {
@@ -951,7 +942,7 @@
       "prevPrice": 822.1,
       "changePct": 0.0,
       "printing": "Holofoil",
-      "pricedAsOf": "2026-12-09",
+      "pricedAsOf": "2026-12-10",
       "carried": false
     },
     {
@@ -967,7 +958,7 @@
       "prevPrice": 793.42,
       "changePct": 0.0,
       "printing": "Holofoil",
-      "pricedAsOf": "2026-12-09",
+      "pricedAsOf": "2026-12-10",
       "carried": false
     },
     {
@@ -983,7 +974,7 @@
       "prevPrice": 776.63,
       "changePct": 0.0,
       "printing": "Holofoil",
-      "pricedAsOf": "2026-12-09",
+      "pricedAsOf": "2026-12-10",
       "carried": false
     },
     {
@@ -999,7 +990,7 @@
       "prevPrice": 749.98,
       "changePct": 0.0,
       "printing": "Holofoil",
-      "pricedAsOf": "2026-12-09",
+      "pricedAsOf": "2026-12-10",
       "carried": false
     },
     {
@@ -1015,7 +1006,7 @@
       "prevPrice": 725.0,
       "changePct": 0.0,
       "printing": "Holofoil",
-      "pricedAsOf": "2026-12-09",
+      "pricedAsOf": "2026-12-10",
       "carried": false
     },
     {
@@ -1028,10 +1019,10 @@
       "setId": "1534",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/98141_200w.jpg",
       "price": 718.47,
-      "prevPrice": 706.72,
-      "changePct": 1.66,
+      "prevPrice": 718.47,
+      "changePct": 0.0,
       "printing": "Holofoil",
-      "pricedAsOf": "2026-12-09",
+      "pricedAsOf": "2026-12-10",
       "carried": false
     },
     {
@@ -1047,7 +1038,7 @@
       "prevPrice": 706.25,
       "changePct": 0.0,
       "printing": "Holofoil",
-      "pricedAsOf": "2026-12-09",
+      "pricedAsOf": "2026-12-10",
       "carried": false
     },
     {
@@ -1063,7 +1054,7 @@
       "prevPrice": 700.0,
       "changePct": 0.0,
       "printing": "Holofoil",
-      "pricedAsOf": "2026-12-09",
+      "pricedAsOf": "2026-12-10",
       "carried": false
     },
     {
@@ -1079,7 +1070,7 @@
       "prevPrice": 699.99,
       "changePct": 0.0,
       "printing": "Holofoil",
-      "pricedAsOf": "2026-12-09",
+      "pricedAsOf": "2026-12-10",
       "carried": false
     },
     {
@@ -1095,7 +1086,7 @@
       "prevPrice": 698.99,
       "changePct": 0.0,
       "printing": "Holofoil",
-      "pricedAsOf": "2026-12-09",
+      "pricedAsOf": "2026-12-10",
       "carried": false
     },
     {
@@ -1111,7 +1102,7 @@
       "prevPrice": 697.99,
       "changePct": 0.0,
       "printing": "Normal",
-      "pricedAsOf": "2026-12-09",
+      "pricedAsOf": "2026-12-10",
       "carried": false
     },
     {
@@ -1127,7 +1118,7 @@
       "prevPrice": 691.12,
       "changePct": 0.0,
       "printing": "Holofoil",
-      "pricedAsOf": "2026-12-09",
+      "pricedAsOf": "2026-12-10",
       "carried": false
     },
     {
@@ -1140,10 +1131,10 @@
       "setId": "2420",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/189316_200w.jpg",
       "price": 672.21,
-      "prevPrice": 672.19,
+      "prevPrice": 672.21,
       "changePct": 0.0,
       "printing": "Holofoil",
-      "pricedAsOf": "2026-12-09",
+      "pricedAsOf": "2026-12-10",
       "carried": false
     },
     {
@@ -1159,7 +1150,7 @@
       "prevPrice": 650.0,
       "changePct": 0.0,
       "printing": "Holofoil",
-      "pricedAsOf": "2026-12-09",
+      "pricedAsOf": "2026-12-10",
       "carried": false
     },
     {
@@ -1175,7 +1166,7 @@
       "prevPrice": 639.59,
       "changePct": 0.0,
       "printing": "Holofoil",
-      "pricedAsOf": "2026-12-09",
+      "pricedAsOf": "2026-12-10",
       "carried": false
     },
     {
@@ -1191,7 +1182,7 @@
       "prevPrice": 630.0,
       "changePct": 0.0,
       "printing": "Holofoil",
-      "pricedAsOf": "2026-12-09",
+      "pricedAsOf": "2026-12-10",
       "carried": false
     },
     {
@@ -1207,7 +1198,7 @@
       "prevPrice": 618.98,
       "changePct": 0.0,
       "printing": "Holofoil",
-      "pricedAsOf": "2026-12-09",
+      "pricedAsOf": "2026-12-10",
       "carried": false
     },
     {
@@ -1223,7 +1214,7 @@
       "prevPrice": 616.99,
       "changePct": 0.0,
       "printing": "Holofoil",
-      "pricedAsOf": "2026-12-09",
+      "pricedAsOf": "2026-12-10",
       "carried": false
     },
     {
@@ -1239,7 +1230,7 @@
       "prevPrice": 599.2,
       "changePct": 0.0,
       "printing": "Holofoil",
-      "pricedAsOf": "2026-12-09",
+      "pricedAsOf": "2026-12-10",
       "carried": false
     },
     {
@@ -1255,7 +1246,7 @@
       "prevPrice": 584.1,
       "changePct": 0.0,
       "printing": "Holofoil",
-      "pricedAsOf": "2026-12-09",
+      "pricedAsOf": "2026-12-10",
       "carried": false
     },
     {
@@ -1271,7 +1262,7 @@
       "prevPrice": 573.31,
       "changePct": 0.0,
       "printing": "Holofoil",
-      "pricedAsOf": "2026-12-09",
+      "pricedAsOf": "2026-12-10",
       "carried": false
     },
     {
@@ -1287,7 +1278,7 @@
       "prevPrice": 561.5,
       "changePct": 0.0,
       "printing": "Holofoil",
-      "pricedAsOf": "2026-12-09",
+      "pricedAsOf": "2026-12-10",
       "carried": false
     },
     {
@@ -1303,7 +1294,7 @@
       "prevPrice": 554.53,
       "changePct": 0.0,
       "printing": "Holofoil",
-      "pricedAsOf": "2026-12-09",
+      "pricedAsOf": "2026-12-10",
       "carried": false
     },
     {
@@ -1319,7 +1310,7 @@
       "prevPrice": 532.24,
       "changePct": 0.0,
       "printing": "Holofoil",
-      "pricedAsOf": "2026-12-09",
+      "pricedAsOf": "2026-12-10",
       "carried": false
     },
     {
@@ -1335,7 +1326,7 @@
       "prevPrice": 527.91,
       "changePct": 0.0,
       "printing": "Holofoil",
-      "pricedAsOf": "2026-12-09",
+      "pricedAsOf": "2026-12-10",
       "carried": false
     },
     {
@@ -1348,10 +1339,10 @@
       "setId": "2534",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/201334_200w.jpg",
       "price": 517.67,
-      "prevPrice": 511.27,
-      "changePct": 1.25,
+      "prevPrice": 517.67,
+      "changePct": 0.0,
       "printing": "Holofoil",
-      "pricedAsOf": "2026-12-09",
+      "pricedAsOf": "2026-12-10",
       "carried": false
     },
     {
@@ -1367,7 +1358,7 @@
       "prevPrice": 514.27,
       "changePct": 0.0,
       "printing": "Holofoil",
-      "pricedAsOf": "2026-12-09",
+      "pricedAsOf": "2026-12-10",
       "carried": false
     },
     {
@@ -1383,7 +1374,7 @@
       "prevPrice": 513.74,
       "changePct": 0.0,
       "printing": "Holofoil",
-      "pricedAsOf": "2026-12-09",
+      "pricedAsOf": "2026-12-10",
       "carried": false
     },
     {
@@ -1399,7 +1390,7 @@
       "prevPrice": 513.09,
       "changePct": 0.0,
       "printing": "Holofoil",
-      "pricedAsOf": "2026-12-09",
+      "pricedAsOf": "2026-12-10",
       "carried": false
     },
     {
@@ -1415,7 +1406,7 @@
       "prevPrice": 499.99,
       "changePct": 0.0,
       "printing": "Reverse Holofoil",
-      "pricedAsOf": "2026-12-09",
+      "pricedAsOf": "2026-12-10",
       "carried": false
     },
     {
@@ -1431,7 +1422,7 @@
       "prevPrice": 499.0,
       "changePct": 0.0,
       "printing": "Holofoil",
-      "pricedAsOf": "2026-12-09",
+      "pricedAsOf": "2026-12-10",
       "carried": false
     },
     {
@@ -1447,7 +1438,7 @@
       "prevPrice": 496.66,
       "changePct": 0.0,
       "printing": "Holofoil",
-      "pricedAsOf": "2026-12-09",
+      "pricedAsOf": "2026-12-10",
       "carried": false
     },
     {
@@ -1463,81 +1454,62 @@
       "prevPrice": 115.0,
       "changePct": 0.0,
       "printing": "Holofoil",
-      "pricedAsOf": "2026-12-09",
+      "pricedAsOf": "2026-12-10",
       "carried": false
     }
   ],
   "movers": {
     "1D": {
       "available": true,
-      "baselineDate": "2026-12-08",
+      "baselineDate": "2026-12-09",
       "neededBy": null,
       "label": "vs previous snapshot",
       "gainers": [
         {
-          "id": "183964",
-          "name": "Magikarp & Wailord GX (Alternate Full Art)",
-          "number": "161/181",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/183964_200w.jpg",
-          "setName": "SM - Team Up",
-          "price": 984.38,
-          "prevPrice": 968.07,
-          "changePct": 1.68
-        },
-        {
-          "id": "98141",
-          "name": "M Rayquaza EX (105 Full Art)",
-          "number": "105/108",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/98141_200w.jpg",
-          "setName": "XY - Roaring Skies",
-          "price": 718.47,
-          "prevPrice": 706.72,
-          "changePct": 1.66
-        },
-        {
-          "id": "201334",
-          "name": "Blastoise & Piplup GX (Alternate Full Art)",
-          "number": "215/236",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/201334_200w.jpg",
-          "setName": "SM - Cosmic Eclipse",
-          "price": 517.67,
-          "prevPrice": 511.27,
-          "changePct": 1.25
+          "id": "84758",
+          "name": "Deoxys (Shiny)",
+          "number": "SL1",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/84758_200w.jpg",
+          "setName": "Call of Legends",
+          "price": 1200.0,
+          "prevPrice": 850.0,
+          "changePct": 41.18
         }
       ],
-      "losers": [],
+      "losers": [
+        {
+          "id": "183899",
+          "name": "Latias & Latios GX (Alternate Full Art)",
+          "number": "170/181",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/183899_200w.jpg",
+          "setName": "SM - Team Up",
+          "price": 4141.06,
+          "prevPrice": 4766.24,
+          "changePct": -13.12
+        }
+      ],
       "breadth": {
         "available": true,
-        "advancing": 3,
-        "declining": 0,
-        "unchanged": 47
+        "advancing": 1,
+        "declining": 1,
+        "unchanged": 48
       }
     },
     "5D": {
       "available": true,
-      "baselineDate": "2026-12-04",
-      "neededBy": "2026-12-04",
-      "label": "vs 2026-12-04",
+      "baselineDate": "2026-12-05",
+      "neededBy": "2026-12-05",
+      "label": "vs 2026-12-05",
       "gainers": [
         {
-          "id": "201334",
-          "name": "Blastoise & Piplup GX (Alternate Full Art)",
-          "number": "215/236",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/201334_200w.jpg",
-          "setName": "SM - Cosmic Eclipse",
-          "price": 517.67,
-          "prevPrice": 507.31,
-          "changePct": 2.04
-        },
-        {
-          "id": "88628",
-          "name": "Rayquaza",
-          "number": "20/95",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/88628_200w.jpg",
+          "id": "84758",
+          "name": "Deoxys (Shiny)",
+          "number": "SL1",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/84758_200w.jpg",
           "setName": "Call of Legends",
-          "price": 1078.28,
-          "prevPrice": 1058.47,
-          "changePct": 1.87
+          "price": 1200.0,
+          "prevPrice": 850.0,
+          "changePct": 41.18
         },
         {
           "id": "183964",
@@ -1546,8 +1518,8 @@
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/183964_200w.jpg",
           "setName": "SM - Team Up",
           "price": 984.38,
-          "prevPrice": 966.49,
-          "changePct": 1.85
+          "prevPrice": 967.99,
+          "changePct": 1.69
         },
         {
           "id": "98141",
@@ -1570,26 +1542,36 @@
           "changePct": 1.31
         },
         {
+          "id": "201334",
+          "name": "Blastoise & Piplup GX (Alternate Full Art)",
+          "number": "215/236",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/201334_200w.jpg",
+          "setName": "SM - Cosmic Eclipse",
+          "price": 517.67,
+          "prevPrice": 511.27,
+          "changePct": 1.25
+        },
+        {
           "id": "146698",
           "name": "Mewtwo GX (Secret Shining)",
           "number": "78/73",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/146698_200w.jpg",
           "setName": "Shining Legends",
           "price": 793.42,
-          "prevPrice": 792.62,
-          "changePct": 0.1
+          "prevPrice": 793.28,
+          "changePct": 0.02
         }
       ],
       "losers": [
         {
-          "id": "88096",
-          "name": "Pikachu",
-          "number": "7",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/88096_200w.jpg",
-          "setName": "Rumble",
-          "price": 699.99,
-          "prevPrice": 899.99,
-          "changePct": -22.22
+          "id": "183899",
+          "name": "Latias & Latios GX (Alternate Full Art)",
+          "number": "170/181",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/183899_200w.jpg",
+          "setName": "SM - Team Up",
+          "price": 4141.06,
+          "prevPrice": 4766.24,
+          "changePct": -13.12
         },
         {
           "id": "126022",
@@ -1618,8 +1600,8 @@
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/197780_200w.jpg",
           "setName": "Hidden Fates: Shiny Vault",
           "price": 776.63,
-          "prevPrice": 795.85,
-          "changePct": -2.42
+          "prevPrice": 790.58,
+          "changePct": -1.76
         },
         {
           "id": "138497",
@@ -1641,10 +1623,20 @@
     },
     "30D": {
       "available": true,
-      "baselineDate": "2026-11-09",
-      "neededBy": "2026-11-09",
-      "label": "vs 2026-11-09",
+      "baselineDate": "2026-11-10",
+      "neededBy": "2026-11-10",
+      "label": "vs 2026-11-10",
       "gainers": [
+        {
+          "id": "84758",
+          "name": "Deoxys (Shiny)",
+          "number": "SL1",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/84758_200w.jpg",
+          "setName": "Call of Legends",
+          "price": 1200.0,
+          "prevPrice": 850.0,
+          "changePct": 41.18
+        },
         {
           "id": "123436",
           "name": "Pikachu EX - XY124",
@@ -1734,16 +1726,6 @@
           "price": 691.12,
           "prevPrice": 638.89,
           "changePct": 8.18
-        },
-        {
-          "id": "84777",
-          "name": "Deoxys EX (Team Plasma) (Full Art)",
-          "number": "111/116",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/84777_200w.jpg",
-          "setName": "Plasma Freeze",
-          "price": 903.82,
-          "prevPrice": 836.52,
-          "changePct": 8.05
         }
       ],
       "losers": [
@@ -1768,6 +1750,16 @@
           "changePct": -22.22
         },
         {
+          "id": "183899",
+          "name": "Latias & Latios GX (Alternate Full Art)",
+          "number": "170/181",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/183899_200w.jpg",
+          "setName": "SM - Team Up",
+          "price": 4141.06,
+          "prevPrice": 4619.79,
+          "changePct": -10.36
+        },
+        {
           "id": "86127",
           "name": "Ho-Oh (Shiny)",
           "number": "SL5",
@@ -1778,14 +1770,14 @@
           "changePct": -10.0
         },
         {
-          "id": "84190",
-          "name": "Charizard",
-          "number": "103/100",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/84190_200w.jpg",
-          "setName": "Stormfront",
-          "price": 527.91,
-          "prevPrice": 552.78,
-          "changePct": -4.5
+          "id": "88641",
+          "name": "Rayquaza C LV.X - DP47",
+          "number": "DP47",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/88641_200w.jpg",
+          "setName": "Diamond and Pearl Promos",
+          "price": 616.99,
+          "prevPrice": 651.27,
+          "changePct": -5.26
         },
         {
           "id": "88637",
@@ -1818,14 +1810,14 @@
           "changePct": -3.43
         },
         {
-          "id": "88641",
-          "name": "Rayquaza C LV.X - DP47",
-          "number": "DP47",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/88641_200w.jpg",
-          "setName": "Diamond and Pearl Promos",
-          "price": 616.99,
-          "prevPrice": 628.77,
-          "changePct": -1.87
+          "id": "84190",
+          "name": "Charizard",
+          "number": "103/100",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/84190_200w.jpg",
+          "setName": "Stormfront",
+          "price": 527.91,
+          "prevPrice": 537.33,
+          "changePct": -1.75
         },
         {
           "id": "101520",
@@ -1836,29 +1828,19 @@
           "price": 1102.88,
           "prevPrice": 1117.0,
           "changePct": -1.26
-        },
-        {
-          "id": "197780",
-          "name": "Charizard GX",
-          "number": "SV49/SV94",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/197780_200w.jpg",
-          "setName": "Hidden Fates: Shiny Vault",
-          "price": 776.63,
-          "prevPrice": 779.27,
-          "changePct": -0.34
         }
       ],
       "breadth": {
         "available": true,
         "advancing": 21,
-        "declining": 11,
-        "unchanged": 18
+        "declining": 12,
+        "unchanged": 17
       }
     },
     "1Y": {
       "available": true,
       "baselineDate": "2025-12-04",
-      "neededBy": "2025-12-09",
+      "neededBy": "2025-12-10",
       "label": "vs 2025-12-04",
       "gainers": [
         {
@@ -1882,6 +1864,16 @@
           "changePct": 974.74
         },
         {
+          "id": "84758",
+          "name": "Deoxys (Shiny)",
+          "number": "SL1",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/84758_200w.jpg",
+          "setName": "Call of Legends",
+          "price": 1200.0,
+          "prevPrice": 169.44,
+          "changePct": 608.22
+        },
+        {
           "id": "86916",
           "name": "Lugia EX (Team Plasma) (134 Full Art)",
           "number": "134/135",
@@ -1890,16 +1882,6 @@
           "price": 3010.39,
           "prevPrice": 449.54,
           "changePct": 569.66
-        },
-        {
-          "id": "84758",
-          "name": "Deoxys (Shiny)",
-          "number": "SL1",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/84758_200w.jpg",
-          "setName": "Call of Legends",
-          "price": 850.0,
-          "prevPrice": 169.44,
-          "changePct": 401.65
         },
         {
           "id": "87406",
@@ -2018,6 +2000,16 @@
           "changePct": 1029.8
         },
         {
+          "id": "84758",
+          "name": "Deoxys (Shiny)",
+          "number": "SL1",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/84758_200w.jpg",
+          "setName": "Call of Legends",
+          "price": 1200.0,
+          "prevPrice": 144.17,
+          "changePct": 732.35
+        },
+        {
           "id": "86916",
           "name": "Lugia EX (Team Plasma) (134 Full Art)",
           "number": "134/135",
@@ -2026,16 +2018,6 @@
           "price": 3010.39,
           "prevPrice": 394.08,
           "changePct": 663.9
-        },
-        {
-          "id": "84758",
-          "name": "Deoxys (Shiny)",
-          "number": "SL1",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/84758_200w.jpg",
-          "setName": "Call of Legends",
-          "price": 850.0,
-          "prevPrice": 144.17,
-          "changePct": 489.58
         },
         {
           "id": "87406",
@@ -2160,8 +2142,8 @@
   },
   "snapshotRange": {
     "earliest": "2024-12-26",
-    "latest": "2026-12-09",
-    "count": 108
+    "latest": "2026-12-10",
+    "count": 109
   },
   "backfill": {
     "source": "tickermint",
