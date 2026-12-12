@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T10:57:37.296910+00:00",
+  "generated": "2026-12-12T11:15:22.353636+00:00",
   "baseValue": 1000.0,
   "backfill": {
     "source": "tickermint",
@@ -16,7 +16,7 @@
   ],
   "indexes": {
     "base-1st": {
-      "generated": "2026-12-11T10:57:37.296910+00:00",
+      "generated": "2026-12-12T11:15:22.353636+00:00",
       "points": [
         {
           "date": "2024-02-08",
@@ -6227,6 +6227,12 @@
           "index": 999.72,
           "totalValue": 8505.73,
           "count": 31
+        },
+        {
+          "date": "2026-12-11",
+          "index": 999.72,
+          "totalValue": 8505.73,
+          "count": 31
         }
       ],
       "baseValue": 1000.0,
@@ -6244,40 +6250,40 @@
         "products": 31
       },
       "returns": {
-        "asOf": "2026-12-10",
+        "asOf": "2026-12-11",
         "1D": {
           "available": true,
-          "pct": -0.01,
-          "from": "2026-12-09",
-          "to": "2026-12-10",
-          "fromIndex": 999.8,
+          "pct": 0.0,
+          "from": "2026-12-10",
+          "to": "2026-12-11",
+          "fromIndex": 999.72,
           "toIndex": 999.72,
           "reason": null
         },
         "5D": {
           "available": true,
-          "pct": -11.15,
-          "from": "2026-12-05",
-          "to": "2026-12-10",
-          "fromIndex": 1125.15,
+          "pct": 0.01,
+          "from": "2026-12-06",
+          "to": "2026-12-11",
+          "fromIndex": 999.62,
           "toIndex": 999.72,
           "reason": null
         },
         "30D": {
           "available": true,
-          "pct": -7.29,
-          "from": "2026-11-10",
-          "to": "2026-12-10",
-          "fromIndex": 1078.38,
+          "pct": -7.3,
+          "from": "2026-11-11",
+          "to": "2026-12-11",
+          "fromIndex": 1078.45,
           "toIndex": 999.72,
           "reason": null
         },
         "1Y": {
           "available": true,
-          "pct": 14.71,
-          "from": "2025-12-10",
-          "to": "2026-12-10",
-          "fromIndex": 871.49,
+          "pct": 11.88,
+          "from": "2025-12-11",
+          "to": "2026-12-11",
+          "fromIndex": 893.59,
           "toIndex": 999.72,
           "reason": null
         },
@@ -6285,7 +6291,7 @@
           "available": true,
           "pct": -24.29,
           "from": "2026-01-01",
-          "to": "2026-12-10",
+          "to": "2026-12-11",
           "fromIndex": 1320.44,
           "toIndex": 999.72,
           "reason": null
@@ -6293,7 +6299,7 @@
       }
     },
     "base-shadowless": {
-      "generated": "2026-12-11T10:57:37.296910+00:00",
+      "generated": "2026-12-12T11:15:22.353636+00:00",
       "points": [
         {
           "date": "2024-02-08",
@@ -12504,6 +12510,12 @@
           "index": 2203.53,
           "totalValue": 6223.57,
           "count": 31
+        },
+        {
+          "date": "2026-12-11",
+          "index": 2012.83,
+          "totalValue": 5684.96,
+          "count": 31
         }
       ],
       "baseValue": 1000.0,
@@ -12521,56 +12533,56 @@
         "products": 31
       },
       "returns": {
-        "asOf": "2026-12-10",
+        "asOf": "2026-12-11",
         "1D": {
           "available": true,
-          "pct": 0.15,
-          "from": "2026-12-09",
-          "to": "2026-12-10",
-          "fromIndex": 2200.33,
-          "toIndex": 2203.53,
+          "pct": -8.65,
+          "from": "2026-12-10",
+          "to": "2026-12-11",
+          "fromIndex": 2203.53,
+          "toIndex": 2012.83,
           "reason": null
         },
         "5D": {
           "available": true,
-          "pct": 1.07,
-          "from": "2026-12-05",
-          "to": "2026-12-10",
-          "fromIndex": 2180.29,
-          "toIndex": 2203.53,
+          "pct": -7.04,
+          "from": "2026-12-06",
+          "to": "2026-12-11",
+          "fromIndex": 2165.31,
+          "toIndex": 2012.83,
           "reason": null
         },
         "30D": {
           "available": true,
-          "pct": 0.1,
-          "from": "2026-11-10",
-          "to": "2026-12-10",
-          "fromIndex": 2201.22,
-          "toIndex": 2203.53,
+          "pct": -8.52,
+          "from": "2026-11-11",
+          "to": "2026-12-11",
+          "fromIndex": 2200.29,
+          "toIndex": 2012.83,
           "reason": null
         },
         "1Y": {
           "available": true,
-          "pct": 12.46,
-          "from": "2025-12-10",
-          "to": "2026-12-10",
-          "fromIndex": 1959.37,
-          "toIndex": 2203.53,
+          "pct": 2.73,
+          "from": "2025-12-11",
+          "to": "2026-12-11",
+          "fromIndex": 1959.38,
+          "toIndex": 2012.83,
           "reason": null
         },
         "YTD": {
           "available": true,
-          "pct": 12.3,
+          "pct": 2.58,
           "from": "2026-01-01",
-          "to": "2026-12-10",
+          "to": "2026-12-11",
           "fromIndex": 1962.2,
-          "toIndex": 2203.53,
+          "toIndex": 2012.83,
           "reason": null
         }
       }
     },
     "base-unlimited": {
-      "generated": "2026-12-11T10:57:37.296910+00:00",
+      "generated": "2026-12-12T11:15:22.353636+00:00",
       "points": [
         {
           "date": "2024-02-08",
@@ -18781,6 +18793,12 @@
           "index": 2176.49,
           "totalValue": 2102.42,
           "count": 31
+        },
+        {
+          "date": "2026-12-11",
+          "index": 2171.11,
+          "totalValue": 2097.23,
+          "count": 31
         }
       ],
       "baseValue": 1000.0,
@@ -18798,56 +18816,56 @@
         "products": 31
       },
       "returns": {
-        "asOf": "2026-12-10",
+        "asOf": "2026-12-11",
         "1D": {
           "available": true,
-          "pct": -0.41,
-          "from": "2026-12-09",
-          "to": "2026-12-10",
-          "fromIndex": 2185.41,
-          "toIndex": 2176.49,
+          "pct": -0.25,
+          "from": "2026-12-10",
+          "to": "2026-12-11",
+          "fromIndex": 2176.49,
+          "toIndex": 2171.11,
           "reason": null
         },
         "5D": {
           "available": true,
-          "pct": 0.25,
-          "from": "2026-12-05",
-          "to": "2026-12-10",
-          "fromIndex": 2171.09,
-          "toIndex": 2176.49,
+          "pct": -0.04,
+          "from": "2026-12-06",
+          "to": "2026-12-11",
+          "fromIndex": 2172.02,
+          "toIndex": 2171.11,
           "reason": null
         },
         "30D": {
           "available": true,
-          "pct": 3.9,
-          "from": "2026-11-10",
-          "to": "2026-12-10",
-          "fromIndex": 2094.7,
-          "toIndex": 2176.49,
+          "pct": -0.08,
+          "from": "2026-11-11",
+          "to": "2026-12-11",
+          "fromIndex": 2172.88,
+          "toIndex": 2171.11,
           "reason": null
         },
         "1Y": {
           "available": true,
-          "pct": 74.33,
-          "from": "2025-12-10",
-          "to": "2026-12-10",
-          "fromIndex": 1248.49,
-          "toIndex": 2176.49,
+          "pct": 73.92,
+          "from": "2025-12-11",
+          "to": "2026-12-11",
+          "fromIndex": 1248.35,
+          "toIndex": 2171.11,
           "reason": null
         },
         "YTD": {
           "available": true,
-          "pct": 67.29,
+          "pct": 66.88,
           "from": "2026-01-01",
-          "to": "2026-12-10",
+          "to": "2026-12-11",
           "fromIndex": 1300.99,
-          "toIndex": 2176.49,
+          "toIndex": 2171.11,
           "reason": null
         }
       }
     },
     "base-set-2": {
-      "generated": "2026-12-11T10:57:37.296910+00:00",
+      "generated": "2026-12-12T11:15:22.353636+00:00",
       "points": [
         {
           "date": "2024-02-08",
@@ -25058,6 +25076,12 @@
           "index": 2409.34,
           "totalValue": 1477.53,
           "count": 29
+        },
+        {
+          "date": "2026-12-11",
+          "index": 2422.37,
+          "totalValue": 1485.52,
+          "count": 29
         }
       ],
       "baseValue": 1000.0,
@@ -25075,50 +25099,50 @@
         "products": 29
       },
       "returns": {
-        "asOf": "2026-12-10",
+        "asOf": "2026-12-11",
         "1D": {
           "available": true,
-          "pct": 0.26,
-          "from": "2026-12-09",
-          "to": "2026-12-10",
-          "fromIndex": 2403.18,
-          "toIndex": 2409.34,
+          "pct": 0.54,
+          "from": "2026-12-10",
+          "to": "2026-12-11",
+          "fromIndex": 2409.34,
+          "toIndex": 2422.37,
           "reason": null
         },
         "5D": {
           "available": true,
-          "pct": 0.22,
-          "from": "2026-12-05",
-          "to": "2026-12-10",
-          "fromIndex": 2404.03,
-          "toIndex": 2409.34,
+          "pct": 0.85,
+          "from": "2026-12-06",
+          "to": "2026-12-11",
+          "fromIndex": 2402.01,
+          "toIndex": 2422.37,
           "reason": null
         },
         "30D": {
           "available": true,
-          "pct": 2.31,
-          "from": "2026-11-10",
-          "to": "2026-12-10",
-          "fromIndex": 2354.85,
-          "toIndex": 2409.34,
+          "pct": 2.22,
+          "from": "2026-11-11",
+          "to": "2026-12-11",
+          "fromIndex": 2369.67,
+          "toIndex": 2422.37,
           "reason": null
         },
         "1Y": {
           "available": true,
-          "pct": 74.21,
-          "from": "2025-12-10",
-          "to": "2026-12-10",
-          "fromIndex": 1382.98,
-          "toIndex": 2409.34,
+          "pct": 74.72,
+          "from": "2025-12-11",
+          "to": "2026-12-11",
+          "fromIndex": 1386.45,
+          "toIndex": 2422.37,
           "reason": null
         },
         "YTD": {
           "available": true,
-          "pct": 72.47,
+          "pct": 73.4,
           "from": "2026-01-01",
-          "to": "2026-12-10",
+          "to": "2026-12-11",
           "fromIndex": 1396.95,
-          "toIndex": 2409.34,
+          "toIndex": 2422.37,
           "reason": null
         }
       }
