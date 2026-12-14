@@ -54,7 +54,7 @@
     "pc_sr_ar_fx": "PC USD → ¥ via HKD: ×7.8×20.3 = ×158.34",
     "sar_pc_gap": "SAR/MUR/MA/FUR not auto-minned. Large PC vs SNKR Grade A (ratio >2 or <0.5) count=14; see tools output / PR. Policy remains SNKR Grade A.",
     "pc_sr_ar_coverage": "SR/AR min applied on 805 cards; PC-only 70; SNKR-only (no PC) 0; rejected SNKR typos [].",
-    "sealed_box_as_of": "2026-12-07 09:38 Asia/Shanghai",
+    "sealed_box_as_of": "2026-12-14 16:50 Asia/Shanghai",
     "method_sealed_box": "HK-landed shrink / no-shrink from public SNKRDUNK new-listing lot asks (keep usable 1/2/3/4-box tiers after unit bounds, multi-listing depth, and vs-single band). unit_yen = lot ÷ qty. landed_yen = unit×1.035 + (HK$173 × 20.3) / qty (shipping amortized over that order's box count). EV denom = min landed_yen per side; winning qty stored on landed.*. View-only public JSON; no login / buy / bid. Missing fetch keeps the previous snapshot; never invent IDs or prices. PriceCharting booster-box ungraded avg is display-only.",
     "sv_sealed_scaffold": "2026-10-28 added JP SV booster boxes missing from the curated list: SV1V SV2D SV2P SV3a SV4K SV4M SV5K SV5M SV5a SV6 SV6a SV7 SV9. Sealed shrink/no-shrink apparel IDs are public SNKRDUNK product numbers (pkmn-tcg-<code>). Pokegto pull rates are stored. Card Grade A rows were not added and data.as_of (card snapshot) was not bumped: tools/refresh_box_ev.py exits without writing when /tmp/pc-sets is empty, and SAR/UR stay SNKR Grade A (PC ungraded is not used for those pools). Deck Build Box / starter products are not modeled. Mega M* sets were already present.",
     "sv13_card_ev": "2026-10-28 15:18 Asia/Shanghai card rows for SV1V, SV2D, SV2P, SV3a, SV4K, SV4M, SV5K, SV5M, SV5a, SV6, SV6a, SV7, SV9. Grade A ask = SNKRDUNK size-chip A (trading_card_single_nearly_unused) usedMinPrice when hasListing. PC ungraded from the set console page. SR/AR min(PC, SNKR); SAR/UR/ACE SNKR only. SV1V: priced 30/30 pools {'AR': 12, 'poke_sr': 6, 'goods_sr': 4, 'SAR': 5, 'UR': 3} missing_ask 0 | SV2D: priced 27/28 pools {'AR': 12, 'poke_sr': 6, 'goods_sr': 2, 'SAR': 5, 'UR': 2} missing_ask 1 | SV2P: priced 27/28 pools {'AR': 12, 'poke_sr': 6, 'goods_sr': 2, 'SAR': 5, 'UR': 2} missing_ask 1 | SV3a: priced 30/30 pools {'AR': 12, 'poke_sr': 6, 'goods_sr': 4, 'SAR': 5, 'UR': 3} missing_ask 0 | SV4K: priced 28/29 pools {'AR': 12, 'poke_sr': 6, 'goods_sr': 3, 'SAR': 5, 'UR': 2} missing_ask 1 | SV4M: priced 28/29 pools {'AR': 12, 'poke_sr': 6, 'goods_sr': 3, 'SAR': 5, 'UR': 2} missing_ask 1 | SV5K: priced 32/32 pools {'ACE': 3, 'AR': 12, 'poke_sr': 6, 'goods_sr': 3, 'SAR': 5, 'UR': 3} missing_ask 0 | SV5M: priced 30/32 pools {'ACE': 3, 'AR': 12, 'poke_sr': 6, 'goods_sr': 3, 'SAR': 4, 'UR': 2} missing_ask 2 | SV5a: priced 32/33 pools {'ACE': 3, 'AR': 12, 'poke_sr': 6, 'goods_sr': 4, 'SAR': 4, 'UR': 3} missing_ask 1 | SV6: priced 33/35 pools {'ACE': 2, 'AR': 12, 'poke_sr': 8, 'goods_sr': 3, 'SAR': 5, 'UR': 3} missing_ask 2 | SV6a: priced 33/33 pools {'ACE': 3, 'AR': 12, 'poke_sr': 6, 'goods_sr': 4, 'SAR': 5, 'UR': 3} missing_ask 0 | SV7: priced 35/36 pools {'ACE': 3, 'AR': 12, 'poke_sr': 8, 'goods_sr': 4, 'SAR': 6, 'UR': 2} missing_ask 1 | SV9: priced 32/32 pools {'AR': 12, 'poke_sr': 8, 'goods_sr': 3, 'SAR': 6, 'UR': 3} missing_ask 0",
@@ -76,14 +76,14 @@
       },
       "landed": {
         "shrink": {
-          "landed_yen": 9157.98,
-          "unit_yen": 8000.0,
+          "landed_yen": 9675.48,
+          "unit_yen": 8500.0,
           "qty": 4,
           "qty_label": "4個"
         },
         "ns": {
-          "landed_yen": 8655.26,
-          "unit_yen": 6666.0,
+          "landed_yen": 9825.84,
+          "unit_yen": 7797.0,
           "qty": 2,
           "qty_label": "2個"
         }
@@ -99,9 +99,9 @@
       "pc_url": "https://www.pricecharting.com/game/pokemon-japanese-mega-brave/booster-box",
       "release_date": "2025-08-01",
       "pricecharting_box_url": "https://www.pricecharting.com/game/pokemon-japanese-mega-brave/booster-box",
-      "pc_avg_usd": 64.83,
-      "pc_avg_hkd": 505.67,
-      "pc_avg_as_of": "2026-12-07 09:38 Asia/Shanghai",
+      "pc_avg_usd": 65.28,
+      "pc_avg_hkd": 509.18,
+      "pc_avg_as_of": "2026-12-14 16:50 Asia/Shanghai",
       "pc_avg_source": "pricecharting_ungraded_loose",
       "snkrdunk_shrink_id": 628146,
       "snkrdunk_shrink_url": "https://snkrdunk.com/en/trading-cards/628146",
@@ -124,74 +124,74 @@
       "pc_sr_ar_as_of": "2026-11-07 14:37 Asia/Shanghai",
       "sealed_box": {
         "shrink": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "source": "snkrdunk_public_new_listing",
           "apparel_id": 628146,
-          "lot_yen": 32000.0,
+          "lot_yen": 34000.0,
           "qty": 4,
           "qty_label": "4個",
-          "unit_yen": 8000.0,
-          "listing_count": 17,
+          "unit_yen": 8500.0,
+          "listing_count": 15,
           "lots": [
             {
               "qty": 1,
               "qty_label": "1個",
-              "lot_yen": 7639.0,
-              "unit_yen": 7639.0,
+              "lot_yen": 8700.0,
+              "unit_yen": 8700.0,
               "listing_count": 100,
-              "landed_yen": 11418.26
+              "landed_yen": 12516.4
             },
             {
               "qty": 2,
               "qty_label": "2個",
-              "lot_yen": 15200.0,
-              "unit_yen": 7600.0,
-              "listing_count": 72,
-              "landed_yen": 9621.95
+              "lot_yen": 16990.0,
+              "unit_yen": 8495.0,
+              "listing_count": 64,
+              "landed_yen": 10548.27
             },
             {
               "qty": 3,
               "qty_label": "3個",
-              "lot_yen": 25000.0,
-              "unit_yen": 8333.33,
+              "lot_yen": 26000.0,
+              "unit_yen": 8666.67,
               "listing_count": 31,
-              "landed_yen": 9795.63
+              "landed_yen": 10140.64
             },
             {
               "qty": 4,
               "qty_label": "4個",
-              "lot_yen": 32000.0,
-              "unit_yen": 8000.0,
-              "listing_count": 17,
-              "landed_yen": 9157.98
+              "lot_yen": 34000.0,
+              "unit_yen": 8500.0,
+              "listing_count": 15,
+              "landed_yen": 9675.48
             }
           ]
         },
         "ns": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "source": "snkrdunk_public_new_listing",
           "apparel_id": 658648,
-          "lot_yen": 13332.0,
+          "lot_yen": 15594.0,
           "qty": 2,
           "qty_label": "2個",
-          "unit_yen": 6666.0,
-          "listing_count": 17,
+          "unit_yen": 7797.0,
+          "listing_count": 16,
           "lots": [
             {
               "qty": 1,
               "qty_label": "1個",
-              "lot_yen": 6999.0,
-              "unit_yen": 6999.0,
+              "lot_yen": 7000.0,
+              "unit_yen": 7000.0,
               "listing_count": 65,
-              "landed_yen": 10755.86
+              "landed_yen": 10756.9
             },
             {
               "qty": 2,
               "qty_label": "2個",
-              "lot_yen": 13332.0,
-              "unit_yen": 6666.0,
-              "listing_count": 17,
-              "landed_yen": 8655.26
+              "lot_yen": 15594.0,
+              "unit_yen": 7797.0,
+              "listing_count": 16,
+              "landed_yen": 9825.84
             },
             {
               "qty": 3,
@@ -212,8 +212,8 @@
           ]
         },
         "pc": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
-          "usd": 64.83,
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
+          "usd": 65.28,
           "source": "pricecharting_public_html"
         }
       },
@@ -241,10 +241,10 @@
           "qty_label": "3個"
         },
         "ns": {
-          "landed_yen": 8070.64,
-          "unit_yen": 6666.67,
-          "qty": 3,
-          "qty_label": "3個"
+          "landed_yen": 7993.6,
+          "unit_yen": 6875.0,
+          "qty": 4,
+          "qty_label": "4個"
         }
       },
       "otachu_ev": 1704,
@@ -258,9 +258,9 @@
       "pc_url": "https://www.pricecharting.com/game/pokemon-japanese-mega-symphonia/booster-box",
       "release_date": "2025-08-01",
       "pricecharting_box_url": "https://www.pricecharting.com/game/pokemon-japanese-mega-symphonia/booster-box",
-      "pc_avg_usd": 68.06,
-      "pc_avg_hkd": 530.87,
-      "pc_avg_as_of": "2026-12-07 09:38 Asia/Shanghai",
+      "pc_avg_usd": 65.0,
+      "pc_avg_hkd": 507.0,
+      "pc_avg_as_of": "2026-12-14 16:50 Asia/Shanghai",
       "pc_avg_source": "pricecharting_ungraded_loose",
       "snkrdunk_shrink_id": 628148,
       "snkrdunk_shrink_url": "https://snkrdunk.com/en/trading-cards/628148",
@@ -283,37 +283,37 @@
       "pc_sr_ar_as_of": "2026-11-07 14:37 Asia/Shanghai",
       "sealed_box": {
         "shrink": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "source": "snkrdunk_public_new_listing",
           "apparel_id": 628148,
           "lot_yen": 23000.0,
           "qty": 3,
           "qty_label": "3個",
           "unit_yen": 7666.67,
-          "listing_count": 27,
+          "listing_count": 29,
           "lots": [
             {
               "qty": 1,
               "qty_label": "1個",
-              "lot_yen": 6799.0,
-              "unit_yen": 6799.0,
+              "lot_yen": 7000.0,
+              "unit_yen": 7000.0,
               "listing_count": 100,
-              "landed_yen": 10548.86
+              "landed_yen": 10756.9
             },
             {
               "qty": 2,
               "qty_label": "2個",
-              "lot_yen": 14480.0,
-              "unit_yen": 7240.0,
+              "lot_yen": 15000.0,
+              "unit_yen": 7500.0,
               "listing_count": 54,
-              "landed_yen": 9249.35
+              "landed_yen": 9518.45
             },
             {
               "qty": 3,
               "qty_label": "3個",
               "lot_yen": 23000.0,
               "unit_yen": 7666.67,
-              "listing_count": 27,
+              "listing_count": 29,
               "landed_yen": 9105.64
             },
             {
@@ -321,58 +321,58 @@
               "qty_label": "4個",
               "lot_yen": 32000.0,
               "unit_yen": 8000.0,
-              "listing_count": 10,
+              "listing_count": 11,
               "landed_yen": 9157.98
             }
           ]
         },
         "ns": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "source": "snkrdunk_public_new_listing",
           "apparel_id": 658649,
-          "lot_yen": 20000.0,
-          "qty": 3,
-          "qty_label": "3個",
-          "unit_yen": 6666.67,
-          "listing_count": 15,
+          "lot_yen": 27500.0,
+          "qty": 4,
+          "qty_label": "4個",
+          "unit_yen": 6875.0,
+          "listing_count": 7,
           "lots": [
             {
               "qty": 1,
               "qty_label": "1個",
-              "lot_yen": 6099.0,
-              "unit_yen": 6099.0,
-              "listing_count": 75,
-              "landed_yen": 9824.36
+              "lot_yen": 5950.0,
+              "unit_yen": 5950.0,
+              "listing_count": 74,
+              "landed_yen": 9670.15
             },
             {
               "qty": 2,
               "qty_label": "2個",
-              "lot_yen": 13000.0,
-              "unit_yen": 6500.0,
-              "listing_count": 25,
-              "landed_yen": 8483.45
+              "lot_yen": 13199.0,
+              "unit_yen": 6599.5,
+              "listing_count": 27,
+              "landed_yen": 8586.43
             },
             {
               "qty": 3,
               "qty_label": "3個",
-              "lot_yen": 20000.0,
-              "unit_yen": 6666.67,
+              "lot_yen": 19997.0,
+              "unit_yen": 6665.67,
               "listing_count": 15,
-              "landed_yen": 8070.64
+              "landed_yen": 8069.6
             },
             {
               "qty": 4,
               "qty_label": "4個",
-              "lot_yen": 27799.0,
-              "unit_yen": 6949.75,
+              "lot_yen": 27500.0,
+              "unit_yen": 6875.0,
               "listing_count": 7,
-              "landed_yen": 8070.97
+              "landed_yen": 7993.6
             }
           ]
         },
         "pc": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
-          "usd": 68.06,
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
+          "usd": 65.0,
           "source": "pricecharting_public_html"
         }
       },
@@ -400,8 +400,8 @@
           "qty_label": "3個"
         },
         "ns": {
-          "landed_yen": 8415.29,
-          "unit_yen": 6999.67,
+          "landed_yen": 8036.13,
+          "unit_yen": 6633.33,
           "qty": 3,
           "qty_label": "3個"
         }
@@ -417,9 +417,9 @@
       "pc_url": "https://www.pricecharting.com/game/pokemon-japanese-nihil-zero/booster-box",
       "release_date": "2026-01-23",
       "pricecharting_box_url": "https://www.pricecharting.com/game/pokemon-japanese-nihil-zero/booster-box",
-      "pc_avg_usd": 61.93,
-      "pc_avg_hkd": 483.05,
-      "pc_avg_as_of": "2026-12-07 09:38 Asia/Shanghai",
+      "pc_avg_usd": 59.77,
+      "pc_avg_hkd": 466.21,
+      "pc_avg_as_of": "2026-12-14 16:50 Asia/Shanghai",
       "pc_avg_source": "pricecharting_ungraded_loose",
       "snkrdunk_shrink_id": 743533,
       "snkrdunk_shrink_url": "https://snkrdunk.com/en/trading-cards/743533",
@@ -441,7 +441,7 @@
       "pc_sr_ar_as_of": "2026-11-07 14:37 Asia/Shanghai",
       "sealed_box": {
         "shrink": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "source": "snkrdunk_public_new_listing",
           "apparel_id": 743533,
           "lot_yen": 21000.0,
@@ -453,18 +453,18 @@
             {
               "qty": 1,
               "qty_label": "1個",
-              "lot_yen": 7290.0,
-              "unit_yen": 7290.0,
+              "lot_yen": 6900.0,
+              "unit_yen": 6900.0,
               "listing_count": 100,
-              "landed_yen": 11057.05
+              "landed_yen": 10653.4
             },
             {
               "qty": 2,
               "qty_label": "2個",
-              "lot_yen": 14770.0,
-              "unit_yen": 7385.0,
-              "listing_count": 62,
-              "landed_yen": 9399.42
+              "lot_yen": 13998.0,
+              "unit_yen": 6999.0,
+              "listing_count": 59,
+              "landed_yen": 8999.91
             },
             {
               "qty": 3,
@@ -477,60 +477,60 @@
             {
               "qty": 4,
               "qty_label": "4個",
-              "lot_yen": 29999.0,
-              "unit_yen": 7499.75,
-              "listing_count": 13,
-              "landed_yen": 8640.22
+              "lot_yen": 31000.0,
+              "unit_yen": 7750.0,
+              "listing_count": 17,
+              "landed_yen": 8899.22
             }
           ]
         },
         "ns": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "source": "snkrdunk_public_new_listing",
           "apparel_id": 743535,
-          "lot_yen": 20999.0,
+          "lot_yen": 19900.0,
           "qty": 3,
           "qty_label": "3個",
-          "unit_yen": 6999.67,
+          "unit_yen": 6633.33,
           "listing_count": 12,
           "lots": [
             {
               "qty": 1,
               "qty_label": "1個",
-              "lot_yen": 6490.0,
-              "unit_yen": 6490.0,
-              "listing_count": 72,
-              "landed_yen": 10229.05
+              "lot_yen": 5599.0,
+              "unit_yen": 5599.0,
+              "listing_count": 76,
+              "landed_yen": 9306.86
             },
             {
               "qty": 2,
               "qty_label": "2個",
-              "lot_yen": 14600.0,
-              "unit_yen": 7300.0,
+              "lot_yen": 14000.0,
+              "unit_yen": 7000.0,
               "listing_count": 24,
-              "landed_yen": 9311.45
+              "landed_yen": 9000.95
             },
             {
               "qty": 3,
               "qty_label": "3個",
-              "lot_yen": 20999.0,
-              "unit_yen": 6999.67,
+              "lot_yen": 19900.0,
+              "unit_yen": 6633.33,
               "listing_count": 12,
-              "landed_yen": 8415.29
+              "landed_yen": 8036.13
             },
             {
               "qty": 4,
               "qty_label": "4個",
-              "lot_yen": 29999.0,
-              "unit_yen": 7499.75,
+              "lot_yen": 28999.0,
+              "unit_yen": 7249.75,
               "listing_count": 7,
-              "landed_yen": 8640.22
+              "landed_yen": 8381.47
             }
           ]
         },
         "pc": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
-          "usd": 61.93,
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
+          "usd": 59.77,
           "source": "pricecharting_public_html"
         }
       },
@@ -552,16 +552,16 @@
       },
       "landed": {
         "shrink": {
-          "landed_yen": 8553.63,
-          "unit_yen": 7133.33,
+          "landed_yen": 8415.63,
+          "unit_yen": 7000.0,
           "qty": 3,
           "qty_label": "3個"
         },
         "ns": {
-          "landed_yen": 7605.22,
-          "unit_yen": 6499.75,
-          "qty": 4,
-          "qty_label": "4個"
+          "landed_yen": 8070.64,
+          "unit_yen": 6666.67,
+          "qty": 3,
+          "qty_label": "3個"
         }
       },
       "otachu_ev": 2007,
@@ -575,9 +575,9 @@
       "pc_url": "https://www.pricecharting.com/game/pokemon-japanese-abyss-eye/booster-box",
       "release_date": "2026-05-22",
       "pricecharting_box_url": "https://www.pricecharting.com/game/pokemon-japanese-abyss-eye/booster-box",
-      "pc_avg_usd": 65.88,
-      "pc_avg_hkd": 513.86,
-      "pc_avg_as_of": "2026-12-07 09:38 Asia/Shanghai",
+      "pc_avg_usd": 64.78,
+      "pc_avg_hkd": 505.28,
+      "pc_avg_as_of": "2026-12-14 16:50 Asia/Shanghai",
       "pc_avg_source": "pricecharting_ungraded_loose",
       "snkrdunk_shrink_id": 806644,
       "snkrdunk_shrink_url": "https://snkrdunk.com/en/trading-cards/806644",
@@ -599,96 +599,96 @@
       "pc_sr_ar_as_of": "2026-11-07 14:37 Asia/Shanghai",
       "sealed_box": {
         "shrink": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "source": "snkrdunk_public_new_listing",
           "apparel_id": 806644,
-          "lot_yen": 21400.0,
+          "lot_yen": 21000.0,
           "qty": 3,
           "qty_label": "3個",
-          "unit_yen": 7133.33,
-          "listing_count": 50,
+          "unit_yen": 7000.0,
+          "listing_count": 49,
           "lots": [
             {
               "qty": 1,
               "qty_label": "1個",
-              "lot_yen": 6800.0,
-              "unit_yen": 6800.0,
+              "lot_yen": 7500.0,
+              "unit_yen": 7500.0,
               "listing_count": 100,
-              "landed_yen": 10549.9
+              "landed_yen": 11274.4
             },
             {
               "qty": 2,
               "qty_label": "2個",
-              "lot_yen": 14200.0,
-              "unit_yen": 7100.0,
-              "listing_count": 100,
-              "landed_yen": 9104.45
+              "lot_yen": 15000.0,
+              "unit_yen": 7500.0,
+              "listing_count": 95,
+              "landed_yen": 9518.45
             },
             {
               "qty": 3,
               "qty_label": "3個",
-              "lot_yen": 21400.0,
-              "unit_yen": 7133.33,
-              "listing_count": 50,
-              "landed_yen": 8553.63
+              "lot_yen": 21000.0,
+              "unit_yen": 7000.0,
+              "listing_count": 49,
+              "landed_yen": 8415.63
             },
             {
               "qty": 4,
               "qty_label": "4個",
-              "lot_yen": 30999.0,
-              "unit_yen": 7749.75,
+              "lot_yen": 33000.0,
+              "unit_yen": 8250.0,
               "listing_count": 35,
-              "landed_yen": 8898.97
+              "landed_yen": 9416.73
             }
           ]
         },
         "ns": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "source": "snkrdunk_public_new_listing",
           "apparel_id": 806646,
-          "lot_yen": 25999.0,
-          "qty": 4,
-          "qty_label": "4個",
-          "unit_yen": 6499.75,
-          "listing_count": 21,
+          "lot_yen": 20000.0,
+          "qty": 3,
+          "qty_label": "3個",
+          "unit_yen": 6666.67,
+          "listing_count": 38,
           "lots": [
             {
               "qty": 1,
               "qty_label": "1個",
-              "lot_yen": 6390.0,
-              "unit_yen": 6390.0,
+              "lot_yen": 6378.0,
+              "unit_yen": 6378.0,
               "listing_count": 100,
-              "landed_yen": 10125.55
+              "landed_yen": 10113.13
             },
             {
               "qty": 2,
               "qty_label": "2個",
-              "lot_yen": 13250.0,
-              "unit_yen": 6625.0,
-              "listing_count": 59,
-              "landed_yen": 8612.82
+              "lot_yen": 12800.0,
+              "unit_yen": 6400.0,
+              "listing_count": 57,
+              "landed_yen": 8379.95
             },
             {
               "qty": 3,
               "qty_label": "3個",
-              "lot_yen": 20998.0,
-              "unit_yen": 6999.33,
+              "lot_yen": 20000.0,
+              "unit_yen": 6666.67,
               "listing_count": 38,
-              "landed_yen": 8414.94
+              "landed_yen": 8070.64
             },
             {
               "qty": 4,
               "qty_label": "4個",
-              "lot_yen": 25999.0,
-              "unit_yen": 6499.75,
-              "listing_count": 21,
-              "landed_yen": 7605.22
+              "lot_yen": 29900.0,
+              "unit_yen": 7475.0,
+              "listing_count": 17,
+              "landed_yen": 8614.6
             }
           ]
         },
         "pc": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
-          "usd": 65.88,
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
+          "usd": 64.78,
           "source": "pricecharting_public_html"
         }
       },
@@ -710,14 +710,14 @@
       },
       "landed": {
         "shrink": {
-          "landed_yen": 9157.98,
-          "unit_yen": 8000.0,
+          "landed_yen": 8666.35,
+          "unit_yen": 7525.0,
           "qty": 4,
           "qty_label": "4個"
         },
         "ns": {
-          "landed_yen": 8588.72,
-          "unit_yen": 7450.0,
+          "landed_yen": 8122.97,
+          "unit_yen": 7000.0,
           "qty": 4,
           "qty_label": "4個"
         }
@@ -733,9 +733,9 @@
       "pc_url": "https://www.pricecharting.com/game/pokemon-japanese-ninja-spinner/booster-box",
       "release_date": "2026-03-13",
       "pricecharting_box_url": "https://www.pricecharting.com/game/pokemon-japanese-ninja-spinner/booster-box",
-      "pc_avg_usd": 63.25,
-      "pc_avg_hkd": 493.35,
-      "pc_avg_as_of": "2026-12-07 09:38 Asia/Shanghai",
+      "pc_avg_usd": 61.27,
+      "pc_avg_hkd": 477.91,
+      "pc_avg_as_of": "2026-12-14 16:50 Asia/Shanghai",
       "pc_avg_source": "pricecharting_ungraded_loose",
       "snkrdunk_shrink_id": 762693,
       "snkrdunk_shrink_url": "https://snkrdunk.com/en/trading-cards/762693",
@@ -757,96 +757,96 @@
       "pc_sr_ar_as_of": "2026-11-07 14:37 Asia/Shanghai",
       "sealed_box": {
         "shrink": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "source": "snkrdunk_public_new_listing",
           "apparel_id": 762693,
-          "lot_yen": 32000.0,
+          "lot_yen": 30100.0,
           "qty": 4,
           "qty_label": "4個",
-          "unit_yen": 8000.0,
-          "listing_count": 23,
+          "unit_yen": 7525.0,
+          "listing_count": 24,
           "lots": [
             {
               "qty": 1,
               "qty_label": "1個",
-              "lot_yen": 7200.0,
-              "unit_yen": 7200.0,
+              "lot_yen": 7500.0,
+              "unit_yen": 7500.0,
               "listing_count": 100,
-              "landed_yen": 10963.9
+              "landed_yen": 11274.4
             },
             {
               "qty": 2,
               "qty_label": "2個",
-              "lot_yen": 15200.0,
-              "unit_yen": 7600.0,
-              "listing_count": 79,
-              "landed_yen": 9621.95
+              "lot_yen": 15000.0,
+              "unit_yen": 7500.0,
+              "listing_count": 80,
+              "landed_yen": 9518.45
             },
             {
               "qty": 3,
               "qty_label": "3個",
-              "lot_yen": 23390.0,
-              "unit_yen": 7796.67,
-              "listing_count": 50,
-              "landed_yen": 9240.19
+              "lot_yen": 23400.0,
+              "unit_yen": 7800.0,
+              "listing_count": 45,
+              "landed_yen": 9243.63
             },
             {
               "qty": 4,
               "qty_label": "4個",
-              "lot_yen": 32000.0,
-              "unit_yen": 8000.0,
-              "listing_count": 23,
-              "landed_yen": 9157.98
+              "lot_yen": 30100.0,
+              "unit_yen": 7525.0,
+              "listing_count": 24,
+              "landed_yen": 8666.35
             }
           ]
         },
         "ns": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "source": "snkrdunk_public_new_listing",
           "apparel_id": 762695,
-          "lot_yen": 29800.0,
+          "lot_yen": 28000.0,
           "qty": 4,
           "qty_label": "4個",
-          "unit_yen": 7450.0,
+          "unit_yen": 7000.0,
           "listing_count": 7,
           "lots": [
             {
               "qty": 1,
               "qty_label": "1個",
-              "lot_yen": 6500.0,
-              "unit_yen": 6500.0,
+              "lot_yen": 6400.0,
+              "unit_yen": 6400.0,
               "listing_count": 100,
-              "landed_yen": 10239.4
+              "landed_yen": 10135.9
             },
             {
               "qty": 2,
               "qty_label": "2個",
-              "lot_yen": 14997.0,
-              "unit_yen": 7498.5,
+              "lot_yen": 14300.0,
+              "unit_yen": 7150.0,
               "listing_count": 37,
-              "landed_yen": 9516.9
+              "landed_yen": 9156.2
             },
             {
               "qty": 3,
               "qty_label": "3個",
-              "lot_yen": 23498.0,
-              "unit_yen": 7832.67,
+              "lot_yen": 22000.0,
+              "unit_yen": 7333.33,
               "listing_count": 14,
-              "landed_yen": 9277.45
+              "landed_yen": 8760.63
             },
             {
               "qty": 4,
               "qty_label": "4個",
-              "lot_yen": 29800.0,
-              "unit_yen": 7450.0,
+              "lot_yen": 28000.0,
+              "unit_yen": 7000.0,
               "listing_count": 7,
-              "landed_yen": 8588.72
+              "landed_yen": 8122.97
             }
           ]
         },
         "pc": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
-          "usd": 63.25,
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
+          "usd": 61.27,
           "source": "pricecharting_public_html"
         }
       },
@@ -869,16 +869,16 @@
       },
       "landed": {
         "shrink": {
-          "landed_yen": 12444.1,
-          "unit_yen": 11175.0,
+          "landed_yen": 12806.09,
+          "unit_yen": 11524.75,
           "qty": 4,
           "qty_label": "4個"
         },
         "ns": {
-          "landed_yen": 11175.64,
-          "unit_yen": 9666.67,
-          "qty": 3,
-          "qty_label": "3個"
+          "landed_yen": 12518.1,
+          "unit_yen": 11246.5,
+          "qty": 4,
+          "qty_label": "4個"
         }
       },
       "otachu_ev": 5888,
@@ -892,9 +892,9 @@
       "pc_url": "https://www.pricecharting.com/game/pokemon-japanese-mega-dream-ex/booster-box",
       "release_date": "2025-11-28",
       "pricecharting_box_url": "https://www.pricecharting.com/game/pokemon-japanese-mega-dream-ex/booster-box",
-      "pc_avg_usd": 75.83,
-      "pc_avg_hkd": 591.47,
-      "pc_avg_as_of": "2026-12-07 09:38 Asia/Shanghai",
+      "pc_avg_usd": 77.81,
+      "pc_avg_hkd": 606.92,
+      "pc_avg_as_of": "2026-12-14 16:50 Asia/Shanghai",
       "pc_avg_source": "pricecharting_ungraded_loose",
       "snkrdunk_shrink_id": 721913,
       "snkrdunk_shrink_url": "https://snkrdunk.com/en/trading-cards/721913",
@@ -918,96 +918,96 @@
       "pc_sr_ar_as_of": "2026-11-07 14:37 Asia/Shanghai",
       "sealed_box": {
         "shrink": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "source": "snkrdunk_public_new_listing",
           "apparel_id": 721913,
-          "lot_yen": 44700.0,
+          "lot_yen": 46099.0,
           "qty": 4,
           "qty_label": "4個",
-          "unit_yen": 11175.0,
+          "unit_yen": 11524.75,
           "listing_count": 47,
           "lots": [
             {
               "qty": 1,
               "qty_label": "1個",
-              "lot_yen": 10900.0,
-              "unit_yen": 10900.0,
+              "lot_yen": 11880.0,
+              "unit_yen": 11880.0,
               "listing_count": 100,
-              "landed_yen": 14793.4
+              "landed_yen": 15807.7
             },
             {
               "qty": 2,
               "qty_label": "2個",
-              "lot_yen": 23000.0,
-              "unit_yen": 11500.0,
+              "lot_yen": 24000.0,
+              "unit_yen": 12000.0,
               "listing_count": 100,
-              "landed_yen": 13658.45
+              "landed_yen": 14175.95
             },
             {
               "qty": 3,
               "qty_label": "3個",
-              "lot_yen": 34499.0,
-              "unit_yen": 11499.67,
-              "listing_count": 100,
-              "landed_yen": 13072.79
+              "lot_yen": 35500.0,
+              "unit_yen": 11833.33,
+              "listing_count": 99,
+              "landed_yen": 13418.13
             },
             {
               "qty": 4,
               "qty_label": "4個",
-              "lot_yen": 44700.0,
-              "unit_yen": 11175.0,
+              "lot_yen": 46099.0,
+              "unit_yen": 11524.75,
               "listing_count": 47,
-              "landed_yen": 12444.1
+              "landed_yen": 12806.09
             }
           ]
         },
         "ns": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "source": "snkrdunk_public_new_listing",
           "apparel_id": 721915,
-          "lot_yen": 29000.0,
-          "qty": 3,
-          "qty_label": "3個",
-          "unit_yen": 9666.67,
-          "listing_count": 21,
+          "lot_yen": 44986.0,
+          "qty": 4,
+          "qty_label": "4個",
+          "unit_yen": 11246.5,
+          "listing_count": 15,
           "lots": [
             {
               "qty": 1,
               "qty_label": "1個",
-              "lot_yen": 10199.0,
-              "unit_yen": 10199.0,
-              "listing_count": 78,
-              "landed_yen": 14067.86
+              "lot_yen": 11000.0,
+              "unit_yen": 11000.0,
+              "listing_count": 75,
+              "landed_yen": 14896.9
             },
             {
               "qty": 2,
               "qty_label": "2個",
-              "lot_yen": 21489.0,
-              "unit_yen": 10744.5,
-              "listing_count": 42,
-              "landed_yen": 12876.51
+              "lot_yen": 20800.0,
+              "unit_yen": 10400.0,
+              "listing_count": 41,
+              "landed_yen": 12519.95
             },
             {
               "qty": 3,
               "qty_label": "3個",
-              "lot_yen": 29000.0,
-              "unit_yen": 9666.67,
-              "listing_count": 21,
-              "landed_yen": 11175.64
+              "lot_yen": 34500.0,
+              "unit_yen": 11500.0,
+              "listing_count": 18,
+              "landed_yen": 13073.13
             },
             {
               "qty": 4,
               "qty_label": "4個",
-              "lot_yen": 44997.0,
-              "unit_yen": 11249.25,
+              "lot_yen": 44986.0,
+              "unit_yen": 11246.5,
               "listing_count": 15,
-              "landed_yen": 12520.95
+              "landed_yen": 12518.1
             }
           ]
         },
         "pc": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
-          "usd": 75.83,
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
+          "usd": 77.81,
           "source": "pricecharting_public_html"
         }
       },
@@ -1029,14 +1029,14 @@
       },
       "landed": {
         "shrink": {
-          "landed_yen": 8790.55,
-          "unit_yen": 7645.0,
+          "landed_yen": 8304.1,
+          "unit_yen": 7175.0,
           "qty": 4,
           "qty_label": "4個"
         },
         "ns": {
-          "landed_yen": 7605.22,
-          "unit_yen": 6499.75,
+          "landed_yen": 7551.14,
+          "unit_yen": 6447.5,
           "qty": 4,
           "qty_label": "4個"
         }
@@ -1052,9 +1052,9 @@
       "pc_url": "https://www.pricecharting.com/game/pokemon-japanese-storm-emeralda/booster-box",
       "release_date": "2026-07-31",
       "pricecharting_box_url": "https://www.pricecharting.com/game/pokemon-japanese-storm-emeralda/booster-box",
-      "pc_avg_usd": 76.0,
-      "pc_avg_hkd": 592.8,
-      "pc_avg_as_of": "2026-12-07 09:38 Asia/Shanghai",
+      "pc_avg_usd": 69.99,
+      "pc_avg_hkd": 545.92,
+      "pc_avg_as_of": "2026-12-14 16:50 Asia/Shanghai",
       "pc_avg_source": "pricecharting_ungraded_loose",
       "snkrdunk_shrink_id": 846048,
       "snkrdunk_shrink_url": "https://snkrdunk.com/en/trading-cards/846048",
@@ -1077,96 +1077,96 @@
       "pc_sr_ar_as_of": "2026-11-07 14:37 Asia/Shanghai",
       "sealed_box": {
         "shrink": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "source": "snkrdunk_public_new_listing",
           "apparel_id": 846048,
-          "lot_yen": 30580.0,
+          "lot_yen": 28700.0,
           "qty": 4,
           "qty_label": "4個",
-          "unit_yen": 7645.0,
-          "listing_count": 51,
+          "unit_yen": 7175.0,
+          "listing_count": 56,
           "lots": [
             {
               "qty": 1,
               "qty_label": "1個",
-              "lot_yen": 7300.0,
-              "unit_yen": 7300.0,
+              "lot_yen": 6800.0,
+              "unit_yen": 6800.0,
               "listing_count": 100,
-              "landed_yen": 11067.4
+              "landed_yen": 10549.9
             },
             {
               "qty": 2,
               "qty_label": "2個",
-              "lot_yen": 14600.0,
-              "unit_yen": 7300.0,
+              "lot_yen": 14100.0,
+              "unit_yen": 7050.0,
               "listing_count": 100,
-              "landed_yen": 9311.45
+              "landed_yen": 9052.7
             },
             {
               "qty": 3,
               "qty_label": "3個",
-              "lot_yen": 22950.0,
-              "unit_yen": 7650.0,
-              "listing_count": 85,
-              "landed_yen": 9088.38
+              "lot_yen": 21500.0,
+              "unit_yen": 7166.67,
+              "listing_count": 87,
+              "landed_yen": 8588.14
             },
             {
               "qty": 4,
               "qty_label": "4個",
-              "lot_yen": 30580.0,
-              "unit_yen": 7645.0,
-              "listing_count": 51,
-              "landed_yen": 8790.55
+              "lot_yen": 28700.0,
+              "unit_yen": 7175.0,
+              "listing_count": 56,
+              "landed_yen": 8304.1
             }
           ]
         },
         "ns": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "source": "snkrdunk_public_new_listing",
           "apparel_id": 846050,
-          "lot_yen": 25999.0,
+          "lot_yen": 25790.0,
           "qty": 4,
           "qty_label": "4個",
-          "unit_yen": 6499.75,
-          "listing_count": 21,
+          "unit_yen": 6447.5,
+          "listing_count": 23,
           "lots": [
             {
               "qty": 1,
               "qty_label": "1個",
-              "lot_yen": 6000.0,
-              "unit_yen": 6000.0,
+              "lot_yen": 6200.0,
+              "unit_yen": 6200.0,
               "listing_count": 100,
-              "landed_yen": 9721.9
+              "landed_yen": 9928.9
             },
             {
               "qty": 2,
               "qty_label": "2個",
-              "lot_yen": 12788.0,
-              "unit_yen": 6394.0,
-              "listing_count": 87,
-              "landed_yen": 8373.74
+              "lot_yen": 12549.0,
+              "unit_yen": 6274.5,
+              "listing_count": 83,
+              "landed_yen": 8250.06
             },
             {
               "qty": 3,
               "qty_label": "3個",
-              "lot_yen": 19000.0,
-              "unit_yen": 6333.33,
-              "listing_count": 39,
-              "landed_yen": 7725.63
+              "lot_yen": 18500.0,
+              "unit_yen": 6166.67,
+              "listing_count": 37,
+              "landed_yen": 7553.14
             },
             {
               "qty": 4,
               "qty_label": "4個",
-              "lot_yen": 25999.0,
-              "unit_yen": 6499.75,
-              "listing_count": 21,
-              "landed_yen": 7605.22
+              "lot_yen": 25790.0,
+              "unit_yen": 6447.5,
+              "listing_count": 23,
+              "landed_yen": 7551.14
             }
           ]
         },
         "pc": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
-          "usd": 76.0,
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
+          "usd": 69.99,
           "source": "pricecharting_public_html"
         }
       },
@@ -1187,10 +1187,10 @@
       },
       "landed": {
         "shrink": {
-          "landed_yen": 17955.47,
-          "unit_yen": 16500.0,
-          "qty": 4,
-          "qty_label": "4個"
+          "landed_yen": 20106.99,
+          "unit_yen": 18296.0,
+          "qty": 3,
+          "qty_label": "3個"
         }
       },
       "otachu_ev": null,
@@ -1206,7 +1206,7 @@
       "pricecharting_box_url": "https://www.pricecharting.com/game/pokemon-japanese-terastal-festival/booster-box",
       "pc_avg_usd": 88.49,
       "pc_avg_hkd": 690.22,
-      "pc_avg_as_of": "2026-12-07 09:38 Asia/Shanghai",
+      "pc_avg_as_of": "2026-12-14 16:50 Asia/Shanghai",
       "pc_avg_source": "pricecharting_ungraded_loose",
       "snkrdunk_shrink_id": 424297,
       "snkrdunk_shrink_url": "https://snkrdunk.com/en/trading-cards/424297",
@@ -1227,51 +1227,51 @@
       "pc_sr_ar_as_of": "2026-11-07 14:37 Asia/Shanghai",
       "sealed_box": {
         "shrink": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "source": "snkrdunk_public_new_listing",
           "apparel_id": 424297,
-          "lot_yen": 66000.0,
-          "qty": 4,
-          "qty_label": "4個",
-          "unit_yen": 16500.0,
-          "listing_count": 27,
+          "lot_yen": 54888.0,
+          "qty": 3,
+          "qty_label": "3個",
+          "unit_yen": 18296.0,
+          "listing_count": 41,
           "lots": [
             {
               "qty": 1,
               "qty_label": "1個",
-              "lot_yen": 16000.0,
-              "unit_yen": 16000.0,
+              "lot_yen": 17200.0,
+              "unit_yen": 17200.0,
               "listing_count": 100,
-              "landed_yen": 20071.9
+              "landed_yen": 21313.9
             },
             {
               "qty": 2,
               "qty_label": "2個",
-              "lot_yen": 32999.0,
-              "unit_yen": 16499.5,
-              "listing_count": 92,
-              "landed_yen": 18832.93
+              "lot_yen": 36400.0,
+              "unit_yen": 18200.0,
+              "listing_count": 65,
+              "landed_yen": 20592.95
             },
             {
               "qty": 3,
               "qty_label": "3個",
-              "lot_yen": 49200.0,
-              "unit_yen": 16400.0,
-              "listing_count": 51,
-              "landed_yen": 18144.63
+              "lot_yen": 54888.0,
+              "unit_yen": 18296.0,
+              "listing_count": 41,
+              "landed_yen": 20106.99
             },
             {
               "qty": 4,
               "qty_label": "4個",
-              "lot_yen": 66000.0,
-              "unit_yen": 16500.0,
-              "listing_count": 27,
-              "landed_yen": 17955.47
+              "lot_yen": 77000.0,
+              "unit_yen": 19250.0,
+              "listing_count": 20,
+              "landed_yen": 20801.72
             }
           ]
         },
         "pc": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "usd": 88.49,
           "source": "pricecharting_public_html"
         }
@@ -1292,14 +1292,14 @@
       },
       "landed": {
         "shrink": {
-          "landed_yen": 23595.64,
-          "unit_yen": 21666.67,
-          "qty": 3,
-          "qty_label": "3個"
+          "landed_yen": 24163.7,
+          "unit_yen": 21650.0,
+          "qty": 2,
+          "qty_label": "2個"
         },
         "ns": {
-          "landed_yen": 22659.4,
-          "unit_yen": 18500.0,
+          "landed_yen": 23175.87,
+          "unit_yen": 18999.0,
           "qty": 1,
           "qty_label": "1個"
         }
@@ -1316,9 +1316,9 @@
       "release_date": "2025-06-06",
       "method_note": "SV hot-batch haircuts: SAR/BWR×1.0 (UI default SAR×0.9 may understate HC vs snapshot); AR×0.50×4.0 included.",
       "pricecharting_box_url": "https://www.pricecharting.com/game/pokemon-japanese-black-bolt/booster-box",
-      "pc_avg_usd": 102.65,
-      "pc_avg_hkd": 800.67,
-      "pc_avg_as_of": "2026-12-07 09:38 Asia/Shanghai",
+      "pc_avg_usd": 98.61,
+      "pc_avg_hkd": 769.16,
+      "pc_avg_as_of": "2026-12-14 16:50 Asia/Shanghai",
       "pc_avg_source": "pricecharting_ungraded_loose",
       "snkrdunk_shrink_id": 584770,
       "snkrdunk_shrink_url": "https://snkrdunk.com/en/trading-cards/584770",
@@ -1341,38 +1341,38 @@
       "pc_sr_ar_as_of": "2026-11-07 14:37 Asia/Shanghai",
       "sealed_box": {
         "shrink": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "source": "snkrdunk_public_new_listing",
           "apparel_id": 584770,
-          "lot_yen": 65000.0,
-          "qty": 3,
-          "qty_label": "3個",
-          "unit_yen": 21666.67,
-          "listing_count": 11,
+          "lot_yen": 43300.0,
+          "qty": 2,
+          "qty_label": "2個",
+          "unit_yen": 21650.0,
+          "listing_count": 29,
           "lots": [
             {
               "qty": 1,
               "qty_label": "1個",
-              "lot_yen": 20500.0,
-              "unit_yen": 20500.0,
+              "lot_yen": 21600.0,
+              "unit_yen": 21600.0,
               "listing_count": 100,
-              "landed_yen": 24729.4
+              "landed_yen": 25867.9
             },
             {
               "qty": 2,
               "qty_label": "2個",
-              "lot_yen": 49000.0,
-              "unit_yen": 24500.0,
-              "listing_count": 27,
-              "landed_yen": 27113.45
+              "lot_yen": 43300.0,
+              "unit_yen": 21650.0,
+              "listing_count": 29,
+              "landed_yen": 24163.7
             },
             {
               "qty": 3,
               "qty_label": "3個",
-              "lot_yen": 65000.0,
-              "unit_yen": 21666.67,
+              "lot_yen": 67000.0,
+              "unit_yen": 22333.33,
               "listing_count": 11,
-              "landed_yen": 23595.64
+              "landed_yen": 24285.63
             },
             {
               "qty": 4,
@@ -1385,22 +1385,22 @@
           ]
         },
         "ns": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "source": "snkrdunk_public_new_listing",
           "apparel_id": 586840,
-          "lot_yen": 18500.0,
+          "lot_yen": 18999.0,
           "qty": 1,
           "qty_label": "1個",
-          "unit_yen": 18500.0,
-          "listing_count": 17,
+          "unit_yen": 18999.0,
+          "listing_count": 24,
           "lots": [
             {
               "qty": 1,
               "qty_label": "1個",
-              "lot_yen": 18500.0,
-              "unit_yen": 18500.0,
-              "listing_count": 17,
-              "landed_yen": 22659.4
+              "lot_yen": 18999.0,
+              "unit_yen": 18999.0,
+              "listing_count": 24,
+              "landed_yen": 23175.87
             },
             {
               "qty": 2,
@@ -1421,8 +1421,8 @@
           ]
         },
         "pc": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
-          "usd": 102.65,
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
+          "usd": 98.61,
           "source": "pricecharting_public_html"
         }
       },
@@ -1444,8 +1444,8 @@
       },
       "landed": {
         "shrink": {
-          "landed_yen": 22973.45,
-          "unit_yen": 20500.0,
+          "landed_yen": 22972.93,
+          "unit_yen": 20499.5,
           "qty": 2,
           "qty_label": "2個"
         },
@@ -1468,9 +1468,9 @@
       "release_date": "2025-06-06",
       "method_note": "SV hot-batch haircuts: SAR/BWR×1.0 (UI default SAR×0.9 may understate HC vs snapshot); AR×0.50×4.0 included.",
       "pricecharting_box_url": "https://www.pricecharting.com/game/pokemon-japanese-white-flare/booster-box",
-      "pc_avg_usd": 109.48,
-      "pc_avg_hkd": 853.94,
-      "pc_avg_as_of": "2026-12-07 09:38 Asia/Shanghai",
+      "pc_avg_usd": 115.0,
+      "pc_avg_hkd": 897.0,
+      "pc_avg_as_of": "2026-12-14 16:50 Asia/Shanghai",
       "pc_avg_source": "pricecharting_ungraded_loose",
       "snkrdunk_shrink_id": 584772,
       "snkrdunk_shrink_url": "https://snkrdunk.com/en/trading-cards/584772",
@@ -1492,30 +1492,30 @@
       "pc_sr_ar_as_of": "2026-11-07 14:37 Asia/Shanghai",
       "sealed_box": {
         "shrink": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "source": "snkrdunk_public_new_listing",
           "apparel_id": 584772,
-          "lot_yen": 41000.0,
+          "lot_yen": 40999.0,
           "qty": 2,
           "qty_label": "2個",
-          "unit_yen": 20500.0,
-          "listing_count": 24,
+          "unit_yen": 20499.5,
+          "listing_count": 26,
           "lots": [
             {
               "qty": 1,
               "qty_label": "1個",
-              "lot_yen": 19400.0,
-              "unit_yen": 19400.0,
+              "lot_yen": 20400.0,
+              "unit_yen": 20400.0,
               "listing_count": 100,
-              "landed_yen": 23590.9
+              "landed_yen": 24625.9
             },
             {
               "qty": 2,
               "qty_label": "2個",
-              "lot_yen": 41000.0,
-              "unit_yen": 20500.0,
-              "listing_count": 24,
-              "landed_yen": 22973.45
+              "lot_yen": 40999.0,
+              "unit_yen": 20499.5,
+              "listing_count": 26,
+              "landed_yen": 22972.93
             },
             {
               "qty": 3,
@@ -1536,7 +1536,7 @@
           ]
         },
         "ns": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "source": "snkrdunk_public_new_listing",
           "apparel_id": 586841,
           "lot_yen": 38999.0,
@@ -1550,7 +1550,7 @@
               "qty_label": "1個",
               "lot_yen": 17899.0,
               "unit_yen": 17899.0,
-              "listing_count": 30,
+              "listing_count": 29,
               "landed_yen": 22037.37
             },
             {
@@ -1564,8 +1564,8 @@
           ]
         },
         "pc": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
-          "usd": 109.48,
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
+          "usd": 115.0,
           "source": "pricecharting_public_html"
         }
       },
@@ -1588,14 +1588,14 @@
       },
       "landed": {
         "shrink": {
-          "landed_yen": 17487.95,
-          "unit_yen": 15200.0,
+          "landed_yen": 18056.68,
+          "unit_yen": 15749.5,
           "qty": 2,
           "qty_label": "2個"
         },
         "ns": {
-          "landed_yen": 15987.2,
-          "unit_yen": 13750.0,
+          "landed_yen": 17798.45,
+          "unit_yen": 15500.0,
           "qty": 2,
           "qty_label": "2個"
         }
@@ -1612,9 +1612,9 @@
       "release_date": "2023-12-01",
       "method_note": "SV batch3: SAR/BWR×1.0 (hot-batch); Pokegto rates. UI default SAR×0.9 may differ slightly.",
       "pricecharting_box_url": "https://www.pricecharting.com/game/pokemon-japanese-shiny-treasure-ex/booster-box",
-      "pc_avg_usd": 93.04,
-      "pc_avg_hkd": 725.71,
-      "pc_avg_as_of": "2026-12-07 09:38 Asia/Shanghai",
+      "pc_avg_usd": 90.54,
+      "pc_avg_hkd": 706.21,
+      "pc_avg_as_of": "2026-12-14 16:50 Asia/Shanghai",
       "pc_avg_source": "pricecharting_ungraded_loose",
       "snkrdunk_shrink_id": 151755,
       "snkrdunk_shrink_url": "https://snkrdunk.com/en/trading-cards/151755",
@@ -1637,74 +1637,74 @@
       "pc_sr_ar_as_of": "2026-11-07 14:37 Asia/Shanghai",
       "sealed_box": {
         "shrink": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "source": "snkrdunk_public_new_listing",
           "apparel_id": 151755,
-          "lot_yen": 30400.0,
+          "lot_yen": 31499.0,
           "qty": 2,
           "qty_label": "2個",
-          "unit_yen": 15200.0,
+          "unit_yen": 15749.5,
           "listing_count": 59,
           "lots": [
             {
               "qty": 1,
               "qty_label": "1個",
-              "lot_yen": 13899.0,
-              "unit_yen": 13899.0,
+              "lot_yen": 16350.0,
+              "unit_yen": 16350.0,
               "listing_count": 100,
-              "landed_yen": 17897.36
+              "landed_yen": 20434.15
             },
             {
               "qty": 2,
               "qty_label": "2個",
-              "lot_yen": 30400.0,
-              "unit_yen": 15200.0,
+              "lot_yen": 31499.0,
+              "unit_yen": 15749.5,
               "listing_count": 59,
-              "landed_yen": 17487.95
+              "landed_yen": 18056.68
             },
             {
               "qty": 3,
               "qty_label": "3個",
-              "lot_yen": 48800.0,
-              "unit_yen": 16266.67,
-              "listing_count": 48,
-              "landed_yen": 18006.64
+              "lot_yen": 51888.0,
+              "unit_yen": 17296.0,
+              "listing_count": 42,
+              "landed_yen": 19071.99
             },
             {
               "qty": 4,
               "qty_label": "4個",
-              "lot_yen": 73000.0,
-              "unit_yen": 18250.0,
+              "lot_yen": 72888.0,
+              "unit_yen": 18222.0,
               "listing_count": 15,
-              "landed_yen": 19766.72
+              "landed_yen": 19737.74
             }
           ]
         },
         "ns": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "source": "snkrdunk_public_new_listing",
           "apparel_id": 567438,
-          "lot_yen": 27500.0,
+          "lot_yen": 31000.0,
           "qty": 2,
           "qty_label": "2個",
-          "unit_yen": 13750.0,
-          "listing_count": 13,
+          "unit_yen": 15500.0,
+          "listing_count": 11,
           "lots": [
             {
               "qty": 1,
               "qty_label": "1個",
-              "lot_yen": 15900.0,
-              "unit_yen": 15900.0,
-              "listing_count": 25,
-              "landed_yen": 19968.4
+              "lot_yen": 15700.0,
+              "unit_yen": 15700.0,
+              "listing_count": 28,
+              "landed_yen": 19761.4
             },
             {
               "qty": 2,
               "qty_label": "2個",
-              "lot_yen": 27500.0,
-              "unit_yen": 13750.0,
-              "listing_count": 13,
-              "landed_yen": 15987.2
+              "lot_yen": 31000.0,
+              "unit_yen": 15500.0,
+              "listing_count": 11,
+              "landed_yen": 17798.45
             },
             {
               "qty": 3,
@@ -1725,8 +1725,8 @@
           ]
         },
         "pc": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
-          "usd": 93.04,
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
+          "usd": 90.54,
           "source": "pricecharting_public_html"
         }
       },
@@ -1748,10 +1748,10 @@
       },
       "landed": {
         "shrink": {
-          "landed_yen": 19800.63,
-          "unit_yen": 18000.0,
-          "qty": 3,
-          "qty_label": "3個"
+          "landed_yen": 19868.45,
+          "unit_yen": 17500.0,
+          "qty": 2,
+          "qty_label": "2個"
         },
         "ns": {
           "landed_yen": 15212.724999999999,
@@ -1771,9 +1771,9 @@
       "release_date": "2023-07-28",
       "method_note": "SV batch3: SAR/BWR×1.0 (hot-batch); Pokegto rates. UI default SAR×0.9 may differ slightly.",
       "pricecharting_box_url": "https://www.pricecharting.com/game/pokemon-japanese-ruler-of-the-black-flame/booster-box",
-      "pc_avg_usd": 113.26,
-      "pc_avg_hkd": 883.43,
-      "pc_avg_as_of": "2026-12-07 09:38 Asia/Shanghai",
+      "pc_avg_usd": 119.99,
+      "pc_avg_hkd": 935.92,
+      "pc_avg_as_of": "2026-12-14 16:50 Asia/Shanghai",
       "pc_avg_source": "pricecharting_ungraded_loose",
       "snkrdunk_shrink_id": 127743,
       "snkrdunk_shrink_url": "https://snkrdunk.com/en/trading-cards/127743",
@@ -1796,38 +1796,38 @@
       "pc_sr_ar_as_of": "2026-11-07 14:37 Asia/Shanghai",
       "sealed_box": {
         "shrink": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "source": "snkrdunk_public_new_listing",
           "apparel_id": 127743,
-          "lot_yen": 54000.0,
-          "qty": 3,
-          "qty_label": "3個",
-          "unit_yen": 18000.0,
-          "listing_count": 18,
+          "lot_yen": 35000.0,
+          "qty": 2,
+          "qty_label": "2個",
+          "unit_yen": 17500.0,
+          "listing_count": 55,
           "lots": [
             {
               "qty": 1,
               "qty_label": "1個",
-              "lot_yen": 16480.0,
-              "unit_yen": 16480.0,
+              "lot_yen": 17650.0,
+              "unit_yen": 17650.0,
               "listing_count": 100,
-              "landed_yen": 20568.7
+              "landed_yen": 21779.65
             },
             {
               "qty": 2,
               "qty_label": "2個",
-              "lot_yen": 36000.0,
-              "unit_yen": 18000.0,
-              "listing_count": 54,
-              "landed_yen": 20385.95
+              "lot_yen": 35000.0,
+              "unit_yen": 17500.0,
+              "listing_count": 55,
+              "landed_yen": 19868.45
             },
             {
               "qty": 3,
               "qty_label": "3個",
-              "lot_yen": 54000.0,
-              "unit_yen": 18000.0,
+              "lot_yen": 59700.0,
+              "unit_yen": 19900.0,
               "listing_count": 18,
-              "landed_yen": 19800.63
+              "landed_yen": 21767.13
             },
             {
               "qty": 4,
@@ -1840,8 +1840,8 @@
           ]
         },
         "pc": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
-          "usd": 113.26,
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
+          "usd": 119.99,
           "source": "pricecharting_public_html"
         }
       }
@@ -1862,8 +1862,8 @@
       },
       "landed": {
         "shrink": {
-          "landed_yen": 17746.7,
-          "unit_yen": 15450.0,
+          "landed_yen": 16504.7,
+          "unit_yen": 14250.0,
           "qty": 2,
           "qty_label": "2個"
         },
@@ -1888,7 +1888,7 @@
       "pricecharting_box_url": "https://www.pricecharting.com/game/pokemon-japanese-paradise-dragona/booster-box",
       "pc_avg_usd": 78.84,
       "pc_avg_hkd": 614.95,
-      "pc_avg_as_of": "2026-12-07 09:38 Asia/Shanghai",
+      "pc_avg_as_of": "2026-12-14 16:50 Asia/Shanghai",
       "pc_avg_source": "pricecharting_ungraded_loose",
       "snkrdunk_shrink_id": 342761,
       "snkrdunk_shrink_url": "https://snkrdunk.com/en/trading-cards/342761",
@@ -1911,30 +1911,30 @@
       "pc_sr_ar_as_of": "2026-11-07 14:37 Asia/Shanghai",
       "sealed_box": {
         "shrink": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "source": "snkrdunk_public_new_listing",
           "apparel_id": 342761,
-          "lot_yen": 30900.0,
+          "lot_yen": 28500.0,
           "qty": 2,
           "qty_label": "2個",
-          "unit_yen": 15450.0,
+          "unit_yen": 14250.0,
           "listing_count": 19,
           "lots": [
             {
               "qty": 1,
               "qty_label": "1個",
-              "lot_yen": 14799.0,
-              "unit_yen": 14799.0,
-              "listing_count": 69,
-              "landed_yen": 18828.86
+              "lot_yen": 14000.0,
+              "unit_yen": 14000.0,
+              "listing_count": 73,
+              "landed_yen": 18001.9
             },
             {
               "qty": 2,
               "qty_label": "2個",
-              "lot_yen": 30900.0,
-              "unit_yen": 15450.0,
+              "lot_yen": 28500.0,
+              "unit_yen": 14250.0,
               "listing_count": 19,
-              "landed_yen": 17746.7
+              "landed_yen": 16504.7
             },
             {
               "qty": 3,
@@ -1955,7 +1955,7 @@
           ]
         },
         "ns": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "source": "snkrdunk_public_new_listing",
           "apparel_id": 567445,
           "lot_yen": 29999.0,
@@ -1975,7 +1975,7 @@
           ]
         },
         "pc": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "usd": 78.84,
           "source": "pricecharting_public_html"
         }
@@ -1998,10 +1998,10 @@
       },
       "landed": {
         "shrink": {
-          "landed_yen": 20385.95,
-          "unit_yen": 18000.0,
-          "qty": 2,
-          "qty_label": "2個"
+          "landed_yen": 20485.9,
+          "unit_yen": 16400.0,
+          "qty": 1,
+          "qty_label": "1個"
         }
       },
       "otachu_ev": null,
@@ -2016,9 +2016,9 @@
       "release_date": "2023-03-10",
       "method_note": "SV batch3: SAR/BWR×1.0 (hot-batch); Pokegto rates. UI default SAR×0.9 may differ slightly.",
       "pricecharting_box_url": "https://www.pricecharting.com/game/pokemon-japanese-triplet-beat/booster-box",
-      "pc_avg_usd": 111.61,
-      "pc_avg_hkd": 870.56,
-      "pc_avg_as_of": "2026-12-07 09:38 Asia/Shanghai",
+      "pc_avg_usd": 101.03,
+      "pc_avg_hkd": 788.03,
+      "pc_avg_as_of": "2026-12-14 16:50 Asia/Shanghai",
       "pc_avg_source": "pricecharting_ungraded_loose",
       "snkrdunk_shrink_id": 111467,
       "snkrdunk_shrink_url": "https://snkrdunk.com/en/trading-cards/111467",
@@ -2040,30 +2040,30 @@
       "pc_sr_ar_as_of": "2026-11-07 14:37 Asia/Shanghai",
       "sealed_box": {
         "shrink": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "source": "snkrdunk_public_new_listing",
           "apparel_id": 111467,
-          "lot_yen": 36000.0,
-          "qty": 2,
-          "qty_label": "2個",
-          "unit_yen": 18000.0,
-          "listing_count": 17,
+          "lot_yen": 16400.0,
+          "qty": 1,
+          "qty_label": "1個",
+          "unit_yen": 16400.0,
+          "listing_count": 91,
           "lots": [
             {
               "qty": 1,
               "qty_label": "1個",
-              "lot_yen": 16450.0,
-              "unit_yen": 16450.0,
-              "listing_count": 92,
-              "landed_yen": 20537.65
+              "lot_yen": 16400.0,
+              "unit_yen": 16400.0,
+              "listing_count": 91,
+              "landed_yen": 20485.9
             },
             {
               "qty": 2,
               "qty_label": "2個",
-              "lot_yen": 36000.0,
-              "unit_yen": 18000.0,
-              "listing_count": 17,
-              "landed_yen": 20385.95
+              "lot_yen": 40999.0,
+              "unit_yen": 20499.5,
+              "listing_count": 16,
+              "landed_yen": 22972.93
             },
             {
               "qty": 3,
@@ -2076,8 +2076,8 @@
           ]
         },
         "pc": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
-          "usd": 111.61,
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
+          "usd": 101.03,
           "source": "pricecharting_public_html"
         }
       }
@@ -2097,10 +2097,10 @@
       },
       "landed": {
         "shrink": {
-          "landed_yen": 16763.45,
-          "unit_yen": 14500.0,
-          "qty": 2,
-          "qty_label": "2個"
+          "landed_yen": 15315.64,
+          "unit_yen": 13666.67,
+          "qty": 3,
+          "qty_label": "3個"
         }
       },
       "otachu_ev": null,
@@ -2115,9 +2115,9 @@
       "release_date": "2023-01-20",
       "method_note": "SV batch3: SAR/BWR×1.0 (hot-batch); Pokegto rates. UI default SAR×0.9 may differ slightly.",
       "pricecharting_box_url": "https://www.pricecharting.com/game/pokemon-japanese-scarlet-ex/booster-box",
-      "pc_avg_usd": 84.11,
-      "pc_avg_hkd": 656.06,
-      "pc_avg_as_of": "2026-12-07 09:38 Asia/Shanghai",
+      "pc_avg_usd": 80.73,
+      "pc_avg_hkd": 629.69,
+      "pc_avg_as_of": "2026-12-14 16:50 Asia/Shanghai",
       "pc_avg_source": "pricecharting_ungraded_loose",
       "snkrdunk_shrink_id": 106863,
       "snkrdunk_shrink_url": "https://snkrdunk.com/en/trading-cards/106863",
@@ -2139,44 +2139,44 @@
       "pc_sr_ar_as_of": "2026-11-07 14:37 Asia/Shanghai",
       "sealed_box": {
         "shrink": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "source": "snkrdunk_public_new_listing",
           "apparel_id": 106863,
-          "lot_yen": 29000.0,
-          "qty": 2,
-          "qty_label": "2個",
-          "unit_yen": 14500.0,
-          "listing_count": 10,
+          "lot_yen": 41000.0,
+          "qty": 3,
+          "qty_label": "3個",
+          "unit_yen": 13666.67,
+          "listing_count": 6,
           "lots": [
             {
               "qty": 1,
               "qty_label": "1個",
-              "lot_yen": 13700.0,
-              "unit_yen": 13700.0,
-              "listing_count": 68,
-              "landed_yen": 17691.4
+              "lot_yen": 12000.0,
+              "unit_yen": 12000.0,
+              "listing_count": 69,
+              "landed_yen": 15931.9
             },
             {
               "qty": 2,
               "qty_label": "2個",
               "lot_yen": 29000.0,
               "unit_yen": 14500.0,
-              "listing_count": 10,
+              "listing_count": 9,
               "landed_yen": 16763.45
             },
             {
-              "qty": 4,
-              "qty_label": "4個",
-              "lot_yen": 72900.0,
-              "unit_yen": 18225.0,
-              "listing_count": 2,
-              "landed_yen": 19740.85
+              "qty": 3,
+              "qty_label": "3個",
+              "lot_yen": 41000.0,
+              "unit_yen": 13666.67,
+              "listing_count": 6,
+              "landed_yen": 15315.64
             }
           ]
         },
         "pc": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
-          "usd": 84.11,
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
+          "usd": 80.73,
           "source": "pricecharting_public_html"
         }
       }
@@ -2196,16 +2196,16 @@
       },
       "landed": {
         "shrink": {
-          "landed_yen": 20232.47,
-          "unit_yen": 18700.0,
-          "qty": 4,
-          "qty_label": "4個"
+          "landed_yen": 21491.13,
+          "unit_yen": 19633.33,
+          "qty": 3,
+          "qty_label": "3個"
         },
         "ns": {
-          "landed_yen": 18472.97,
-          "unit_yen": 17000.0,
-          "qty": 4,
-          "qty_label": "4個"
+          "landed_yen": 18253.85,
+          "unit_yen": 15940.0,
+          "qty": 2,
+          "qty_label": "2個"
         }
       },
       "otachu_ev": null,
@@ -2219,9 +2219,9 @@
       "release_date": "2026-09-16",
       "method_note": "Pokegto ~720BOX rates; FUR≈1/6. No PSA/CGC (too new). Haircuts: FUR/SAR 10%, AR/S 50%.",
       "pricecharting_box_url": "https://www.pricecharting.com/game/pokemon-japanese-30th-celebration/booster-box",
-      "pc_avg_usd": 141.39,
-      "pc_avg_hkd": 1102.84,
-      "pc_avg_as_of": "2026-12-07 09:38 Asia/Shanghai",
+      "pc_avg_usd": 127.5,
+      "pc_avg_hkd": 994.5,
+      "pc_avg_as_of": "2026-12-14 16:50 Asia/Shanghai",
       "pc_avg_source": "pricecharting_ungraded_loose",
       "snkrdunk_shrink_id": 881421,
       "snkrdunk_shrink_url": "https://snkrdunk.com/en/trading-cards/881421",
@@ -2242,96 +2242,96 @@
       "pc_sr_ar_as_of": "2026-11-07 14:37 Asia/Shanghai",
       "sealed_box": {
         "shrink": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "source": "snkrdunk_public_new_listing",
           "apparel_id": 881421,
-          "lot_yen": 74800.0,
-          "qty": 4,
-          "qty_label": "4個",
-          "unit_yen": 18700.0,
-          "listing_count": 48,
+          "lot_yen": 58900.0,
+          "qty": 3,
+          "qty_label": "3個",
+          "unit_yen": 19633.33,
+          "listing_count": 100,
           "lots": [
             {
               "qty": 1,
               "qty_label": "1個",
-              "lot_yen": 17900.0,
-              "unit_yen": 17900.0,
+              "lot_yen": 19390.0,
+              "unit_yen": 19390.0,
               "listing_count": 100,
-              "landed_yen": 22038.4
+              "landed_yen": 23580.55
             },
             {
               "qty": 2,
               "qty_label": "2個",
-              "lot_yen": 36700.0,
-              "unit_yen": 18350.0,
+              "lot_yen": 39200.0,
+              "unit_yen": 19600.0,
               "listing_count": 100,
-              "landed_yen": 20748.2
+              "landed_yen": 22041.95
             },
             {
               "qty": 3,
               "qty_label": "3個",
-              "lot_yen": 56500.0,
-              "unit_yen": 18833.33,
-              "listing_count": 97,
-              "landed_yen": 20663.13
+              "lot_yen": 58900.0,
+              "unit_yen": 19633.33,
+              "listing_count": 100,
+              "landed_yen": 21491.13
             },
             {
               "qty": 4,
               "qty_label": "4個",
-              "lot_yen": 74800.0,
-              "unit_yen": 18700.0,
-              "listing_count": 48,
-              "landed_yen": 20232.47
+              "lot_yen": 82800.0,
+              "unit_yen": 20700.0,
+              "listing_count": 47,
+              "landed_yen": 22302.47
             }
           ]
         },
         "ns": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "source": "snkrdunk_public_new_listing",
           "apparel_id": 881427,
-          "lot_yen": 68000.0,
-          "qty": 4,
-          "qty_label": "4個",
-          "unit_yen": 17000.0,
-          "listing_count": 9,
+          "lot_yen": 31880.0,
+          "qty": 2,
+          "qty_label": "2個",
+          "unit_yen": 15940.0,
+          "listing_count": 81,
           "lots": [
             {
               "qty": 1,
               "qty_label": "1個",
-              "lot_yen": 15799.0,
-              "unit_yen": 15799.0,
+              "lot_yen": 14800.0,
+              "unit_yen": 14800.0,
               "listing_count": 100,
-              "landed_yen": 19863.86
+              "landed_yen": 18829.9
             },
             {
               "qty": 2,
               "qty_label": "2個",
-              "lot_yen": 33500.0,
-              "unit_yen": 16750.0,
-              "listing_count": 38,
-              "landed_yen": 19092.2
+              "lot_yen": 31880.0,
+              "unit_yen": 15940.0,
+              "listing_count": 81,
+              "landed_yen": 18253.85
             },
             {
               "qty": 3,
               "qty_label": "3個",
-              "lot_yen": 52800.0,
-              "unit_yen": 17600.0,
-              "listing_count": 16,
-              "landed_yen": 19386.63
+              "lot_yen": 51000.0,
+              "unit_yen": 17000.0,
+              "listing_count": 23,
+              "landed_yen": 18765.63
             },
             {
               "qty": 4,
               "qty_label": "4個",
-              "lot_yen": 68000.0,
-              "unit_yen": 17000.0,
-              "listing_count": 9,
-              "landed_yen": 18472.97
+              "lot_yen": 71000.0,
+              "unit_yen": 17750.0,
+              "listing_count": 10,
+              "landed_yen": 19249.22
             }
           ]
         },
         "pc": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
-          "usd": 141.39,
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
+          "usd": 127.5,
           "source": "pricecharting_public_html"
         }
       },
@@ -2354,10 +2354,10 @@
       },
       "landed": {
         "shrink": {
-          "landed_yen": 45382.97,
-          "unit_yen": 43000.0,
-          "qty": 4,
-          "qty_label": "4個"
+          "landed_yen": 47968.7,
+          "unit_yen": 44650.0,
+          "qty": 2,
+          "qty_label": "2個"
         },
         "ns": {
           "landed_yen": 42174.475,
@@ -2376,9 +2376,9 @@
       "release_date": "2023-06-16",
       "method_note": "SV hot-batch Grade-A filled; PSA not backfilled in this pass (optional later). Live haircut defaults SAR 10%.",
       "pricecharting_box_url": "https://www.pricecharting.com/game/pokemon-japanese-scarlet-&-violet-151/booster-box",
-      "pc_avg_usd": 224.38,
-      "pc_avg_hkd": 1750.16,
-      "pc_avg_as_of": "2026-12-07 09:38 Asia/Shanghai",
+      "pc_avg_usd": 221.87,
+      "pc_avg_hkd": 1730.59,
+      "pc_avg_as_of": "2026-12-14 16:50 Asia/Shanghai",
       "pc_avg_source": "pricecharting_ungraded_loose",
       "snkrdunk_shrink_id": 118914,
       "snkrdunk_shrink_url": "https://snkrdunk.com/en/trading-cards/118914",
@@ -2400,52 +2400,52 @@
       "pc_sr_ar_as_of": "2026-11-07 14:37 Asia/Shanghai",
       "sealed_box": {
         "shrink": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "source": "snkrdunk_public_new_listing",
           "apparel_id": 118914,
-          "lot_yen": 172000.0,
-          "qty": 4,
-          "qty_label": "4個",
-          "unit_yen": 43000.0,
-          "listing_count": 22,
+          "lot_yen": 89300.0,
+          "qty": 2,
+          "qty_label": "2個",
+          "unit_yen": 44650.0,
+          "listing_count": 87,
           "lots": [
             {
               "qty": 1,
               "qty_label": "1個",
-              "lot_yen": 42500.0,
-              "unit_yen": 42500.0,
+              "lot_yen": 43655.0,
+              "unit_yen": 43655.0,
               "listing_count": 100,
-              "landed_yen": 47499.4
+              "landed_yen": 48694.82
             },
             {
               "qty": 2,
               "qty_label": "2個",
-              "lot_yen": 87000.0,
-              "unit_yen": 43500.0,
-              "listing_count": 97,
-              "landed_yen": 46778.45
+              "lot_yen": 89300.0,
+              "unit_yen": 44650.0,
+              "listing_count": 87,
+              "landed_yen": 47968.7
             },
             {
               "qty": 3,
               "qty_label": "3個",
-              "lot_yen": 137998.0,
-              "unit_yen": 45999.33,
-              "listing_count": 42,
-              "landed_yen": 48779.94
+              "lot_yen": 137500.0,
+              "unit_yen": 45833.33,
+              "listing_count": 38,
+              "landed_yen": 48608.13
             },
             {
               "qty": 4,
               "qty_label": "4個",
-              "lot_yen": 172000.0,
-              "unit_yen": 43000.0,
-              "listing_count": 22,
-              "landed_yen": 45382.97
+              "lot_yen": 199999.0,
+              "unit_yen": 49999.75,
+              "listing_count": 20,
+              "landed_yen": 52627.72
             }
           ]
         },
         "pc": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
-          "usd": 224.38,
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
+          "usd": 221.87,
           "source": "pricecharting_public_html"
         }
       }
@@ -2466,10 +2466,10 @@
       },
       "landed": {
         "shrink": {
-          "landed_yen": 29904.4,
-          "unit_yen": 25500.0,
-          "qty": 1,
-          "qty_label": "1個"
+          "landed_yen": 28770.64,
+          "unit_yen": 26666.67,
+          "qty": 3,
+          "qty_label": "3個"
         }
       },
       "otachu_ev": null,
@@ -2483,9 +2483,9 @@
       "release_date": "2024-10-18",
       "method_note": "SV hot-batch Grade-A filled; PSA not backfilled in this pass (optional later). Live haircut defaults SAR 10%.",
       "pricecharting_box_url": "https://www.pricecharting.com/game/pokemon-japanese-super-electric-breaker/booster-box",
-      "pc_avg_usd": 110.5,
-      "pc_avg_hkd": 861.9,
-      "pc_avg_as_of": "2026-12-07 09:38 Asia/Shanghai",
+      "pc_avg_usd": 110.25,
+      "pc_avg_hkd": 859.95,
+      "pc_avg_as_of": "2026-12-14 16:50 Asia/Shanghai",
       "pc_avg_source": "pricecharting_ungraded_loose",
       "snkrdunk_shrink_id": 395189,
       "snkrdunk_shrink_url": "https://snkrdunk.com/en/trading-cards/395189",
@@ -2508,44 +2508,52 @@
       "pc_sr_ar_as_of": "2026-11-07 14:37 Asia/Shanghai",
       "sealed_box": {
         "shrink": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "source": "snkrdunk_public_new_listing",
           "apparel_id": 395189,
-          "lot_yen": 25500.0,
-          "qty": 1,
-          "qty_label": "1個",
-          "unit_yen": 25500.0,
-          "listing_count": 100,
+          "lot_yen": 80000.0,
+          "qty": 3,
+          "qty_label": "3個",
+          "unit_yen": 26666.67,
+          "listing_count": 6,
           "lots": [
             {
               "qty": 1,
               "qty_label": "1個",
-              "lot_yen": 25500.0,
-              "unit_yen": 25500.0,
+              "lot_yen": 25999.0,
+              "unit_yen": 25999.0,
               "listing_count": 100,
-              "landed_yen": 29904.4
+              "landed_yen": 30420.86
             },
             {
               "qty": 2,
               "qty_label": "2個",
-              "lot_yen": 56999.0,
-              "unit_yen": 28499.5,
-              "listing_count": 24,
-              "landed_yen": 31252.93
+              "lot_yen": 60500.0,
+              "unit_yen": 30250.0,
+              "listing_count": 20,
+              "landed_yen": 33064.7
             },
             {
               "qty": 3,
               "qty_label": "3個",
-              "lot_yen": 96000.0,
-              "unit_yen": 32000.0,
-              "listing_count": 5,
-              "landed_yen": 34290.63
+              "lot_yen": 80000.0,
+              "unit_yen": 26666.67,
+              "listing_count": 6,
+              "landed_yen": 28770.64
+            },
+            {
+              "qty": 4,
+              "qty_label": "4個",
+              "lot_yen": 120000.0,
+              "unit_yen": 30000.0,
+              "listing_count": 3,
+              "landed_yen": 31927.97
             }
           ]
         },
         "pc": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
-          "usd": 110.5,
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
+          "usd": 110.25,
           "source": "pricecharting_public_html"
         }
       }
@@ -2566,10 +2574,10 @@
       },
       "landed": {
         "shrink": {
-          "landed_yen": 24113.14,
-          "unit_yen": 22166.67,
-          "qty": 3,
-          "qty_label": "3個"
+          "landed_yen": 23389.22,
+          "unit_yen": 21750.0,
+          "qty": 4,
+          "qty_label": "4個"
         },
         "ns": {
           "landed_yen": 23647.97,
@@ -2589,9 +2597,9 @@
       "release_date": "2025-04-18",
       "method_note": "SV hot-batch Grade-A filled; PSA not backfilled in this pass (optional later). Live haircut defaults SAR 10%.",
       "pricecharting_box_url": "https://www.pricecharting.com/game/pokemon-japanese-glory-of-team-rocket/booster-box",
-      "pc_avg_usd": 129.58,
-      "pc_avg_hkd": 1010.72,
-      "pc_avg_as_of": "2026-12-07 09:38 Asia/Shanghai",
+      "pc_avg_usd": 125.78,
+      "pc_avg_hkd": 981.08,
+      "pc_avg_as_of": "2026-12-14 16:50 Asia/Shanghai",
       "pc_avg_source": "pricecharting_ungraded_loose",
       "snkrdunk_shrink_id": 550896,
       "snkrdunk_shrink_url": "https://snkrdunk.com/en/trading-cards/550896",
@@ -2613,51 +2621,51 @@
       "pc_sr_ar_as_of": "2026-11-07 14:37 Asia/Shanghai",
       "sealed_box": {
         "shrink": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "source": "snkrdunk_public_new_listing",
           "apparel_id": 550896,
-          "lot_yen": 66500.0,
-          "qty": 3,
-          "qty_label": "3個",
-          "unit_yen": 22166.67,
-          "listing_count": 18,
+          "lot_yen": 87000.0,
+          "qty": 4,
+          "qty_label": "4個",
+          "unit_yen": 21750.0,
+          "listing_count": 6,
           "lots": [
             {
               "qty": 1,
               "qty_label": "1個",
-              "lot_yen": 20000.0,
-              "unit_yen": 20000.0,
+              "lot_yen": 21500.0,
+              "unit_yen": 21500.0,
               "listing_count": 100,
-              "landed_yen": 24211.9
+              "landed_yen": 25764.4
             },
             {
               "qty": 2,
               "qty_label": "2個",
-              "lot_yen": 44500.0,
-              "unit_yen": 22250.0,
-              "listing_count": 47,
-              "landed_yen": 24784.7
+              "lot_yen": 42500.0,
+              "unit_yen": 21250.0,
+              "listing_count": 46,
+              "landed_yen": 23749.7
             },
             {
               "qty": 3,
               "qty_label": "3個",
-              "lot_yen": 66500.0,
-              "unit_yen": 22166.67,
-              "listing_count": 18,
-              "landed_yen": 24113.14
+              "lot_yen": 65000.0,
+              "unit_yen": 21666.67,
+              "listing_count": 20,
+              "landed_yen": 23595.64
             },
             {
               "qty": 4,
               "qty_label": "4個",
-              "lot_yen": 91000.0,
-              "unit_yen": 22750.0,
-              "listing_count": 5,
-              "landed_yen": 24424.22
+              "lot_yen": 87000.0,
+              "unit_yen": 21750.0,
+              "listing_count": 6,
+              "landed_yen": 23389.22
             }
           ]
         },
         "ns": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "source": "snkrdunk_public_new_listing",
           "apparel_id": 567450,
           "lot_yen": 88000.0,
@@ -2669,10 +2677,10 @@
             {
               "qty": 1,
               "qty_label": "1個",
-              "lot_yen": 19697.0,
-              "unit_yen": 19697.0,
-              "listing_count": 28,
-              "landed_yen": 23898.29
+              "lot_yen": 20200.0,
+              "unit_yen": 20200.0,
+              "listing_count": 24,
+              "landed_yen": 24418.9
             },
             {
               "qty": 2,
@@ -2701,8 +2709,8 @@
           ]
         },
         "pc": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
-          "usd": 129.58,
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
+          "usd": 125.78,
           "source": "pricecharting_public_html"
         }
       },
@@ -2725,10 +2733,10 @@
       },
       "landed": {
         "shrink": {
-          "landed_yen": 20382.4,
-          "unit_yen": 16300.0,
-          "qty": 1,
-          "qty_label": "1個"
+          "landed_yen": 19350.43,
+          "unit_yen": 16999.5,
+          "qty": 2,
+          "qty_label": "2個"
         },
         "ns": {
           "landed_yen": 18472.975,
@@ -2747,9 +2755,9 @@
       "release_date": "2025-03-14",
       "method_note": "SV hot-batch Grade-A filled; PSA not backfilled in this pass (optional later). Live haircut defaults SAR 10%.",
       "pricecharting_box_url": "https://www.pricecharting.com/game/pokemon-japanese-heat-wave-arena/booster-box",
-      "pc_avg_usd": 89.99,
-      "pc_avg_hkd": 701.92,
-      "pc_avg_as_of": "2026-12-07 09:38 Asia/Shanghai",
+      "pc_avg_usd": 84.99,
+      "pc_avg_hkd": 662.92,
+      "pc_avg_as_of": "2026-12-14 16:50 Asia/Shanghai",
       "pc_avg_source": "pricecharting_ungraded_loose",
       "snkrdunk_shrink_id": 518728,
       "snkrdunk_shrink_url": "https://snkrdunk.com/en/trading-cards/518728",
@@ -2771,38 +2779,38 @@
       "pc_sr_ar_as_of": "2026-11-07 14:37 Asia/Shanghai",
       "sealed_box": {
         "shrink": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "source": "snkrdunk_public_new_listing",
           "apparel_id": 518728,
-          "lot_yen": 16300.0,
-          "qty": 1,
-          "qty_label": "1個",
-          "unit_yen": 16300.0,
-          "listing_count": 100,
+          "lot_yen": 33999.0,
+          "qty": 2,
+          "qty_label": "2個",
+          "unit_yen": 16999.5,
+          "listing_count": 16,
           "lots": [
             {
               "qty": 1,
               "qty_label": "1個",
-              "lot_yen": 16300.0,
-              "unit_yen": 16300.0,
+              "lot_yen": 16400.0,
+              "unit_yen": 16400.0,
               "listing_count": 100,
-              "landed_yen": 20382.4
+              "landed_yen": 20485.9
             },
             {
               "qty": 2,
               "qty_label": "2個",
-              "lot_yen": 37500.0,
-              "unit_yen": 18750.0,
-              "listing_count": 17,
-              "landed_yen": 21162.2
+              "lot_yen": 33999.0,
+              "unit_yen": 16999.5,
+              "listing_count": 16,
+              "landed_yen": 19350.43
             },
             {
               "qty": 3,
               "qty_label": "3個",
-              "lot_yen": 60000.0,
-              "unit_yen": 20000.0,
-              "listing_count": 12,
-              "landed_yen": 21870.63
+              "lot_yen": 56000.0,
+              "unit_yen": 18666.67,
+              "listing_count": 11,
+              "landed_yen": 20490.64
             },
             {
               "qty": 4,
@@ -2815,8 +2823,8 @@
           ]
         },
         "pc": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
-          "usd": 89.99,
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
+          "usd": 84.99,
           "source": "pricecharting_public_html"
         }
       }
@@ -2868,8 +2876,8 @@
       "rate_notes": "Pokegto 500 BOX https://pokemon-infomation.com/pull-rates-violetex/",
       "landed": {
         "shrink": {
-          "landed_yen": 12262.98,
-          "unit_yen": 11000.0,
+          "landed_yen": 12233.99,
+          "unit_yen": 10972.0,
           "qty": 4,
           "qty_label": "4個"
         },
@@ -2882,51 +2890,51 @@
       },
       "sealed_box": {
         "shrink": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "source": "snkrdunk_public_new_listing",
           "apparel_id": 106864,
-          "lot_yen": 44000.0,
+          "lot_yen": 43888.0,
           "qty": 4,
           "qty_label": "4個",
-          "unit_yen": 11000.0,
+          "unit_yen": 10972.0,
           "listing_count": 11,
           "lots": [
             {
               "qty": 1,
               "qty_label": "1個",
-              "lot_yen": 8879.0,
-              "unit_yen": 8879.0,
+              "lot_yen": 10099.0,
+              "unit_yen": 10099.0,
               "listing_count": 100,
-              "landed_yen": 12701.66
+              "landed_yen": 13964.36
             },
             {
               "qty": 2,
               "qty_label": "2個",
-              "lot_yen": 21700.0,
-              "unit_yen": 10850.0,
+              "lot_yen": 21000.0,
+              "unit_yen": 10500.0,
               "listing_count": 20,
-              "landed_yen": 12985.7
+              "landed_yen": 12623.45
             },
             {
               "qty": 3,
               "qty_label": "3個",
-              "lot_yen": 33333.0,
-              "unit_yen": 11111.0,
-              "listing_count": 30,
-              "landed_yen": 12670.52
+              "lot_yen": 33222.0,
+              "unit_yen": 11074.0,
+              "listing_count": 31,
+              "landed_yen": 12632.22
             },
             {
               "qty": 4,
               "qty_label": "4個",
-              "lot_yen": 44000.0,
-              "unit_yen": 11000.0,
+              "lot_yen": 43888.0,
+              "unit_yen": 10972.0,
               "listing_count": 11,
-              "landed_yen": 12262.98
+              "landed_yen": 12233.99
             }
           ]
         },
         "ns": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "source": "snkrdunk_public_new_listing",
           "apparel_id": 567429,
           "lot_yen": 20980.0,
@@ -2938,10 +2946,10 @@
             {
               "qty": 1,
               "qty_label": "1個",
-              "lot_yen": 10999.0,
-              "unit_yen": 10999.0,
-              "listing_count": 7,
-              "landed_yen": 14895.86
+              "lot_yen": 10998.0,
+              "unit_yen": 10998.0,
+              "listing_count": 6,
+              "landed_yen": 14894.83
             },
             {
               "qty": 2,
@@ -2954,14 +2962,14 @@
           ]
         },
         "pc": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "usd": 80.33,
           "source": "pricecharting_public_html"
         }
       },
       "pc_avg_usd": 80.33,
       "pc_avg_hkd": 626.57,
-      "pc_avg_as_of": "2026-12-07 09:38 Asia/Shanghai",
+      "pc_avg_as_of": "2026-12-14 16:50 Asia/Shanghai",
       "pc_avg_source": "pricecharting_ungraded_loose",
       "pc_sr_ar_as_of": "2026-11-07 14:37 Asia/Shanghai"
     },
@@ -3012,52 +3020,52 @@
       "rate_notes": "Pokegto 1,000 BOX https://pokemon-infomation.com/pull-rates-clayburst/",
       "landed": {
         "shrink": {
-          "landed_yen": 12364.7,
-          "unit_yen": 10250.0,
-          "qty": 2,
-          "qty_label": "2個"
+          "landed_yen": 11520.63,
+          "unit_yen": 10000.0,
+          "qty": 3,
+          "qty_label": "3個"
         },
         "ns": {
-          "landed_yen": 12308.36,
-          "unit_yen": 8499.0,
+          "landed_yen": 14895.86,
+          "unit_yen": 10999.0,
           "qty": 1,
           "qty_label": "1個"
         }
       },
       "sealed_box": {
         "shrink": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "source": "snkrdunk_public_new_listing",
           "apparel_id": 116901,
-          "lot_yen": 20500.0,
-          "qty": 2,
-          "qty_label": "2個",
-          "unit_yen": 10250.0,
-          "listing_count": 34,
+          "lot_yen": 30000.0,
+          "qty": 3,
+          "qty_label": "3個",
+          "unit_yen": 10000.0,
+          "listing_count": 24,
           "lots": [
             {
               "qty": 1,
               "qty_label": "1個",
-              "lot_yen": 10000.0,
-              "unit_yen": 10000.0,
+              "lot_yen": 9980.0,
+              "unit_yen": 9980.0,
               "listing_count": 100,
-              "landed_yen": 13861.9
+              "landed_yen": 13841.2
             },
             {
               "qty": 2,
               "qty_label": "2個",
-              "lot_yen": 20500.0,
-              "unit_yen": 10250.0,
-              "listing_count": 34,
-              "landed_yen": 12364.7
+              "lot_yen": 19500.0,
+              "unit_yen": 9750.0,
+              "listing_count": 36,
+              "landed_yen": 11847.2
             },
             {
               "qty": 3,
               "qty_label": "3個",
-              "lot_yen": 36972.0,
-              "unit_yen": 12324.0,
-              "listing_count": 21,
-              "landed_yen": 13925.97
+              "lot_yen": 30000.0,
+              "unit_yen": 10000.0,
+              "listing_count": 24,
+              "landed_yen": 11520.63
             },
             {
               "qty": 4,
@@ -3070,34 +3078,34 @@
           ]
         },
         "ns": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "source": "snkrdunk_public_new_listing",
           "apparel_id": 567432,
-          "lot_yen": 8499.0,
+          "lot_yen": 10999.0,
           "qty": 1,
           "qty_label": "1個",
-          "unit_yen": 8499.0,
-          "listing_count": 10,
+          "unit_yen": 10999.0,
+          "listing_count": 9,
           "lots": [
             {
               "qty": 1,
               "qty_label": "1個",
-              "lot_yen": 8499.0,
-              "unit_yen": 8499.0,
-              "listing_count": 10,
-              "landed_yen": 12308.36
+              "lot_yen": 10999.0,
+              "unit_yen": 10999.0,
+              "listing_count": 9,
+              "landed_yen": 14895.86
             }
           ]
         },
         "pc": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
-          "usd": 80.47,
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
+          "usd": 81.11,
           "source": "pricecharting_public_html"
         }
       },
-      "pc_avg_usd": 80.47,
-      "pc_avg_hkd": 627.67,
-      "pc_avg_as_of": "2026-12-07 09:38 Asia/Shanghai",
+      "pc_avg_usd": 81.11,
+      "pc_avg_hkd": 632.66,
+      "pc_avg_as_of": "2026-12-14 16:50 Asia/Shanghai",
       "pc_avg_source": "pricecharting_ungraded_loose",
       "pc_sr_ar_as_of": "2026-11-07 14:37 Asia/Shanghai"
     },
@@ -3154,78 +3162,70 @@
           "qty_label": "2個"
         },
         "ns": {
-          "landed_yen": 14379.4,
-          "unit_yen": 10500.0,
+          "landed_yen": 14275.9,
+          "unit_yen": 10400.0,
           "qty": 1,
           "qty_label": "1個"
         }
       },
       "sealed_box": {
         "shrink": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "source": "snkrdunk_public_new_listing",
           "apparel_id": 116897,
           "lot_yen": 21999.0,
           "qty": 2,
           "qty_label": "2個",
           "unit_yen": 10999.5,
-          "listing_count": 5,
+          "listing_count": 6,
           "lots": [
             {
               "qty": 1,
               "qty_label": "1個",
-              "lot_yen": 11000.0,
-              "unit_yen": 11000.0,
-              "listing_count": 62,
-              "landed_yen": 14896.9
+              "lot_yen": 10100.0,
+              "unit_yen": 10100.0,
+              "listing_count": 68,
+              "landed_yen": 13965.4
             },
             {
               "qty": 2,
               "qty_label": "2個",
               "lot_yen": 21999.0,
               "unit_yen": 10999.5,
-              "listing_count": 5,
+              "listing_count": 6,
               "landed_yen": 13140.43
-            },
-            {
-              "qty": 3,
-              "qty_label": "3個",
-              "lot_yen": 44750.0,
-              "unit_yen": 14916.67,
-              "listing_count": 5,
-              "landed_yen": 16609.39
             }
           ]
         },
         "ns": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "source": "snkrdunk_public_new_listing",
           "apparel_id": 567431,
-          "lot_yen": 10500.0,
+          "lot_yen": 10400.0,
           "qty": 1,
           "qty_label": "1個",
-          "unit_yen": 10500.0,
+          "unit_yen": 10400.0,
           "listing_count": 9,
           "lots": [
             {
               "qty": 1,
               "qty_label": "1個",
-              "lot_yen": 10500.0,
-              "unit_yen": 10500.0,
+              "lot_yen": 10400.0,
+              "unit_yen": 10400.0,
               "listing_count": 9,
-              "landed_yen": 14379.4
+              "landed_yen": 14275.9
             }
           ]
         },
         "pc": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "usd": 76.64,
           "source": "pricecharting_public_html"
         }
       },
       "pc_avg_usd": 76.64,
       "pc_avg_hkd": 597.79,
-      "pc_avg_as_of": "2026-12-07 09:38 Asia/Shanghai",
+      "pc_avg_as_of": "2026-12-14 16:50 Asia/Shanghai",
       "pc_avg_source": "pricecharting_ungraded_loose",
       "pc_sr_ar_as_of": "2026-11-07 14:37 Asia/Shanghai"
     },
@@ -3276,36 +3276,36 @@
       "rate_notes": "Pokegto 600 BOX https://pokemon-infomation.com/pull-rates-ragingsurf/",
       "landed": {
         "shrink": {
-          "landed_yen": 14970.63,
-          "unit_yen": 13333.33,
+          "landed_yen": 15833.14,
+          "unit_yen": 14166.67,
           "qty": 3,
           "qty_label": "3個"
         },
         "ns": {
-          "landed_yen": 14896.9,
-          "unit_yen": 11000.0,
+          "landed_yen": 15103.9,
+          "unit_yen": 11200.0,
           "qty": 1,
           "qty_label": "1個"
         }
       },
       "sealed_box": {
         "shrink": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "source": "snkrdunk_public_new_listing",
           "apparel_id": 134104,
-          "lot_yen": 40000.0,
+          "lot_yen": 42500.0,
           "qty": 3,
           "qty_label": "3個",
-          "unit_yen": 13333.33,
+          "unit_yen": 14166.67,
           "listing_count": 9,
           "lots": [
             {
               "qty": 1,
               "qty_label": "1個",
-              "lot_yen": 12000.0,
-              "unit_yen": 12000.0,
-              "listing_count": 95,
-              "landed_yen": 15931.9
+              "lot_yen": 13499.0,
+              "unit_yen": 13499.0,
+              "listing_count": 98,
+              "landed_yen": 17483.36
             },
             {
               "qty": 2,
@@ -3318,50 +3318,50 @@
             {
               "qty": 3,
               "qty_label": "3個",
-              "lot_yen": 40000.0,
-              "unit_yen": 13333.33,
+              "lot_yen": 42500.0,
+              "unit_yen": 14166.67,
               "listing_count": 9,
-              "landed_yen": 14970.63
+              "landed_yen": 15833.14
             },
             {
               "qty": 4,
               "qty_label": "4個",
               "lot_yen": 63499.0,
               "unit_yen": 15874.75,
-              "listing_count": 3,
+              "listing_count": 2,
               "landed_yen": 17308.34
             }
           ]
         },
         "ns": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "source": "snkrdunk_public_new_listing",
           "apparel_id": 567435,
-          "lot_yen": 11000.0,
+          "lot_yen": 11200.0,
           "qty": 1,
           "qty_label": "1個",
-          "unit_yen": 11000.0,
-          "listing_count": 13,
+          "unit_yen": 11200.0,
+          "listing_count": 14,
           "lots": [
             {
               "qty": 1,
               "qty_label": "1個",
-              "lot_yen": 11000.0,
-              "unit_yen": 11000.0,
-              "listing_count": 13,
-              "landed_yen": 14896.9
+              "lot_yen": 11200.0,
+              "unit_yen": 11200.0,
+              "listing_count": 14,
+              "landed_yen": 15103.9
             }
           ]
         },
         "pc": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
-          "usd": 86.5,
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
+          "usd": 85.13,
           "source": "pricecharting_public_html"
         }
       },
-      "pc_avg_usd": 86.5,
-      "pc_avg_hkd": 674.7,
-      "pc_avg_as_of": "2026-12-07 09:38 Asia/Shanghai",
+      "pc_avg_usd": 85.13,
+      "pc_avg_hkd": 664.01,
+      "pc_avg_as_of": "2026-12-14 16:50 Asia/Shanghai",
       "pc_avg_source": "pricecharting_ungraded_loose",
       "pc_sr_ar_as_of": "2026-11-07 14:37 Asia/Shanghai"
     },
@@ -3412,52 +3412,52 @@
       "rate_notes": "Pokegto https://pokemon-infomation.com/pull-rates-kodainohoko/",
       "landed": {
         "shrink": {
-          "landed_yen": 11623.79,
-          "unit_yen": 10099.67,
-          "qty": 3,
-          "qty_label": "3個"
+          "landed_yen": 12521.73,
+          "unit_yen": 11250.0,
+          "qty": 4,
+          "qty_label": "4個"
         },
         "ns": {
-          "landed_yen": 13516.21,
-          "unit_yen": 9666.0,
+          "landed_yen": 13171.55,
+          "unit_yen": 9333.0,
           "qty": 1,
           "qty_label": "1個"
         }
       },
       "sealed_box": {
         "shrink": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "source": "snkrdunk_public_new_listing",
           "apparel_id": 140591,
-          "lot_yen": 30299.0,
-          "qty": 3,
-          "qty_label": "3個",
-          "unit_yen": 10099.67,
-          "listing_count": 12,
+          "lot_yen": 45000.0,
+          "qty": 4,
+          "qty_label": "4個",
+          "unit_yen": 11250.0,
+          "listing_count": 6,
           "lots": [
             {
               "qty": 1,
               "qty_label": "1個",
-              "lot_yen": 9800.0,
-              "unit_yen": 9800.0,
-              "listing_count": 96,
-              "landed_yen": 13654.9
+              "lot_yen": 9900.0,
+              "unit_yen": 9900.0,
+              "listing_count": 92,
+              "landed_yen": 13758.4
             },
             {
               "qty": 2,
               "qty_label": "2個",
-              "lot_yen": 21000.0,
-              "unit_yen": 10500.0,
-              "listing_count": 13,
-              "landed_yen": 12623.45
+              "lot_yen": 22500.0,
+              "unit_yen": 11250.0,
+              "listing_count": 12,
+              "landed_yen": 13399.7
             },
             {
               "qty": 3,
               "qty_label": "3個",
-              "lot_yen": 30299.0,
-              "unit_yen": 10099.67,
-              "listing_count": 12,
-              "landed_yen": 11623.79
+              "lot_yen": 38800.0,
+              "unit_yen": 12933.33,
+              "listing_count": 10,
+              "landed_yen": 14556.63
             },
             {
               "qty": 4,
@@ -3470,34 +3470,34 @@
           ]
         },
         "ns": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "source": "snkrdunk_public_new_listing",
           "apparel_id": 567436,
-          "lot_yen": 9666.0,
+          "lot_yen": 9333.0,
           "qty": 1,
           "qty_label": "1個",
-          "unit_yen": 9666.0,
+          "unit_yen": 9333.0,
           "listing_count": 9,
           "lots": [
             {
               "qty": 1,
               "qty_label": "1個",
-              "lot_yen": 9666.0,
-              "unit_yen": 9666.0,
+              "lot_yen": 9333.0,
+              "unit_yen": 9333.0,
               "listing_count": 9,
-              "landed_yen": 13516.21
+              "landed_yen": 13171.55
             }
           ]
         },
         "pc": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
-          "usd": 79.0,
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
+          "usd": 79.99,
           "source": "pricecharting_public_html"
         }
       },
-      "pc_avg_usd": 79.0,
-      "pc_avg_hkd": 616.2,
-      "pc_avg_as_of": "2026-12-07 09:38 Asia/Shanghai",
+      "pc_avg_usd": 79.99,
+      "pc_avg_hkd": 623.92,
+      "pc_avg_as_of": "2026-12-14 16:50 Asia/Shanghai",
       "pc_avg_source": "pricecharting_ungraded_loose",
       "pc_sr_ar_as_of": "2026-11-07 14:37 Asia/Shanghai"
     },
@@ -3548,10 +3548,10 @@
       "rate_notes": "Pokegto https://pokemon-infomation.com/pull-rates-mirainoissen/",
       "landed": {
         "shrink": {
-          "landed_yen": 11865.63,
-          "unit_yen": 10333.33,
-          "qty": 3,
-          "qty_label": "3個"
+          "landed_yen": 11070.43,
+          "unit_yen": 8999.5,
+          "qty": 2,
+          "qty_label": "2個"
         },
         "ns": {
           "landed_yen": 13033.9,
@@ -3562,43 +3562,35 @@
       },
       "sealed_box": {
         "shrink": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "source": "snkrdunk_public_new_listing",
           "apparel_id": 140593,
-          "lot_yen": 31000.0,
-          "qty": 3,
-          "qty_label": "3個",
-          "unit_yen": 10333.33,
-          "listing_count": 15,
+          "lot_yen": 17999.0,
+          "qty": 2,
+          "qty_label": "2個",
+          "unit_yen": 8999.5,
+          "listing_count": 14,
           "lots": [
             {
               "qty": 1,
               "qty_label": "1個",
-              "lot_yen": 9500.0,
-              "unit_yen": 9500.0,
-              "listing_count": 91,
-              "landed_yen": 13344.4
+              "lot_yen": 8500.0,
+              "unit_yen": 8500.0,
+              "listing_count": 94,
+              "landed_yen": 12309.4
             },
             {
               "qty": 2,
               "qty_label": "2個",
-              "lot_yen": 25000.0,
-              "unit_yen": 12500.0,
+              "lot_yen": 17999.0,
+              "unit_yen": 8999.5,
               "listing_count": 14,
-              "landed_yen": 14693.45
-            },
-            {
-              "qty": 3,
-              "qty_label": "3個",
-              "lot_yen": 31000.0,
-              "unit_yen": 10333.33,
-              "listing_count": 15,
-              "landed_yen": 11865.63
+              "landed_yen": 11070.43
             }
           ]
         },
         "ns": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "source": "snkrdunk_public_new_listing",
           "apparel_id": 567437,
           "lot_yen": 9200.0,
@@ -3618,14 +3610,14 @@
           ]
         },
         "pc": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
-          "usd": 78.5,
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
+          "usd": 70.07,
           "source": "pricecharting_public_html"
         }
       },
-      "pc_avg_usd": 78.5,
-      "pc_avg_hkd": 612.3,
-      "pc_avg_as_of": "2026-12-07 09:38 Asia/Shanghai",
+      "pc_avg_usd": 70.07,
+      "pc_avg_hkd": 546.55,
+      "pc_avg_as_of": "2026-12-14 16:50 Asia/Shanghai",
       "pc_avg_source": "pricecharting_ungraded_loose",
       "pc_sr_ar_as_of": "2026-11-07 14:37 Asia/Shanghai"
     },
@@ -3678,52 +3670,52 @@
       "rate_notes": "Pokegto 1,000 BOX https://pokemon-infomation.com/pull-rates-wildforce/",
       "landed": {
         "shrink": {
-          "landed_yen": 13437.11,
-          "unit_yen": 11851.67,
+          "landed_yen": 12900.63,
+          "unit_yen": 11333.33,
           "qty": 3,
           "qty_label": "3個"
         },
         "ns": {
-          "landed_yen": 14068.9,
-          "unit_yen": 10200.0,
+          "landed_yen": 14172.4,
+          "unit_yen": 10300.0,
           "qty": 1,
           "qty_label": "1個"
         }
       },
       "sealed_box": {
         "shrink": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "source": "snkrdunk_public_new_listing",
           "apparel_id": 171882,
-          "lot_yen": 35555.0,
+          "lot_yen": 34000.0,
           "qty": 3,
           "qty_label": "3個",
-          "unit_yen": 11851.67,
+          "unit_yen": 11333.33,
           "listing_count": 5,
           "lots": [
             {
               "qty": 1,
               "qty_label": "1個",
-              "lot_yen": 10500.0,
-              "unit_yen": 10500.0,
-              "listing_count": 71,
-              "landed_yen": 14379.4
+              "lot_yen": 10400.0,
+              "unit_yen": 10400.0,
+              "listing_count": 74,
+              "landed_yen": 14275.9
             },
             {
               "qty": 2,
               "qty_label": "2個",
               "lot_yen": 25999.0,
               "unit_yen": 12999.5,
-              "listing_count": 8,
+              "listing_count": 9,
               "landed_yen": 15210.43
             },
             {
               "qty": 3,
               "qty_label": "3個",
-              "lot_yen": 35555.0,
-              "unit_yen": 11851.67,
+              "lot_yen": 34000.0,
+              "unit_yen": 11333.33,
               "listing_count": 5,
-              "landed_yen": 13437.11
+              "landed_yen": 12900.63
             },
             {
               "qty": 4,
@@ -3736,22 +3728,22 @@
           ]
         },
         "ns": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "source": "snkrdunk_public_new_listing",
           "apparel_id": 567439,
-          "lot_yen": 10200.0,
+          "lot_yen": 10300.0,
           "qty": 1,
           "qty_label": "1個",
-          "unit_yen": 10200.0,
-          "listing_count": 13,
+          "unit_yen": 10300.0,
+          "listing_count": 10,
           "lots": [
             {
               "qty": 1,
               "qty_label": "1個",
-              "lot_yen": 10200.0,
-              "unit_yen": 10200.0,
-              "listing_count": 13,
-              "landed_yen": 14068.9
+              "lot_yen": 10300.0,
+              "unit_yen": 10300.0,
+              "listing_count": 10,
+              "landed_yen": 14172.4
             },
             {
               "qty": 2,
@@ -3764,14 +3756,14 @@
           ]
         },
         "pc": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
-          "usd": 74.17,
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
+          "usd": 71.56,
           "source": "pricecharting_public_html"
         }
       },
-      "pc_avg_usd": 74.17,
-      "pc_avg_hkd": 578.53,
-      "pc_avg_as_of": "2026-12-07 09:38 Asia/Shanghai",
+      "pc_avg_usd": 71.56,
+      "pc_avg_hkd": 558.17,
+      "pc_avg_as_of": "2026-12-14 16:50 Asia/Shanghai",
       "pc_avg_source": "pricecharting_ungraded_loose",
       "pc_sr_ar_as_of": "2026-11-07 14:37 Asia/Shanghai"
     },
@@ -3824,8 +3816,8 @@
       "rate_notes": "Pokegto 1,000 BOX https://pokemon-infomation.com/pull-rates-cyberjudge/",
       "landed": {
         "shrink": {
-          "landed_yen": 12623.45,
-          "unit_yen": 10500.0,
+          "landed_yen": 12519.95,
+          "unit_yen": 10400.0,
           "qty": 2,
           "qty_label": "2個"
         },
@@ -3838,51 +3830,43 @@
       },
       "sealed_box": {
         "shrink": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "source": "snkrdunk_public_new_listing",
           "apparel_id": 171884,
-          "lot_yen": 21000.0,
+          "lot_yen": 20800.0,
           "qty": 2,
           "qty_label": "2個",
-          "unit_yen": 10500.0,
+          "unit_yen": 10400.0,
           "listing_count": 18,
           "lots": [
             {
               "qty": 1,
               "qty_label": "1個",
-              "lot_yen": 9599.0,
-              "unit_yen": 9599.0,
-              "listing_count": 78,
-              "landed_yen": 13446.86
+              "lot_yen": 9499.0,
+              "unit_yen": 9499.0,
+              "listing_count": 76,
+              "landed_yen": 13343.36
             },
             {
               "qty": 2,
               "qty_label": "2個",
-              "lot_yen": 21000.0,
-              "unit_yen": 10500.0,
+              "lot_yen": 20800.0,
+              "unit_yen": 10400.0,
               "listing_count": 18,
-              "landed_yen": 12623.45
+              "landed_yen": 12519.95
             },
             {
               "qty": 3,
               "qty_label": "3個",
-              "lot_yen": 35900.0,
-              "unit_yen": 11966.67,
+              "lot_yen": 34000.0,
+              "unit_yen": 11333.33,
               "listing_count": 15,
-              "landed_yen": 13556.14
-            },
-            {
-              "qty": 4,
-              "qty_label": "4個",
-              "lot_yen": 55555.0,
-              "unit_yen": 13888.75,
-              "listing_count": 6,
-              "landed_yen": 15252.83
+              "landed_yen": 12900.63
             }
           ]
         },
         "ns": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "source": "snkrdunk_public_new_listing",
           "apparel_id": 567440,
           "lot_yen": 22000.0,
@@ -3894,10 +3878,10 @@
             {
               "qty": 1,
               "qty_label": "1個",
-              "lot_yen": 9999.0,
-              "unit_yen": 9999.0,
-              "listing_count": 16,
-              "landed_yen": 13860.86
+              "lot_yen": 10000.0,
+              "unit_yen": 10000.0,
+              "listing_count": 14,
+              "landed_yen": 13861.9
             },
             {
               "qty": 2,
@@ -3918,14 +3902,14 @@
           ]
         },
         "pc": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
-          "usd": 70.08,
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
+          "usd": 67.5,
           "source": "pricecharting_public_html"
         }
       },
-      "pc_avg_usd": 70.08,
-      "pc_avg_hkd": 546.62,
-      "pc_avg_as_of": "2026-12-07 09:38 Asia/Shanghai",
+      "pc_avg_usd": 67.5,
+      "pc_avg_hkd": 526.5,
+      "pc_avg_as_of": "2026-12-14 16:50 Asia/Shanghai",
       "pc_avg_source": "pricecharting_ungraded_loose",
       "pc_sr_ar_as_of": "2026-11-07 14:37 Asia/Shanghai"
     },
@@ -3978,92 +3962,92 @@
       "rate_notes": "Pokegto 1,000 BOX https://pokemon-infomation.com/pull-rates-crimsonhaze/",
       "landed": {
         "shrink": {
-          "landed_yen": 13504.97,
-          "unit_yen": 12200.0,
-          "qty": 4,
-          "qty_label": "4個"
+          "landed_yen": 15362.65,
+          "unit_yen": 11450.0,
+          "qty": 1,
+          "qty_label": "1個"
         },
         "ns": {
-          "landed_yen": 19036.9,
-          "unit_yen": 15000.0,
+          "landed_yen": 13344.4,
+          "unit_yen": 9500.0,
           "qty": 1,
           "qty_label": "1個"
         }
       },
       "sealed_box": {
         "shrink": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "source": "snkrdunk_public_new_listing",
           "apparel_id": 204134,
-          "lot_yen": 48800.0,
-          "qty": 4,
-          "qty_label": "4個",
-          "unit_yen": 12200.0,
-          "listing_count": 6,
+          "lot_yen": 11450.0,
+          "qty": 1,
+          "qty_label": "1個",
+          "unit_yen": 11450.0,
+          "listing_count": 100,
           "lots": [
             {
               "qty": 1,
               "qty_label": "1個",
-              "lot_yen": 10999.0,
-              "unit_yen": 10999.0,
+              "lot_yen": 11450.0,
+              "unit_yen": 11450.0,
               "listing_count": 100,
-              "landed_yen": 14895.86
+              "landed_yen": 15362.65
             },
             {
               "qty": 2,
               "qty_label": "2個",
-              "lot_yen": 28881.0,
-              "unit_yen": 14440.5,
-              "listing_count": 20,
-              "landed_yen": 16701.87
+              "lot_yen": 28000.0,
+              "unit_yen": 14000.0,
+              "listing_count": 21,
+              "landed_yen": 16245.95
             },
             {
               "qty": 3,
               "qty_label": "3個",
-              "lot_yen": 38000.0,
-              "unit_yen": 12666.67,
-              "listing_count": 10,
-              "landed_yen": 14280.64
+              "lot_yen": 45000.0,
+              "unit_yen": 15000.0,
+              "listing_count": 9,
+              "landed_yen": 16695.63
             },
             {
               "qty": 4,
               "qty_label": "4個",
-              "lot_yen": 48800.0,
-              "unit_yen": 12200.0,
+              "lot_yen": 58800.0,
+              "unit_yen": 14700.0,
               "listing_count": 6,
-              "landed_yen": 13504.97
+              "landed_yen": 16092.47
             }
           ]
         },
         "ns": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "source": "snkrdunk_public_new_listing",
           "apparel_id": 567441,
-          "lot_yen": 15000.0,
+          "lot_yen": 9500.0,
           "qty": 1,
           "qty_label": "1個",
-          "unit_yen": 15000.0,
+          "unit_yen": 9500.0,
           "listing_count": 8,
           "lots": [
             {
               "qty": 1,
               "qty_label": "1個",
-              "lot_yen": 15000.0,
-              "unit_yen": 15000.0,
+              "lot_yen": 9500.0,
+              "unit_yen": 9500.0,
               "listing_count": 8,
-              "landed_yen": 19036.9
+              "landed_yen": 13344.4
             }
           ]
         },
         "pc": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
-          "usd": 91.53,
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
+          "usd": 85.03,
           "source": "pricecharting_public_html"
         }
       },
-      "pc_avg_usd": 91.53,
-      "pc_avg_hkd": 713.93,
-      "pc_avg_as_of": "2026-12-07 09:38 Asia/Shanghai",
+      "pc_avg_usd": 85.03,
+      "pc_avg_hkd": 663.23,
+      "pc_avg_as_of": "2026-12-14 16:50 Asia/Shanghai",
       "pc_avg_source": "pricecharting_ungraded_loose",
       "pc_sr_ar_as_of": "2026-11-07 14:37 Asia/Shanghai"
     },
@@ -4116,8 +4100,8 @@
       "rate_notes": "Pokegto https://pokemon-infomation.com/pull-rates-hengennokamen/",
       "landed": {
         "shrink": {
-          "landed_yen": 14434.7,
-          "unit_yen": 12250.0,
+          "landed_yen": 14072.45,
+          "unit_yen": 11900.0,
           "qty": 2,
           "qty_label": "2個"
         },
@@ -4130,30 +4114,30 @@
       },
       "sealed_box": {
         "shrink": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "source": "snkrdunk_public_new_listing",
           "apparel_id": 224649,
-          "lot_yen": 24500.0,
+          "lot_yen": 23800.0,
           "qty": 2,
           "qty_label": "2個",
-          "unit_yen": 12250.0,
-          "listing_count": 10,
+          "unit_yen": 11900.0,
+          "listing_count": 11,
           "lots": [
             {
               "qty": 1,
               "qty_label": "1個",
-              "lot_yen": 11500.0,
-              "unit_yen": 11500.0,
-              "listing_count": 74,
-              "landed_yen": 15414.4
+              "lot_yen": 10800.0,
+              "unit_yen": 10800.0,
+              "listing_count": 73,
+              "landed_yen": 14689.9
             },
             {
               "qty": 2,
               "qty_label": "2個",
-              "lot_yen": 24500.0,
-              "unit_yen": 12250.0,
-              "listing_count": 10,
-              "landed_yen": 14434.7
+              "lot_yen": 23800.0,
+              "unit_yen": 11900.0,
+              "listing_count": 11,
+              "landed_yen": 14072.45
             },
             {
               "qty": 3,
@@ -4166,7 +4150,7 @@
           ]
         },
         "ns": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "source": "snkrdunk_public_new_listing",
           "apparel_id": 567442,
           "lot_yen": 10488.0,
@@ -4186,14 +4170,14 @@
           ]
         },
         "pc": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "usd": 81.0,
           "source": "pricecharting_public_html"
         }
       },
       "pc_avg_usd": 81.0,
       "pc_avg_hkd": 631.8,
-      "pc_avg_as_of": "2026-12-07 09:38 Asia/Shanghai",
+      "pc_avg_as_of": "2026-12-14 16:50 Asia/Shanghai",
       "pc_avg_source": "pricecharting_ungraded_loose",
       "pc_sr_ar_as_of": "2026-11-07 14:37 Asia/Shanghai"
     },
@@ -4260,7 +4244,7 @@
       },
       "sealed_box": {
         "shrink": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "source": "snkrdunk_public_new_listing",
           "apparel_id": 261657,
           "lot_yen": 34500.0,
@@ -4272,18 +4256,18 @@
             {
               "qty": 1,
               "qty_label": "1個",
-              "lot_yen": 10000.0,
-              "unit_yen": 10000.0,
-              "listing_count": 65,
-              "landed_yen": 13861.9
+              "lot_yen": 9300.0,
+              "unit_yen": 9300.0,
+              "listing_count": 70,
+              "landed_yen": 13137.4
             },
             {
               "qty": 2,
               "qty_label": "2個",
-              "lot_yen": 22500.0,
-              "unit_yen": 11250.0,
-              "listing_count": 5,
-              "landed_yen": 13399.7
+              "lot_yen": 23999.0,
+              "unit_yen": 11999.5,
+              "listing_count": 4,
+              "landed_yen": 14175.43
             },
             {
               "qty": 3,
@@ -4316,14 +4300,14 @@
           ]
         },
         "pc": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
-          "usd": 72.0,
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
+          "usd": 71.9,
           "source": "pricecharting_public_html"
         }
       },
-      "pc_avg_usd": 72.0,
-      "pc_avg_hkd": 561.6,
-      "pc_avg_as_of": "2026-12-07 09:38 Asia/Shanghai",
+      "pc_avg_usd": 71.9,
+      "pc_avg_hkd": 560.82,
+      "pc_avg_as_of": "2026-12-14 16:50 Asia/Shanghai",
       "pc_avg_source": "pricecharting_ungraded_loose",
       "pc_sr_ar_as_of": "2026-11-07 14:37 Asia/Shanghai"
     },
@@ -4376,8 +4360,8 @@
       "rate_notes": "Pokegto 1,000 BOX https://pokemon-infomation.com/pull-rates-stellamiracle/",
       "landed": {
         "shrink": {
-          "landed_yen": 13654.9,
-          "unit_yen": 9800.0,
+          "landed_yen": 13344.4,
+          "unit_yen": 9500.0,
           "qty": 1,
           "qty_label": "1個"
         },
@@ -4390,22 +4374,22 @@
       },
       "sealed_box": {
         "shrink": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "source": "snkrdunk_public_new_listing",
           "apparel_id": 283206,
-          "lot_yen": 9800.0,
+          "lot_yen": 9500.0,
           "qty": 1,
           "qty_label": "1個",
-          "unit_yen": 9800.0,
-          "listing_count": 69,
+          "unit_yen": 9500.0,
+          "listing_count": 72,
           "lots": [
             {
               "qty": 1,
               "qty_label": "1個",
-              "lot_yen": 9800.0,
-              "unit_yen": 9800.0,
-              "listing_count": 69,
-              "landed_yen": 13654.9
+              "lot_yen": 9500.0,
+              "unit_yen": 9500.0,
+              "listing_count": 72,
+              "landed_yen": 13344.4
             },
             {
               "qty": 2,
@@ -4434,7 +4418,7 @@
           ]
         },
         "ns": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "source": "snkrdunk_public_new_listing",
           "apparel_id": 567444,
           "lot_yen": 28500.0,
@@ -4446,10 +4430,10 @@
             {
               "qty": 1,
               "qty_label": "1個",
-              "lot_yen": 9199.0,
-              "unit_yen": 9199.0,
+              "lot_yen": 8500.0,
+              "unit_yen": 8500.0,
               "listing_count": 16,
-              "landed_yen": 13032.86
+              "landed_yen": 12309.4
             },
             {
               "qty": 2,
@@ -4470,14 +4454,14 @@
           ]
         },
         "pc": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
-          "usd": 82.22,
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
+          "usd": 88.36,
           "source": "pricecharting_public_html"
         }
       },
-      "pc_avg_usd": 82.22,
-      "pc_avg_hkd": 641.32,
-      "pc_avg_as_of": "2026-12-07 09:38 Asia/Shanghai",
+      "pc_avg_usd": 88.36,
+      "pc_avg_hkd": 689.21,
+      "pc_avg_as_of": "2026-12-14 16:50 Asia/Shanghai",
       "pc_avg_source": "pricecharting_ungraded_loose",
       "pc_sr_ar_as_of": "2026-11-07 14:37 Asia/Shanghai"
     },
@@ -4528,10 +4512,10 @@
       "rate_notes": "Pokegto ~1,000 BOX https://pokemon-infomation.com/pull-rates-battlepartner/",
       "landed": {
         "shrink": {
-          "landed_yen": 11175.28,
-          "unit_yen": 9666.33,
-          "qty": 3,
-          "qty_label": "3個"
+          "landed_yen": 11098.6,
+          "unit_yen": 9875.0,
+          "qty": 4,
+          "qty_label": "4個"
         },
         "ns": {
           "landed_yen": 12262.72,
@@ -4542,51 +4526,51 @@
       },
       "sealed_box": {
         "shrink": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "source": "snkrdunk_public_new_listing",
           "apparel_id": 484952,
-          "lot_yen": 28999.0,
-          "qty": 3,
-          "qty_label": "3個",
-          "unit_yen": 9666.33,
-          "listing_count": 29,
+          "lot_yen": 39500.0,
+          "qty": 4,
+          "qty_label": "4個",
+          "unit_yen": 9875.0,
+          "listing_count": 14,
           "lots": [
             {
               "qty": 1,
               "qty_label": "1個",
-              "lot_yen": 9090.0,
-              "unit_yen": 9090.0,
+              "lot_yen": 9400.0,
+              "unit_yen": 9400.0,
               "listing_count": 100,
-              "landed_yen": 12920.05
+              "landed_yen": 13240.9
             },
             {
               "qty": 2,
               "qty_label": "2個",
-              "lot_yen": 20000.0,
-              "unit_yen": 10000.0,
-              "listing_count": 47,
-              "landed_yen": 12105.95
+              "lot_yen": 18480.0,
+              "unit_yen": 9240.0,
+              "listing_count": 46,
+              "landed_yen": 11319.35
             },
             {
               "qty": 3,
               "qty_label": "3個",
-              "lot_yen": 28999.0,
-              "unit_yen": 9666.33,
-              "listing_count": 29,
-              "landed_yen": 11175.28
+              "lot_yen": 30150.0,
+              "unit_yen": 10050.0,
+              "listing_count": 33,
+              "landed_yen": 11572.38
             },
             {
               "qty": 4,
               "qty_label": "4個",
-              "lot_yen": 41900.0,
-              "unit_yen": 10475.0,
+              "lot_yen": 39500.0,
+              "unit_yen": 9875.0,
               "listing_count": 14,
-              "landed_yen": 11719.6
+              "landed_yen": 11098.6
             }
           ]
         },
         "ns": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
           "source": "snkrdunk_public_new_listing",
           "apparel_id": 567448,
           "lot_yen": 43999.0,
@@ -4600,7 +4584,7 @@
               "qty_label": "1個",
               "lot_yen": 9999.0,
               "unit_yen": 9999.0,
-              "listing_count": 14,
+              "listing_count": 11,
               "landed_yen": 13860.86
             },
             {
@@ -4630,14 +4614,14 @@
           ]
         },
         "pc": {
-          "as_of": "2026-12-07 09:38 Asia/Shanghai",
-          "usd": 80.0,
+          "as_of": "2026-12-14 16:50 Asia/Shanghai",
+          "usd": 76.83,
           "source": "pricecharting_public_html"
         }
       },
-      "pc_avg_usd": 80.0,
-      "pc_avg_hkd": 624.0,
-      "pc_avg_as_of": "2026-12-07 09:38 Asia/Shanghai",
+      "pc_avg_usd": 76.83,
+      "pc_avg_hkd": 599.27,
+      "pc_avg_as_of": "2026-12-14 16:50 Asia/Shanghai",
       "pc_avg_source": "pricecharting_ungraded_loose",
       "pc_sr_ar_as_of": "2026-11-07 14:37 Asia/Shanghai"
     }
