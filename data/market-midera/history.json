@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T01:57:51.736821+00:00",
+  "generated": "2027-01-02T02:02:20.705949+00:00",
   "baseDate": "2024-02-08",
   "baseValue": 1000.0,
   "archiveStart": "2024-02-08",
@@ -1334,53 +1334,59 @@
       "index": 4956.07,
       "totalValue": 43584.87,
       "count": 50
+    },
+    {
+      "date": "2027-01-01",
+      "index": 4956.73,
+      "totalValue": 43590.74,
+      "count": 50
     }
   ],
   "returns": {
-    "asOf": "2026-12-31",
+    "asOf": "2027-01-01",
     "1D": {
       "available": true,
-      "pct": 0.18,
-      "from": "2026-12-30",
-      "to": "2026-12-31",
-      "fromIndex": 4946.93,
-      "toIndex": 4956.07,
+      "pct": 0.01,
+      "from": "2026-12-31",
+      "to": "2027-01-01",
+      "fromIndex": 4956.07,
+      "toIndex": 4956.73,
       "reason": null
     },
     "5D": {
       "available": true,
-      "pct": -0.12,
-      "from": "2026-12-26",
-      "to": "2026-12-31",
-      "fromIndex": 4962.17,
-      "toIndex": 4956.07,
+      "pct": -0.46,
+      "from": "2026-12-27",
+      "to": "2027-01-01",
+      "fromIndex": 4979.62,
+      "toIndex": 4956.73,
       "reason": null
     },
     "30D": {
       "available": true,
-      "pct": -1.82,
+      "pct": -1.81,
       "from": "2026-12-01",
-      "to": "2026-12-31",
+      "to": "2027-01-01",
       "fromIndex": 5048.06,
-      "toIndex": 4956.07,
+      "toIndex": 4956.73,
       "reason": null
     },
     "1Y": {
       "available": true,
-      "pct": 86.61,
-      "from": "2025-12-25",
-      "to": "2026-12-31",
-      "fromIndex": 2655.8,
-      "toIndex": 4956.07,
+      "pct": 84.62,
+      "from": "2026-01-01",
+      "to": "2027-01-01",
+      "fromIndex": 2684.79,
+      "toIndex": 4956.73,
       "reason": null
     },
     "YTD": {
       "available": true,
-      "pct": 84.6,
-      "from": "2026-01-01",
-      "to": "2026-12-31",
-      "fromIndex": 2684.79,
-      "toIndex": 4956.07,
+      "pct": 0.01,
+      "from": "2026-12-31",
+      "to": "2027-01-01",
+      "fromIndex": 4956.07,
+      "toIndex": 4956.73,
       "reason": null
     }
   },
